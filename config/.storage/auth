@@ -137,6 +137,57 @@
         "expire_at": 1783505731.61309,
         "credential_id": "5c78581560ff457f9a0925fa989fd59a",
         "version": "2026.1.3"
+      },
+      {
+        "id": "f24becb65245418b9faa6664197afdd0",
+        "user_id": "c9730443b78b4be993fa46dab9ea3a15",
+        "client_id": "http://localhost:15123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-04-09T10:29:43.484436+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "ffb6b2945b79b887cd92a00f4589914ccd67c00eebcf549cb7c8c0c895222dc41126c6551428f4a74b53f6a7fc3eb9c0d1159212091742eab24e1d6ef861477b",
+        "jwt_key": "ff7d344f23d857fdb44d944e80331e9aca86608b73407dfa2a92b6e56a86cc9434aa38eb55aabb3e1a0b1124d7763ad05ad8faa00e57e1e4ac6309e7991bbd7f",
+        "last_used_at": "2026-04-09T10:29:43.484552+00:00",
+        "last_used_ip": "10.89.39.5",
+        "expire_at": 1783506583.484552,
+        "credential_id": "5c78581560ff457f9a0925fa989fd59a",
+        "version": "2026.1.3"
+      },
+      {
+        "id": "d31c55d02d2745bcb495b1770ea67d59",
+        "user_id": "c9730443b78b4be993fa46dab9ea3a15",
+        "client_id": "http://localhost:15123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-04-09T10:29:59.803666+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "d89838ed29e1047d82a7880597615cc154cd0940ff36bd3756d552912f1dc17593f86524ae2b286e886dbfe18a8071e6c55a75c504efb0c45c53988cf7624dc8",
+        "jwt_key": "9104fbb36f2d1d27712027dec5f45908bcbecb055c5891fafe45c6e65b2aadfac21bc763809084f5f90c1193866e9f392152641523d2848d10a652412f86b3d8",
+        "last_used_at": "2026-04-09T10:29:59.803823+00:00",
+        "last_used_ip": "10.89.39.5",
+        "expire_at": 1783506599.803823,
+        "credential_id": "5c78581560ff457f9a0925fa989fd59a",
+        "version": "2026.1.3"
+      },
+      {
+        "id": "44fe85f9781d445cb78491cfb9d40b61",
+        "user_id": "c9730443b78b4be993fa46dab9ea3a15",
+        "client_id": "http://localhost:15123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-04-09T10:34:43.503368+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "9811ef8a2246cbc846d49cf7b97d0f00fa36a73813f14213e4cb4f1608d4dcc6002bcf7cb1f873be28d0c9fc51ddd8a07c633bc505ab401e85f7d3787832d4f6",
+        "jwt_key": "2aa74f9d9b64861bcaffeb6d55c49c512271dd8f9f77220f8ed77c21640f3d850d1ae433acc0bba41d6f71c6317189e7d12767001dc071b937188913c6ec5659",
+        "last_used_at": "2026-04-09T10:34:43.503447+00:00",
+        "last_used_ip": "10.89.39.7",
+        "expire_at": 1783506883.503447,
+        "credential_id": "5c78581560ff457f9a0925fa989fd59a",
+        "version": "2026.1.3"
       }
     ]
   }

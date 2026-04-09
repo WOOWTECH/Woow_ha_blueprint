@@ -10,6 +10,2106 @@
         "domain": "homeassistant",
         "is_persistent": false,
         "issue_id": "country_not_configured"
+      },
+      {
+        "created": "2026-04-09T10:29:00.375738+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_001_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.376321+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_002_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.376792+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_003_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.378560+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_004_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.379241+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_005_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.379717+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_006_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.380145+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_007_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.380537+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_008_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.380936+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_009_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.381322+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_010_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.381727+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_011_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.382132+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_012_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.382512+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_013_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.382892+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_014_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.383263+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_015_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.383693+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_016_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.384079+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_017_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.384448+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_018_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.384841+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_019_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.385218+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_020_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.385584+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_021_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.385962+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_022_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.386327+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_023_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.386696+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_024_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.387075+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_025_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.387441+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_026_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.387856+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_027_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.388248+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_028_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.388633+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_029_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.389751+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_030_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.390361+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_031_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.390802+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_032_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.391215+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_033_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.391589+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_034_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.391979+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_035_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.392355+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_036_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.392721+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_037_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.393108+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_038_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.393493+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_039_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.393874+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_040_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.394246+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_041_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.394990+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_042_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.395414+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_043_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.395796+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_044_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.396172+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_045_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.396537+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_046_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.396920+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_047_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.397294+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_048_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.397667+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_049_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.398053+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_050_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.398424+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_051_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.398811+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_052_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.399177+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_053_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.399543+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_054_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.400351+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_055_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.400998+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_056_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.401438+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_057_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.401851+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_058_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.402237+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_059_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.402637+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_060_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.403039+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_061_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.403422+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_062_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.403837+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_063_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.404208+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_064_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.404578+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_065_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.404949+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_066_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.406128+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_067_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.406541+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_068_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.406934+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_069_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.407301+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_070_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.407676+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_071_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.408074+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_072_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.408455+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_073_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.408837+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_074_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.409207+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_075_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.409571+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_076_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.409952+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_077_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.410312+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_078_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.410672+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_079_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.411600+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_080_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.412279+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_081_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.412731+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_082_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.413145+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_083_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.413519+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_084_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.413905+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_085_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.414276+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_086_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.414641+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_087_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.415020+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_088_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.415386+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_089_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.415754+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_090_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.416142+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_091_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.416667+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_092_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.417081+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_093_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.417454+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_094_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.417827+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_095_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.418196+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_096_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.418556+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_097_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.418930+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_098_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.419290+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_099_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.419652+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_light_stress_light_100_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.497644+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_001_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.498184+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_002_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.498743+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_003_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.499195+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_004_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.499602+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_005_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.500003+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_006_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.500386+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_007_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.500765+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_008_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.501153+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_009_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.501551+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_010_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.501954+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_011_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.502345+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_012_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.502727+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_013_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.503127+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_014_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.503507+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_015_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.504840+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_016_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.505489+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_017_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.506092+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_018_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.506837+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_019_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.507303+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_020_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.507714+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_021_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.508130+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_022_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.508516+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_023_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.508957+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_024_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.509354+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_025_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.510603+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_026_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.511232+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_027_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.511679+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_028_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.512124+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_029_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.512524+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_030_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.512946+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_031_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.513345+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_032_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.513729+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_033_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.514125+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_034_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.514501+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_035_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.514909+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_036_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.515367+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_037_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.515787+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_038_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.516173+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_039_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.516548+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_040_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.516959+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_041_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.517335+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_042_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.517717+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_043_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.518117+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_044_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.518503+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_045_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.518890+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_046_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.519262+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_047_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.519645+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_048_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.520054+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_049_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.521623+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_fan_stress_fan_050_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.574128+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_001_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.574690+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_002_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.575130+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_003_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.575535+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_004_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.575926+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_005_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.576303+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_006_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.576679+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_007_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.577056+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_008_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.577433+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_009_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.577819+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_010_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.578192+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_011_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.578563+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_012_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.578940+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_013_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.579305+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_014_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.579678+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_015_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.580058+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_016_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.580425+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_017_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.580804+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_018_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.581176+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_019_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.581531+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_020_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.581917+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_021_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.582282+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_022_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.582657+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_023_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.583037+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_024_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.583420+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_025_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.583799+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_026_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.584164+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_027_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.584529+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_028_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.584896+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_029_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.585270+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_030_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.585634+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_031_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.586014+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_032_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.586374+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_033_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.586741+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_034_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.587111+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_035_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.587483+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_036_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.588414+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_037_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.588853+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_038_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.589227+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_039_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.589610+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_040_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.589993+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_041_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.590364+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_042_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.590729+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_043_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.591108+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_044_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.591482+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_045_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.591861+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_046_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.592227+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_047_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.592714+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_048_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.593117+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_049_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.593489+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_050_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.593894+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_051_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.594271+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_052_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.594638+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_053_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.595014+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_054_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.595380+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_055_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.595747+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_056_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.596122+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_057_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.596489+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_058_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.596863+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_059_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.597230+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_060_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.598613+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_061_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.599274+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_062_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.599724+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_063_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.600143+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_064_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.600529+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_065_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.600920+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_066_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.601299+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_067_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.601666+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_068_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.602049+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_069_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.602419+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_070_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.602806+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_071_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.603183+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_072_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.604047+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_073_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.604659+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_074_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.605111+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_075_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.605524+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_076_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.605908+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_077_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.606270+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_078_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.606635+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_079_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.607027+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_080_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.607399+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_081_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.607783+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_082_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.608193+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_083_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.608560+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_084_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.609004+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_085_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.609374+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_086_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.609743+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_087_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.610145+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_088_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.610511+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_089_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.610899+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_090_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.611263+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_091_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.611627+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_092_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.612015+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_093_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.612383+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_094_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.612745+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_095_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.613131+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_096_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.613502+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_097_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.613904+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_098_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.614358+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_099_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.614732+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_switch_stress_switch_100_2d8f587c81e3b9c6aa49fa7315f65d4b"
+      },
+      {
+        "created": "2026-04-09T10:29:00.681515+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_001_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.682050+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_002_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.682478+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_003_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.682959+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_004_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.683363+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_005_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.683749+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_006_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.684136+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_007_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.684507+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_008_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.684885+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_009_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.685256+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_010_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.685620+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_011_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.686002+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_012_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.686372+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_013_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.686765+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_014_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.687153+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_015_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.687541+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_016_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.688289+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_017_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.688691+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_018_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.689078+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_019_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.689458+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_020_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.689846+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_021_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.690215+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_022_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.690582+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_023_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.690975+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_024_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.691339+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_025_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.691704+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_026_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.692081+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_027_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.692467+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_028_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.692848+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_029_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.693214+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_030_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.693842+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_031_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.694217+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_032_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.694601+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_033_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.694978+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_034_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.695349+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_035_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.695738+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_036_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.696138+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_037_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.696517+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_038_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.696946+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_039_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.697312+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_040_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.697682+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_041_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.698057+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_042_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.698427+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_043_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.698818+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_044_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.699314+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_045_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.699684+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_046_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.700061+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_047_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.700431+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_048_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.700819+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_049_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T10:29:00.701190+00:00",
+        "dismissed_version": null,
+        "domain": "template",
+        "is_persistent": false,
+        "issue_id": "deprecate_legacy_templates_cover_stress_cover_050_5625fcf3a70151376eb04976e745b508"
       }
     ]
   }

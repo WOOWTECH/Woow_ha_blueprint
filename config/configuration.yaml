@@ -4,10 +4,17 @@ homeassistant:
   unit_system: metric
   time_zone: Asia/Taipei
   currency: TWD
+  packages:
+    stress_test: !include packages/stress_test.yaml
 
 # Default config includes frontend, api, automation, etc.
 default_config:
 
 # Logger
 logger:
-  default: info
+  default: warning
+  logs:
+    homeassistant.components.template: warning
+
+# Demo integration - creates sample entities across 30+ domains
+demo:
