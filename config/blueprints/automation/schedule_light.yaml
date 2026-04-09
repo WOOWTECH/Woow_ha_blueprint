@@ -1,0 +1,61 @@
+blueprint:
+  name: Schedule Light On/Off
+  description: >
+    Turn a light on and off based on a time schedule.
+    Configure the time to turn on and the time to turn off.
+  domain: automation
+  input:
+    light_target:
+      name: Light
+      description: The light entity to control.
+      selector:
+        target:
+          entity:
+            domain: light
+    time_on:
+      name: Turn On Time
+      description: Time to turn the light on.
+      default: "18:00:00"
+      selector:
+        time:
+    time_off:
+      name: Turn Off Time
+      description: Time to turn the light off.
+      default: "23:00:00"
+      selector:
+        time:
+    brightness:
+      name: Brightness
+      description: Brightness level (0-255).
+      default: 200
+      selector:
+        number:
+          min: 1
+          max: 255
+
+mode: single
+
+trigger:
+  - platform: time
+    at: !input time_on
+    id: "turn_on"
+  - platform: time
+    at: !input time_off
+    id: "turn_off"
+
+action:
+  - choose:
+      - conditions:
+          - condition: trigger
+            id: "turn_on"
+        sequence:
+          - service: light.turn_on
+            target: !input light_target
+            data:
+              brightness: !input brightness
+      - conditions:
+          - condition: trigger
+            id: "turn_off"
+        sequence:
+          - service: light.turn_off
+            target: !input light_target

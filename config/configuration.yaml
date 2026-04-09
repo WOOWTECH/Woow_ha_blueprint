@@ -1,0 +1,24 @@
+# Home Assistant Configuration
+homeassistant:
+  name: ha-blueprint
+  unit_system: metric
+  time_zone: Asia/Taipei
+  currency: TWD
+
+# Enable frontend
+frontend:
+
+# Enable API
+api:
+
+# Enable default config
+default_config:
+
+# Logger
+logger:
+  default: info
+
+# HTTP configuration
+http:
+  server_port: 8123
+  use_x_forwarded_for: false

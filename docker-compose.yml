@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  homeassistant:
+    container_name: ha-blueprint
+    image: ghcr.io/home-assistant/home-assistant:stable
+    ports:
+      - "15123:8123"
+    volumes:
+      - ./config:/config
+    environment:
+      - TZ=Asia/Taipei
+    restart: unless-stopped

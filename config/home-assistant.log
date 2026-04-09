@@ -1,0 +1,5 @@
+2026-04-09 18:00:00.721 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/api/'. (Python-urllib/3.12)
+2026-04-09 18:00:11.564 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/auth/token'. (Python-urllib/3.12)
+2026-04-09 18:00:25.953 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/auth/token'. (curl/8.5.0)
+2026-04-09 18:00:26.066 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/auth/token'. (curl/8.5.0)
+2026-04-09 18:01:02.438 ERROR (MainThread) [homeassistant.components.http.data_validator] Data does not match schema: required key not provided @ data['redirect_uri']
