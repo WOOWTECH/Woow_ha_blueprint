@@ -2104,6 +2104,13 @@
             "should_expose": true
           }
         }
+      },
+      "binary_sensor.stress_motion_003": {
+        "assistants": {
+          "conversation": {
+            "should_expose": false
+          }
+        }
       }
     }
   }

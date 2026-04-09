@@ -1,23 +1,45 @@
-r1_19_light_loop:
-  alias: R1 Light Loop
+dt_light_loop:
+  alias: DT-light-loop
   use_blueprint:
     input:
-      brightness_1: 200
-      cycle_count: 2
+      brightness_1: 255
+      brightness_2: 128
+      brightness_3: 0
+      color_rgb_1:
+      - 0
+      - 0
+      - 0
+      color_rgb_2:
+      - 0
+      - 0
+      - 0
+      color_rgb_3:
+      - 0
+      - 0
+      - 0
+      color_temp_1: 4000
+      color_temp_2: 2700
+      color_temp_3: 4000
+      cycle_count: 1
       hold_seconds: 1
       light_list:
-      - light.stress_light_001
-      - light.stress_light_002
+      - light.stress_light_007
+      - light.stress_light_008
       state_1: true
-      transition_seconds: 1
+      state_2: true
+      state_3: false
+      sync_mode: false
+      transition_seconds: 0.5
     path: woowtech/light_loop.yaml
-r1_20_scene_loop:
-  alias: R1 Scene Loop
+dt_scene_loop:
+  alias: DT-scene-loop
   use_blueprint:
     input:
-      interval_time: 2
-      loop_count: 2
+      execution_mode: sequential
+      interval_time: 1
+      loop_count: 1
       scenes:
       - scene.stress_scene_001_kitchen
-      - scene.stress_scene_002_bedroom
+      - scene.stress_scene_002_kitchen
+      transition_time: 1
     path: woowtech/scene_loop.yaml
