@@ -1,16 +1,39 @@
 blueprint:
   name: 場景循環控制 / Scene Loop Control
   description: |
-    統一的場景循環控制藍圖，支援兩種執行模式與循環功能。
+    場景循環控制腳本：對多個場景執行依序輪播或同時啟動，支援過渡時間與循環次數。
+    Scene Loop Control script: sequentially cycles or simultaneously activates multiple scenes with transition time and loop count.
 
-    Unified scene loop control blueprint supporting two execution modes and loop functionality.
+    ## 功能說明 / Functional Description
+    此腳本藍圖可控制一組場景實體的執行方式。支援兩種模式：「依序執行」逐一啟動場景並在每個場景間等待固定間隔，
+    可設定循環次數重複整個序列；「同時執行」一次性啟動所有場景（忽略間隔與循環次數）。所有場景啟動時可套用過渡時間。
+    This script blueprint controls execution of a list of scene entities. Two modes: "sequential" activates scenes one-by-one with
+    configurable interval between each, repeatable for multiple cycles; "simultaneous" activates all scenes at once (ignoring interval
+    and loop count). All scene activations support a transition time parameter.
 
-    執行模式 / Execution Modes:
-    • sequential: 依序執行，每個場景之間有固定間隔時間
-    • simultaneous: 同時執行所有場景
+    ## 呼叫方式 / Invocation
+    透過 script.turn_on 服務呼叫或從自動化(automation)觸發。腳本模式為 restart（重新呼叫會中斷並重新執行）。
+    空場景清單時腳本會立即結束（內建空清單防護）。
+    Called via script.turn_on service or triggered from automations. Script mode is "restart" (re-invocation interrupts and restarts).
+    Empty scene list causes immediate exit (built-in empty list guard).
 
-    Sequential: Execute scenes one-by-one with interval between each.
-    Simultaneous: Execute all scenes at the same time.
+    ## 輸入參數 / Inputs
+    - **scenes** (必填/Required): 要執行的場景實體清單，domain: scene，支援多選
+    - **execution_mode** (選填/Optional, 預設 "sequential"): "sequential"=依序執行 / "simultaneous"=同時執行
+    - **transition_time** (選填/Optional, 預設 2s): 場景啟動的漸變過渡秒數 (0-300)
+    - **interval_time** (選填/Optional, 預設 5s): 依序模式下場景之間的等待秒數 (0-300)，同時模式無效
+    - **loop_count** (選填/Optional, 預設 1): 依序模式下序列重複次數 (1-50)，同時模式固定為1次
+
+    ## 執行效果 / Effects
+    依序模式：外層迴圈依 loop_count 重複，內層迴圈逐一呼叫 scene.turn_on 並等待 interval_time。
+    同時模式：一次對所有場景呼叫 scene.turn_on，loop_count 強制為 1，忽略 interval_time。
+    Sequential: outer loop repeats by loop_count, inner loop calls scene.turn_on per scene with interval_time delay.
+    Simultaneous: single scene.turn_on call targeting all scenes, loop_count forced to 1, interval_time ignored.
+
+    ## 典型應用場景 / Use Cases
+    - 情境輪播：客廳場景每30秒切換（閱讀→電影→用餐）/ Living room scene rotation every 30s (reading->movie->dining)
+    - 一鍵啟動多場景：同時執行客廳+臥室+走廊場景 / One-tap multi-room activation simultaneously
+    - 展示/Demo模式：循環展示所有預設場景給訪客觀看 / Demo mode cycling through all preset scenes for visitors
   domain: script
   author: WOOW TECH CO., LTD.
 

@@ -1,9 +1,39 @@
 blueprint:
   name: 燈光循環控制 / Light Loop Control
   description: |
-    統一的燈光循環控制藍圖，支援12種燈光模式、同步/非同步執行、RGB顏色與色溫控制。
+    燈光循環控制腳本：以12組可自訂模式依序循環控制多盞燈，支援同步/非同步、RGB與色溫。
+    Light Loop Control script: cycles through up to 12 user-defined modes on multiple lights with sync/async, RGB and color-temp support.
 
-    Unified light loop control blueprint supporting 12 lighting modes, sync/async execution, RGB colors and color temperature.
+    ## 功能說明 / Functional Description
+    此腳本藍圖可對一組燈光實體依序執行最多12種預設模式。每種模式可獨立設定開/關狀態、亮度(1-255)、色溫(2000-6500K)或RGB顏色。
+    支援同步模式（逐盞控制，每盞間有延遲）與非同步模式（所有燈同時變化）。整個12模式序列可重複循環多次。
+    This script blueprint cycles a list of light entities through up to 12 preset modes. Each mode independently configures on/off state,
+    brightness (1-255), color temperature (2000-6500K Kelvin), or RGB color. Supports sync mode (sequential per-light with delay) and
+    async mode (all lights change simultaneously). The full 12-mode sequence can repeat for multiple cycles.
+
+    ## 呼叫方式 / Invocation
+    透過 script.turn_on 服務呼叫或從自動化(automation)觸發。腳本模式為 restart（重新呼叫會中斷並重新執行）。
+    Called via script.turn_on service or triggered from automations. Script mode is "restart" (re-invocation interrupts and restarts).
+
+    ## 輸入參數 / Inputs
+    - **light_list** (必填/Required): 要控制的燈光實體清單，domain: light，支援多選
+    - **sync_mode** (選填/Optional, 預設 true): true=同步逐盞控制, false=非同步全部同時
+    - **sync_delay** (選填/Optional, 預設 0.5s): 同步模式下每盞燈之間的延遲秒數 (0-30)
+    - **transition_seconds** (選填/Optional, 預設 1s): 燈光狀態漸變過渡時間 (0-30)
+    - **hold_seconds** (選填/Optional, 預設 2s): 每個模式完成後的停留時間 (0-60)
+    - **cycle_count** (選填/Optional, 預設 1): 整個12模式序列的重複次數 (1-50)
+    - **模式 1-12 / Mode 1-12** (各含4參數): state_N(on/off), brightness_N(1-255), color_temp_N(2000-6500K), color_rgb_N([R,G,B], [0,0,0]=使用色溫)
+
+    ## 執行效果 / Effects
+    外層迴圈依 cycle_count 重複；內層迴圈遍歷12個模式，跳過 state=false 的模式（關燈）。
+    RGB 非 [0,0,0] 時使用 rgb_color，否則使用 color_temp_kelvin。每個模式執行後停留 hold_seconds。
+    Outer loop repeats by cycle_count; inner loop iterates 12 modes. Modes with state=false turn lights off.
+    Non-black RGB uses rgb_color; otherwise color_temp_kelvin is used. Each mode holds for hold_seconds after execution.
+
+    ## 典型應用場景 / Use Cases
+    - 派對/節慶燈光秀：設定多種 RGB 顏色循環，營造動態氛圍 / Party/holiday light shows with dynamic RGB cycling
+    - 日夜模擬：逐步從暖色溫過渡到冷色溫再到關燈 / Day-night simulation transitioning warm-to-cool color temps
+    - 展示空間輪播：多盞射燈依序亮滅突顯不同展品 / Showroom spotlight rotation highlighting different exhibits
   domain: script
   input:
     # ═══════════════════════════════════════════════════════════════

@@ -1,10 +1,34 @@
 blueprint:
   name: 場景循環 - 簡易版
-  description: >
-    透過虛擬開關控制無限循環：
-      • 依勾選順序播放多個 Scene
-      • 統一 transition 秒數與延遲秒數
-      • 可選擇時間條件與額外全域條件
+  description: |
+    透過 input_boolean 虛擬開關控制多個 Scene 的無限循環播放（簡易版：統一延遲與轉場時間）。
+
+    ## 功能說明 / Functional Description
+    本 Blueprint 讓使用者透過一個 input_boolean 開關啟動／停止 Scene 循環播放。
+    所有 Scene 共用相同的 transition（淡入淡出）秒數與 delay（間隔等待）秒數。
+    This blueprint loops through a list of scenes indefinitely while an input_boolean is ON,
+    applying uniform transition and delay timing between each scene activation.
+
+    ## 觸發方式 / Trigger
+    input_boolean 從 off 變為 on 時觸發。關閉該開關即停止循環。
+
+    ## 輸入參數 / Inputs
+    - **input_boolean_entity**（必填）: 控制循環啟停的虛擬開關（domain: input_boolean）
+    - **scenes**（必填）: 要循環播放的 Scene 清單，依勾選順序播放（domain: scene, 可複選）
+    - **delay_between**（選填，預設 0）: 兩個 Scene 之間的等待秒數（0-3600）
+    - **transition_seconds**（選填，預設 0）: Scene 淡入淡出秒數（0-3600），0 表示不淡入淡出
+    - **after_this_time / before_this_time**（選填）: 限制執行的時間區間，預設全天
+    - **condition_weekday**（選填）: 限制生效的星期，預設每天
+    - **global_conditions**（選填）: 額外全域條件，可加入任意條件類型
+
+    ## 執行效果 / Effects
+    依序對每個 Scene 呼叫 scene.turn_on（帶 transition 參數），每個 Scene 之間等待指定秒數。
+    外層無限迴圈持續檢查 input_boolean 是否仍為 on；關閉即中止。模式為 restart。
+
+    ## 典型應用場景 / Use Cases
+    - 展示燈光：商店或展覽空間自動循環切換多組燈光場景
+    - 氣氛營造：居家派對中循環播放不同色彩場景
+    - 節日裝飾：聖誕燈飾按順序循環變換效果
   domain: automation
   author: WOOW TECH CO., LTD.
 

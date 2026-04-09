@@ -1,6 +1,34 @@
 blueprint:
   name: 感應開關燈
-  description: 感應器在指定時間偵測到有人時開啟設備，沒人時關閉 (支援 light / switch / input_boolean)
+  description: |
+    二元感應器 (PIR/人體偵測) 觸發開關燈/設備的自動化藍圖。
+
+    ## 功能說明 / Functional Description
+    當 binary_sensor 偵測到人 (off→on) 時自動開啟目標設備；
+    偵測不到人持續指定秒數後 (on→off + delay) 自動關閉設備。
+    支援 light、switch、input_boolean 三種 domain 的設備控制。
+    Motion/PIR sensor triggered automation: turns on devices when presence
+    detected, turns off after configurable no-motion timeout.
+
+    ## 觸發方式 / Trigger
+    - binary_sensor off→on: 立即觸發開啟動作 (id: pir_on)
+    - binary_sensor on→off + 持續 N 秒: 觸發關閉動作 (id: pir_off)
+
+    ## 輸入參數 / Inputs
+    - **my_sensor_entity** (必填): binary_sensor 實體
+    - **target_entities** (必填，可複選): 目標設備 (light/switch/input_boolean)
+    - **pir_no_detect_wait_time** (選填，預設 60 秒): 無人持續多久後關閉
+    - **after_this_time / before_this_time** (選填): 生效時間窗口
+    - **condition_weekday** (選填): 生效星期，預設每天
+    - **global_conditions** (選填): 額外全域條件
+
+    ## 執行效果 / Effects
+    有人→開啟全部目標設備；無人超時→關閉全部目標設備。
+
+    ## 典型應用場景 / Use Cases
+    - 走廊/玄關 PIR 感應自動開關燈，離開後 60 秒熄燈
+    - 廁所人體感應開燈開抽風扇，無人後自動關閉
+    - 僅在夜間時段 (如 18:00-06:00) 啟用感應開燈
   domain: automation
   author: WOOW TECH CO., LTD. - Matt
   source_url: https://github.com/WOOWTECH/HA_blueprint_binary_sensor_trigger_light

@@ -1,26 +1,59 @@
 blueprint:
   name: 環境數值控制器
   description: |
-    自動將環境數值（溫度、濕度、CO2、光照等）控制在理想範圍內。
+    環境數值遲滯控制器，以雙閾值 (hysteresis) 機制維持感測值在理想範圍內。
 
-    【運作原理圖】
+    ## 功能說明 / Functional Description
+    自動將環境數值 (溫度、濕度、CO2、光照等) 控制在理想範圍內。透過四個
+    numeric_state 觸發點 (過高啟動/停止、過低啟動/停止) 實現遲滯控制，
+    防止設備在臨界值附近反覆開關。Hysteresis-based environment value
+    controller with dual-threshold (high/low) control using numeric_state
+    triggers and configurable dead-band to prevent relay chattering.
+
+    【運作原理圖 / Operation Diagram】
     ┌─────────────────────────────────────────┐
     │   數值過高區域 → 啟動「降低數值」設備      │
     │   (溫度→風扇, 濕度→除濕, CO2→通風)       │
     ├─────────────────────────────────────────┤
-    │   ↑ 🔴 過高啟動值                        │
-    │   ↓ 🟢 過高停止值 ← 緩衝區               │
+    │   ↑ 過高啟動值 (threshold_high_on)       │
+    │   ↓ 過高停止值 (threshold_high_off)      │
+    │         ← 緩衝區 / dead-band →          │
     ├─────────────────────────────────────────┤
     │              理想區域 (無動作)            │
     ├─────────────────────────────────────────┤
-    │   ↑ 🟢 過低停止值 ← 緩衝區               │
-    │   ↓ 🔴 過低啟動值                        │
+    │   ↑ 過低停止值 (threshold_low_off)       │
+    │   ↓ 過低啟動值 (threshold_low_on)        │
+    │         ← 緩衝區 / dead-band →          │
     ├─────────────────────────────────────────┤
     │   數值過低區域 → 啟動「提升數值」設備      │
     │   (溫度→暖氣, 濕度→加濕, 光照→開燈)      │
     └─────────────────────────────────────────┘
 
-    緩衝區設計可防止設備在臨界值附近反覆開關。
+    ## 觸發方式 / Trigger
+    - platform: numeric_state，共 4 組觸發 ID:
+      high_on (above high_on值), high_off (below high_off值),
+      low_on (below low_on值), low_off (above low_off值)
+    - 每組觸發均支援 trigger_duration 延遲，避免感測器波動誤觸發
+
+    ## 輸入參數 / Inputs
+    - **numeric_sensor_entity** (必填): 數值感測器 (domain: sensor)
+    - **trigger_duration** (選填, 預設 0): 數值持續超過閾值多久才觸發
+    - **threshold_high_on/off** (選填, 預設 40/38): 過高啟動/停止閾值
+    - **threshold_low_on/off** (選填, 預設 30/32): 過低啟動/停止閾值
+    - **high_start/stop_entities** (選填): 過高時啟動/恢復的 Scene/Script
+    - **low_start/stop_entities** (選填): 過低時啟動/恢復的 Scene/Script
+    - **after/before_this_time, condition_weekday** (選填): 時間與星期條件
+    - **global_conditions** (選填): 額外自訂條件
+
+    ## 執行效果 / Effects
+    1. 根據觸發 ID 執行對應的 Scene/Script (homeassistant.turn_on)
+    2. 僅在 entities 清單非空時才執行動作，空清單自動跳過
+    3. 緩衝區設計確保設備不會在臨界值附近反覆開關
+
+    ## 典型應用場景 / Use Cases
+    - 溫室/種植箱溫濕度自動控制 (風扇+加濕器)
+    - 室內 CO2 濃度管控 (通風扇自動啟停)
+    - 伺服器機房溫度監控 (冷氣+告警)
   domain: automation
   author: WOOW TECH CO., LTD.
   homeassistant:
