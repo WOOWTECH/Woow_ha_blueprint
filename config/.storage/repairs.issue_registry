@@ -2110,6 +2110,13 @@
         "domain": "template",
         "is_persistent": false,
         "issue_id": "deprecate_legacy_templates_cover_stress_cover_050_5625fcf3a70151376eb04976e745b508"
+      },
+      {
+        "created": "2026-04-09T11:32:11.079834+00:00",
+        "dismissed_version": null,
+        "domain": "automation",
+        "is_persistent": false,
+        "issue_id": "automation.r1_calendar_trigger_validation_failed_blueprint"
       }
     ]
   }

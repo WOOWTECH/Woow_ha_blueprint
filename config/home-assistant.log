@@ -1,52 +1,64 @@
-2026-04-09 18:34:01.712 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.7). Requested URL: '/api/'. (curl/8.5.0)
-2026-04-09 18:34:01.962 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.964 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.965 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.965 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.966 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.966 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.967 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.968 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.968 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.969 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.969 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.970 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.970 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.971 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.971 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.971 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.972 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.972 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.973 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.973 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.974 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.975 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.976 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.977 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.977 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.978 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.978 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.979 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.979 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.979 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.980 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.987 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.987 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.988 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.988 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.989 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.989 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.990 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.990 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.991 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.992 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.992 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.993 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.993 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.994 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:01.994 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 21.0
-2026-04-09 18:34:01.995 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 22.0
-2026-04-09 18:34:01.995 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 23.0
-2026-04-09 18:34:01.996 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 24.0
-2026-04-09 18:34:01.996 WARNING (MainThread) [homeassistant.components.generic_thermostat.climate] No previously saved temperature, setting to 20.0
-2026-04-09 18:34:03.382 ERROR (SyncWorker_5) [aiodhcpwatcher] Cannot watch for dhcp packets: [Errno 1] Operation not permitted
+2026-04-09 19:26:57.449 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.8). Requested URL: '/api/'. (curl/8.5.0)
+2026-04-09 19:26:59.865 ERROR (SyncWorker_6) [aiodhcpwatcher] Cannot watch for dhcp packets: [Errno 1] Operation not permitted
+2026-04-09 19:32:10.123 ERROR (MainThread) [homeassistant.components.automation] Blueprint '行事曆行程觸發多場景 / 多腳本（duration offset 版）' generated invalid automation with inputs {'my_calendar_entity': ['calendar.calendar_1'], 'target_entities_start': ['scene.stress_scene_004_office']}: value should be a string for dictionary value @ data['options']['entity_id']. Got None
+2026-04-09 19:32:11.081 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R1 Greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-04-09 19:32:11.081 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R1 Greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-04-09 19:32:11.082 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R1 Greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-04-09 19:32:11.082 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R1 Greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-04-09 19:32:20.663 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_010_balcony are missing or not currently available
+2026-04-09 19:32:20.964 WARNING (MainThread) [homeassistant.helpers.template] Template variable warning: 'None' has no attribute 'state' when rendering '{{ trigger.from_state.state }}'
+2026-04-09 19:32:21.881 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] R1 Light Sync Cover Fan: Choose at step 2: choice 2: If at step 1: Error executing script. Error for call_service at pos 1: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:32:21.882 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] R1 Light Sync Cover Fan: Choose at step 2: choice 2: Error executing script. Error for if at pos 1: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:32:21.882 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] R1 Light Sync Cover Fan: Error executing script. Error for choose at pos 2: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:32:21.882 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] Error while executing automation automation.r1_light_sync_cover_fan: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:32:32.190 ERROR (MainThread) [homeassistant.components.automation] Blueprint '行事曆行程觸發多場景 / 多腳本（duration offset 版）' generated invalid automation with inputs {'my_calendar_entity': ['calendar.calendar_1'], 'target_entities_start': ['scene.stress_scene_004_office']}: value should be a string for dictionary value @ data['options']['entity_id']. Got None
+2026-04-09 19:32:32.353 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R2 Greenhouse Wide' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_002
+2026-04-09 19:32:32.353 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R2 Greenhouse Wide' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_002
+2026-04-09 19:32:32.353 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R2 Greenhouse Wide' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_002
+2026-04-09 19:32:32.353 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'R2 Greenhouse Wide' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_002
+2026-04-09 19:32:41.630 ERROR (MainThread) [homeassistant.components.generic_thermostat.climate] Unable to update from sensor: could not convert string to float: 'off'
+2026-04-09 19:32:41.631 ERROR (MainThread) [homeassistant.components.generic_thermostat.climate] Unable to update from sensor: could not convert string to float: 'off'
+2026-04-09 19:32:41.633 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error in 'R1 Greenhouse' trigger: In 'numeric_state' condition: entity sensor.stress_temp_001 state 'off' cannot be processed as a number
+2026-04-09 19:32:41.634 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error in 'R1 Greenhouse' trigger: In 'numeric_state' condition: entity sensor.stress_temp_001 state 'off' cannot be processed as a number
+2026-04-09 19:32:41.634 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error in 'R1 Greenhouse' trigger: In 'numeric_state' condition: entity sensor.stress_temp_001 state 'off' cannot be processed as a number
+2026-04-09 19:32:41.634 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error in 'R1 Greenhouse' trigger: In 'numeric_state' condition: entity sensor.stress_temp_001 state 'off' cannot be processed as a number
+2026-04-09 19:32:44.560 ERROR (MainThread) [homeassistant.components.automation] Blueprint '行事曆行程觸發多場景 / 多腳本（duration offset 版）' generated invalid automation with inputs {'my_calendar_entity': ['calendar.calendar_1'], 'target_entities_start': ['scene.stress_scene_004_office']}: value should be a string for dictionary value @ data['options']['entity_id']. Got None
+2026-04-09 19:32:49.723 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_015_gym are missing or not currently available
+2026-04-09 19:32:50.730 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_016_patio are missing or not currently available
+2026-04-09 19:32:55.773 ERROR (MainThread) [homeassistant.components.automation] Blueprint '行事曆行程觸發多場景 / 多腳本（duration offset 版）' generated invalid automation with inputs {'my_calendar_entity': ['calendar.calendar_1'], 'target_entities_start': ['scene.stress_scene_004_office']}: value should be a string for dictionary value @ data['options']['entity_id']. Got None
+2026-04-09 19:33:07.365 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:07.365 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:07.450 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:07.450 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:07.525 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:07.526 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:07.903 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:07.904 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:07.905 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_010_balcony are missing or not currently available
+2026-04-09 19:33:07.984 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:07.984 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:08.003 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_015_gym are missing or not currently available
+2026-04-09 19:33:08.071 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:08.073 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:08.075 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_016_patio are missing or not currently available
+2026-04-09 19:33:08.683 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:08.684 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:08.737 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:08.738 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:08.800 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:08.801 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:08.802 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_010_balcony are missing or not currently available
+2026-04-09 19:33:08.811 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_015_gym are missing or not currently available
+2026-04-09 19:33:08.859 WARNING (MainThread) [homeassistant.components.automation.r2_switch_30x30] R2 Switch 30x30: Already running
+2026-04-09 19:33:08.861 WARNING (MainThread) [homeassistant.components.automation.r3_100_switches_lights] R3 100 Switches Lights: Already running
+2026-04-09 19:33:08.862 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_016_patio are missing or not currently available
+2026-04-09 19:33:08.871 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] R1 Light Sync Cover Fan: Choose at step 2: choice 2: If at step 1: Error executing script. Error for call_service at pos 1: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:33:08.871 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] R1 Light Sync Cover Fan: Choose at step 2: choice 2: Error executing script. Error for if at pos 1: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:33:08.872 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] R1 Light Sync Cover Fan: Error executing script. Error for choose at pos 2: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:33:08.873 ERROR (MainThread) [homeassistant.components.automation.r1_light_sync_cover_fan] Error while executing automation automation.r1_light_sync_cover_fan: Entity cover.stress_cover_001 does not support action cover.set_cover_position
+2026-04-09 19:33:08.904 ERROR (MainThread) [homeassistant.components.automation.r3_light_sync_50c_50f] R3 Light Sync 50C 50F: Choose at step 2: choice 2: If at step 1: Error executing script. Error for call_service at pos 1: Entity cover.stress_cover_003 does not support action cover.set_cover_position
+2026-04-09 19:33:08.905 ERROR (MainThread) [homeassistant.components.automation.r3_light_sync_50c_50f] R3 Light Sync 50C 50F: Choose at step 2: choice 2: Error executing script. Error for if at pos 1: Entity cover.stress_cover_003 does not support action cover.set_cover_position
+2026-04-09 19:33:08.905 ERROR (MainThread) [homeassistant.components.automation.r3_light_sync_50c_50f] R3 Light Sync 50C 50F: Error executing script. Error for choose at pos 2: Entity cover.stress_cover_003 does not support action cover.set_cover_position
+2026-04-09 19:33:08.905 ERROR (MainThread) [homeassistant.components.automation.r3_light_sync_50c_50f] Error while executing automation automation.r3_light_sync_50c_50f: Entity cover.stress_cover_003 does not support action cover.set_cover_position
+2026-04-09 19:33:08.935 WARNING (MainThread) [homeassistant.helpers.template] Template variable warning: 'None' has no attribute 'state' when rendering '{{ trigger.from_state.state }}'
+2026-04-09 19:33:47.751 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.8). Requested URL: '/api/'. (curl/8.5.0)

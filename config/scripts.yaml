@@ -1,0 +1,23 @@
+r1_19_light_loop:
+  alias: R1 Light Loop
+  use_blueprint:
+    input:
+      brightness_1: 200
+      cycle_count: 2
+      hold_seconds: 1
+      light_list:
+      - light.stress_light_001
+      - light.stress_light_002
+      state_1: true
+      transition_seconds: 1
+    path: woowtech/light_loop.yaml
+r1_20_scene_loop:
+  alias: R1 Scene Loop
+  use_blueprint:
+    input:
+      interval_time: 2
+      loop_count: 2
+      scenes:
+      - scene.stress_scene_001_kitchen
+      - scene.stress_scene_002_bedroom
+    path: woowtech/scene_loop.yaml

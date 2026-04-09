@@ -10,6 +10,12 @@ homeassistant:
 # Default config includes frontend, api, automation, etc.
 default_config:
 
+# Automation from file
+automation: !include automations.yaml
+
+# Script from file (blueprint scripts)
+script: !include scripts.yaml
+
 # Logger
 logger:
   default: warning

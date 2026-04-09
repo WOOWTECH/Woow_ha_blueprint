@@ -1,0 +1,1014 @@
+- alias: R1 Adalight
+  id: r1_01_adalight
+  use_blueprint:
+    input:
+      light_entities:
+      - light.stress_light_001
+      - light.stress_light_002
+    path: woowtech/adalight.yaml
+- alias: R1 AdaScene Single
+  id: r1_02_adascene_single
+  use_blueprint:
+    input:
+      target_entities:
+      - scene.stress_scene_001_kitchen
+      time_event: '18:30:00'
+    path: woowtech/adascene_single.yaml
+- alias: R1 AdaScene Multi
+  id: r1_03_adascene_multi
+  use_blueprint:
+    input:
+      target_entities_morning:
+      - scene.stress_scene_001_kitchen
+      target_entities_noon:
+      - scene.stress_scene_002_bedroom
+      time_morning: 06:00:00
+      time_noon: '12:00:00'
+    path: woowtech/adascene_multi.yaml
+- alias: R1 Binary Sensor Light
+  id: r1_04_bs_trigger_light
+  use_blueprint:
+    input:
+      my_sensor_entity: binary_sensor.stress_motion_001
+      pir_no_detect_wait_time: 30
+      target_entities:
+      - light.stress_light_001
+      - light.stress_light_002
+    path: woowtech/binary_sensor_trigger_light.yaml
+- alias: R1 Binary Sensor Things
+  id: r1_05_bs_trigger_things
+  use_blueprint:
+    input:
+      my_sensor_entity: binary_sensor.stress_motion_002
+      on_target_entities:
+      - scene.stress_scene_003_bathroom
+    path: woowtech/binary_sensor_trigger_things.yaml
+- alias: R1 Calendar Trigger
+  id: r1_06_calendar
+  use_blueprint:
+    input:
+      my_calendar_entity:
+      - calendar.calendar_1
+      target_entities_start:
+      - scene.stress_scene_004_office
+    path: woowtech/calendar_trigger_things.yaml
+- alias: R1 Entity State Notify
+  id: r1_07_entity_notify
+  use_blueprint:
+    input:
+      trigger_entities:
+      - sensor.stress_temp_001
+    path: woowtech/entity_state_trigger_notify.yaml
+- alias: R1 Greenhouse
+  id: r1_08_greenhouse
+  use_blueprint:
+    input:
+      high_start_entities:
+      - scene.stress_scene_005_garage
+      low_start_entities:
+      - scene.stress_scene_006_hallway
+      numeric_sensor_entity: sensor.stress_temp_001
+      threshold_high_off: 33
+      threshold_high_on: 35
+      threshold_low_off: 20
+      threshold_low_on: 18
+    path: woowtech/greenhouse.yaml
+- alias: R1 Light Sync Cover Fan
+  id: r1_09_light_sync
+  use_blueprint:
+    input:
+      light_entities:
+      - light.stress_light_003
+      pct_entities:
+      - cover.stress_cover_001
+      - fan.stress_fan_001
+    path: woowtech/light_sync_cover_and_fan.yaml
+- alias: R1 Scenes Loop Detail
+  id: r1_10_scenes_loop_detail
+  use_blueprint:
+    input:
+      hold_time_1: 5
+      hold_time_2: 5
+      input_boolean_entity: input_boolean.stress_bool_001
+      scene_entity_1:
+      - scene.stress_scene_001_kitchen
+      scene_entity_2:
+      - scene.stress_scene_002_bedroom
+      transition_time_1: 2
+      transition_time_2: 2
+    path: woowtech/scenes_loop_detail.yaml
+- alias: R1 Scenes Loop Simple
+  id: r1_11_scenes_loop_simple
+  use_blueprint:
+    input:
+      delay_between: 5
+      input_boolean_entity: input_boolean.stress_bool_002
+      scenes:
+      - scene.stress_scene_001_kitchen
+      - scene.stress_scene_002_bedroom
+    path: woowtech/scenes_loop_simple.yaml
+- alias: R1 Switch Trigger Lights
+  id: r1_12_switch_lights
+  use_blueprint:
+    input:
+      switch_entities:
+      - switch.stress_switch_001
+      target_entities:
+      - light.stress_light_010
+      - light.stress_light_011
+    path: woowtech/switch_trigger_lights.yaml
+- alias: R1 Switch Trigger Things
+  id: r1_13_switch_things
+  use_blueprint:
+    input:
+      switch_entities:
+      - switch.stress_switch_002
+      target_entities:
+      - scene.stress_scene_010_balcony
+    path: woowtech/switch_trigger_things.yaml
+- alias: R1 Sync Climate
+  id: r1_14_sync_climate
+  use_blueprint:
+    input:
+      sync_entities:
+      - climate.heatpump
+      - climate.hvac
+      - climate.ecobee
+    path: woowtech/sync_climate.yaml
+- alias: R1 Time Pattern Simple
+  id: r1_15_time_simple
+  use_blueprint:
+    input:
+      interval_seconds_pattern: /30
+      target_entities:
+      - scene.stress_scene_007_dining_room
+    path: woowtech/time_pattern_trigger_things_simple.yaml
+- alias: R1 Time Pattern Complex
+  id: r1_16_time_complex
+  use_blueprint:
+    input:
+      interval_seconds_pattern: /45
+      target_entities:
+      - scene.stress_scene_008_balcony
+    path: woowtech/time_pattern_trigger_things_complex.yaml
+- alias: R1 Todo Trigger Notify
+  id: r1_17_todo
+  use_blueprint:
+    input:
+      todo_entities:
+      - todo.shopping_list
+    path: woowtech/todo_trigger_notify.yaml
+- alias: R1 Voice Trigger Things
+  id: r1_18_voice
+  use_blueprint:
+    input:
+      my_voice_trigger:
+      - 派對模式
+      target_entities:
+      - scene.stress_scene_009_attic
+    path: woowtech/voice_trigger_things.yaml
+- alias: R2 Adalight 50 Lights
+  id: r2_01_adalight_50
+  use_blueprint:
+    input:
+      light_entities:
+      - light.stress_light_001
+      - light.stress_light_002
+      - light.stress_light_003
+      - light.stress_light_004
+      - light.stress_light_005
+      - light.stress_light_006
+      - light.stress_light_007
+      - light.stress_light_008
+      - light.stress_light_009
+      - light.stress_light_010
+      - light.stress_light_011
+      - light.stress_light_012
+      - light.stress_light_013
+      - light.stress_light_014
+      - light.stress_light_015
+      - light.stress_light_016
+      - light.stress_light_017
+      - light.stress_light_018
+      - light.stress_light_019
+      - light.stress_light_020
+      - light.stress_light_021
+      - light.stress_light_022
+      - light.stress_light_023
+      - light.stress_light_024
+      - light.stress_light_025
+      - light.stress_light_026
+      - light.stress_light_027
+      - light.stress_light_028
+      - light.stress_light_029
+      - light.stress_light_030
+      - light.stress_light_031
+      - light.stress_light_032
+      - light.stress_light_033
+      - light.stress_light_034
+      - light.stress_light_035
+      - light.stress_light_036
+      - light.stress_light_037
+      - light.stress_light_038
+      - light.stress_light_039
+      - light.stress_light_040
+      - light.stress_light_041
+      - light.stress_light_042
+      - light.stress_light_043
+      - light.stress_light_044
+      - light.stress_light_045
+      - light.stress_light_046
+      - light.stress_light_047
+      - light.stress_light_048
+      - light.stress_light_049
+      - light.stress_light_050
+    path: woowtech/adalight.yaml
+- alias: R2 Switch 30x30
+  id: r2_02_switch_30x30
+  use_blueprint:
+    input:
+      switch_entities:
+      - switch.stress_switch_001
+      - switch.stress_switch_002
+      - switch.stress_switch_003
+      - switch.stress_switch_004
+      - switch.stress_switch_005
+      - switch.stress_switch_006
+      - switch.stress_switch_007
+      - switch.stress_switch_008
+      - switch.stress_switch_009
+      - switch.stress_switch_010
+      - switch.stress_switch_011
+      - switch.stress_switch_012
+      - switch.stress_switch_013
+      - switch.stress_switch_014
+      - switch.stress_switch_015
+      - switch.stress_switch_016
+      - switch.stress_switch_017
+      - switch.stress_switch_018
+      - switch.stress_switch_019
+      - switch.stress_switch_020
+      - switch.stress_switch_021
+      - switch.stress_switch_022
+      - switch.stress_switch_023
+      - switch.stress_switch_024
+      - switch.stress_switch_025
+      - switch.stress_switch_026
+      - switch.stress_switch_027
+      - switch.stress_switch_028
+      - switch.stress_switch_029
+      - switch.stress_switch_030
+      target_entities:
+      - light.stress_light_050
+      - light.stress_light_051
+      - light.stress_light_052
+      - light.stress_light_053
+      - light.stress_light_054
+      - light.stress_light_055
+      - light.stress_light_056
+      - light.stress_light_057
+      - light.stress_light_058
+      - light.stress_light_059
+      - light.stress_light_060
+      - light.stress_light_061
+      - light.stress_light_062
+      - light.stress_light_063
+      - light.stress_light_064
+      - light.stress_light_065
+      - light.stress_light_066
+      - light.stress_light_067
+      - light.stress_light_068
+      - light.stress_light_069
+      - light.stress_light_070
+      - light.stress_light_071
+      - light.stress_light_072
+      - light.stress_light_073
+      - light.stress_light_074
+      - light.stress_light_075
+      - light.stress_light_076
+      - light.stress_light_077
+      - light.stress_light_078
+      - light.stress_light_079
+    path: woowtech/switch_trigger_lights.yaml
+- alias: R2 Scenes Loop 20
+  id: r2_03_scenes_20
+  use_blueprint:
+    input:
+      delay_between: 2
+      input_boolean_entity: input_boolean.stress_bool_010
+      scenes:
+      - scene.stress_scene_001_bedroom
+      - scene.stress_scene_002_bathroom
+      - scene.stress_scene_003_office
+      - scene.stress_scene_004_garage
+      - scene.stress_scene_005_kitchen
+      - scene.stress_scene_006_bedroom
+      - scene.stress_scene_007_bathroom
+      - scene.stress_scene_008_office
+      - scene.stress_scene_009_garage
+      - scene.stress_scene_010_kitchen
+      - scene.stress_scene_011_bedroom
+      - scene.stress_scene_012_bathroom
+      - scene.stress_scene_013_office
+      - scene.stress_scene_014_garage
+      - scene.stress_scene_015_kitchen
+      - scene.stress_scene_016_bedroom
+      - scene.stress_scene_017_bathroom
+      - scene.stress_scene_018_office
+      - scene.stress_scene_019_garage
+      - scene.stress_scene_020_kitchen
+    path: woowtech/scenes_loop_simple.yaml
+- alias: R2 Sync Climate All
+  id: r2_04_sync_climate_all
+  use_blueprint:
+    input:
+      sync_entities:
+      - climate.heatpump
+      - climate.hvac
+      - climate.ecobee
+    path: woowtech/sync_climate.yaml
+- alias: R2 Multi Motion Sensors
+  id: r2_05_bs_multi_motion
+  use_blueprint:
+    input:
+      my_sensor_entity: binary_sensor.stress_motion_010
+      pir_no_detect_wait_time: 10
+      target_entities:
+      - light.stress_light_020
+      - light.stress_light_021
+      - light.stress_light_022
+      - light.stress_light_023
+      - light.stress_light_024
+      - light.stress_light_025
+      - light.stress_light_026
+      - light.stress_light_027
+      - light.stress_light_028
+      - light.stress_light_029
+      - light.stress_light_030
+      - light.stress_light_031
+      - light.stress_light_032
+      - light.stress_light_033
+      - light.stress_light_034
+      - light.stress_light_035
+      - light.stress_light_036
+      - light.stress_light_037
+      - light.stress_light_038
+      - light.stress_light_039
+    path: woowtech/binary_sensor_trigger_light.yaml
+- alias: R2 Greenhouse Wide
+  id: r2_06_greenhouse_wide
+  use_blueprint:
+    input:
+      high_start_entities:
+      - scene.stress_scene_020_pantry
+      high_stop_entities:
+      - scene.stress_scene_021_garden
+      low_start_entities:
+      - scene.stress_scene_022_library
+      low_stop_entities:
+      - scene.stress_scene_023_theater
+      numeric_sensor_entity: sensor.stress_temp_002
+      threshold_high_off: 38
+      threshold_high_on: 40
+      threshold_low_off: 12
+      threshold_low_on: 10
+    path: woowtech/greenhouse.yaml
+- alias: R2 Entity Notify Multi
+  id: r2_07_notify_multi
+  use_blueprint:
+    input:
+      trigger_entities:
+      - sensor.stress_temp_001
+      - sensor.stress_temp_002
+      - sensor.stress_temp_003
+      - sensor.stress_temp_004
+      - sensor.stress_temp_005
+      - sensor.stress_temp_006
+      - sensor.stress_temp_007
+      - sensor.stress_temp_008
+      - sensor.stress_temp_009
+      - sensor.stress_temp_010
+    path: woowtech/entity_state_trigger_notify.yaml
+- alias: R2 GC Time Condition
+  id: r2_gc_01
+  use_blueprint:
+    input:
+      after_this_time: 00:00:00
+      before_this_time: '23:59:59'
+      switch_entities:
+      - switch.stress_switch_005
+      target_entities:
+      - scene.stress_scene_015_gym
+    path: woowtech/switch_trigger_things.yaml
+- alias: R2 GC Weekday Only
+  id: r2_gc_02
+  use_blueprint:
+    input:
+      condition_weekday:
+      - mon
+      - tue
+      - wed
+      - thu
+      - fri
+      switch_entities:
+      - switch.stress_switch_006
+      target_entities:
+      - scene.stress_scene_016_patio
+    path: woowtech/switch_trigger_things.yaml
+- alias: R2 GC Night Window
+  id: r2_gc_03
+  use_blueprint:
+    input:
+      after_this_time: '18:00:00'
+      before_this_time: 06:00:00
+      my_sensor_entity: binary_sensor.stress_motion_015
+      target_entities:
+      - light.stress_light_030
+    path: woowtech/binary_sensor_trigger_light.yaml
+- alias: R3 100 Switches Lights
+  id: r3_01_100_switches
+  use_blueprint:
+    input:
+      switch_entities:
+      - switch.stress_switch_001
+      - switch.stress_switch_002
+      - switch.stress_switch_003
+      - switch.stress_switch_004
+      - switch.stress_switch_005
+      - switch.stress_switch_006
+      - switch.stress_switch_007
+      - switch.stress_switch_008
+      - switch.stress_switch_009
+      - switch.stress_switch_010
+      - switch.stress_switch_011
+      - switch.stress_switch_012
+      - switch.stress_switch_013
+      - switch.stress_switch_014
+      - switch.stress_switch_015
+      - switch.stress_switch_016
+      - switch.stress_switch_017
+      - switch.stress_switch_018
+      - switch.stress_switch_019
+      - switch.stress_switch_020
+      - switch.stress_switch_021
+      - switch.stress_switch_022
+      - switch.stress_switch_023
+      - switch.stress_switch_024
+      - switch.stress_switch_025
+      - switch.stress_switch_026
+      - switch.stress_switch_027
+      - switch.stress_switch_028
+      - switch.stress_switch_029
+      - switch.stress_switch_030
+      - switch.stress_switch_031
+      - switch.stress_switch_032
+      - switch.stress_switch_033
+      - switch.stress_switch_034
+      - switch.stress_switch_035
+      - switch.stress_switch_036
+      - switch.stress_switch_037
+      - switch.stress_switch_038
+      - switch.stress_switch_039
+      - switch.stress_switch_040
+      - switch.stress_switch_041
+      - switch.stress_switch_042
+      - switch.stress_switch_043
+      - switch.stress_switch_044
+      - switch.stress_switch_045
+      - switch.stress_switch_046
+      - switch.stress_switch_047
+      - switch.stress_switch_048
+      - switch.stress_switch_049
+      - switch.stress_switch_050
+      - switch.stress_switch_051
+      - switch.stress_switch_052
+      - switch.stress_switch_053
+      - switch.stress_switch_054
+      - switch.stress_switch_055
+      - switch.stress_switch_056
+      - switch.stress_switch_057
+      - switch.stress_switch_058
+      - switch.stress_switch_059
+      - switch.stress_switch_060
+      - switch.stress_switch_061
+      - switch.stress_switch_062
+      - switch.stress_switch_063
+      - switch.stress_switch_064
+      - switch.stress_switch_065
+      - switch.stress_switch_066
+      - switch.stress_switch_067
+      - switch.stress_switch_068
+      - switch.stress_switch_069
+      - switch.stress_switch_070
+      - switch.stress_switch_071
+      - switch.stress_switch_072
+      - switch.stress_switch_073
+      - switch.stress_switch_074
+      - switch.stress_switch_075
+      - switch.stress_switch_076
+      - switch.stress_switch_077
+      - switch.stress_switch_078
+      - switch.stress_switch_079
+      - switch.stress_switch_080
+      - switch.stress_switch_081
+      - switch.stress_switch_082
+      - switch.stress_switch_083
+      - switch.stress_switch_084
+      - switch.stress_switch_085
+      - switch.stress_switch_086
+      - switch.stress_switch_087
+      - switch.stress_switch_088
+      - switch.stress_switch_089
+      - switch.stress_switch_090
+      - switch.stress_switch_091
+      - switch.stress_switch_092
+      - switch.stress_switch_093
+      - switch.stress_switch_094
+      - switch.stress_switch_095
+      - switch.stress_switch_096
+      - switch.stress_switch_097
+      - switch.stress_switch_098
+      - switch.stress_switch_099
+      - switch.stress_switch_100
+      target_entities:
+      - light.stress_light_001
+      - light.stress_light_002
+      - light.stress_light_003
+      - light.stress_light_004
+      - light.stress_light_005
+      - light.stress_light_006
+      - light.stress_light_007
+      - light.stress_light_008
+      - light.stress_light_009
+      - light.stress_light_010
+      - light.stress_light_011
+      - light.stress_light_012
+      - light.stress_light_013
+      - light.stress_light_014
+      - light.stress_light_015
+      - light.stress_light_016
+      - light.stress_light_017
+      - light.stress_light_018
+      - light.stress_light_019
+      - light.stress_light_020
+      - light.stress_light_021
+      - light.stress_light_022
+      - light.stress_light_023
+      - light.stress_light_024
+      - light.stress_light_025
+      - light.stress_light_026
+      - light.stress_light_027
+      - light.stress_light_028
+      - light.stress_light_029
+      - light.stress_light_030
+      - light.stress_light_031
+      - light.stress_light_032
+      - light.stress_light_033
+      - light.stress_light_034
+      - light.stress_light_035
+      - light.stress_light_036
+      - light.stress_light_037
+      - light.stress_light_038
+      - light.stress_light_039
+      - light.stress_light_040
+      - light.stress_light_041
+      - light.stress_light_042
+      - light.stress_light_043
+      - light.stress_light_044
+      - light.stress_light_045
+      - light.stress_light_046
+      - light.stress_light_047
+      - light.stress_light_048
+      - light.stress_light_049
+      - light.stress_light_050
+      - light.stress_light_051
+      - light.stress_light_052
+      - light.stress_light_053
+      - light.stress_light_054
+      - light.stress_light_055
+      - light.stress_light_056
+      - light.stress_light_057
+      - light.stress_light_058
+      - light.stress_light_059
+      - light.stress_light_060
+      - light.stress_light_061
+      - light.stress_light_062
+      - light.stress_light_063
+      - light.stress_light_064
+      - light.stress_light_065
+      - light.stress_light_066
+      - light.stress_light_067
+      - light.stress_light_068
+      - light.stress_light_069
+      - light.stress_light_070
+      - light.stress_light_071
+      - light.stress_light_072
+      - light.stress_light_073
+      - light.stress_light_074
+      - light.stress_light_075
+      - light.stress_light_076
+      - light.stress_light_077
+      - light.stress_light_078
+      - light.stress_light_079
+      - light.stress_light_080
+      - light.stress_light_081
+      - light.stress_light_082
+      - light.stress_light_083
+      - light.stress_light_084
+      - light.stress_light_085
+      - light.stress_light_086
+      - light.stress_light_087
+      - light.stress_light_088
+      - light.stress_light_089
+      - light.stress_light_090
+      - light.stress_light_091
+      - light.stress_light_092
+      - light.stress_light_093
+      - light.stress_light_094
+      - light.stress_light_095
+      - light.stress_light_096
+      - light.stress_light_097
+      - light.stress_light_098
+      - light.stress_light_099
+      - light.stress_light_100
+    path: woowtech/switch_trigger_lights.yaml
+- alias: R3 Scenes Loop 100
+  id: r3_02_100_scenes
+  use_blueprint:
+    input:
+      delay_between: 1
+      input_boolean_entity: input_boolean.stress_bool_050
+      scenes:
+      - scene.stress_scene_001_bedroom
+      - scene.stress_scene_002_bathroom
+      - scene.stress_scene_003_office
+      - scene.stress_scene_004_garage
+      - scene.stress_scene_005_kitchen
+      - scene.stress_scene_006_bedroom
+      - scene.stress_scene_007_bathroom
+      - scene.stress_scene_008_office
+      - scene.stress_scene_009_garage
+      - scene.stress_scene_010_kitchen
+      - scene.stress_scene_011_bedroom
+      - scene.stress_scene_012_bathroom
+      - scene.stress_scene_013_office
+      - scene.stress_scene_014_garage
+      - scene.stress_scene_015_kitchen
+      - scene.stress_scene_016_bedroom
+      - scene.stress_scene_017_bathroom
+      - scene.stress_scene_018_office
+      - scene.stress_scene_019_garage
+      - scene.stress_scene_020_kitchen
+      - scene.stress_scene_021_bedroom
+      - scene.stress_scene_022_bathroom
+      - scene.stress_scene_023_office
+      - scene.stress_scene_024_garage
+      - scene.stress_scene_025_kitchen
+      - scene.stress_scene_026_bedroom
+      - scene.stress_scene_027_bathroom
+      - scene.stress_scene_028_office
+      - scene.stress_scene_029_garage
+      - scene.stress_scene_030_kitchen
+      - scene.stress_scene_031_bedroom
+      - scene.stress_scene_032_bathroom
+      - scene.stress_scene_033_office
+      - scene.stress_scene_034_garage
+      - scene.stress_scene_035_kitchen
+      - scene.stress_scene_036_bedroom
+      - scene.stress_scene_037_bathroom
+      - scene.stress_scene_038_office
+      - scene.stress_scene_039_garage
+      - scene.stress_scene_040_kitchen
+      - scene.stress_scene_041_bedroom
+      - scene.stress_scene_042_bathroom
+      - scene.stress_scene_043_office
+      - scene.stress_scene_044_garage
+      - scene.stress_scene_045_kitchen
+      - scene.stress_scene_046_bedroom
+      - scene.stress_scene_047_bathroom
+      - scene.stress_scene_048_office
+      - scene.stress_scene_049_garage
+      - scene.stress_scene_050_kitchen
+      - scene.stress_scene_051_bedroom
+      - scene.stress_scene_052_bathroom
+      - scene.stress_scene_053_office
+      - scene.stress_scene_054_garage
+      - scene.stress_scene_055_kitchen
+      - scene.stress_scene_056_bedroom
+      - scene.stress_scene_057_bathroom
+      - scene.stress_scene_058_office
+      - scene.stress_scene_059_garage
+      - scene.stress_scene_060_kitchen
+      - scene.stress_scene_061_bedroom
+      - scene.stress_scene_062_bathroom
+      - scene.stress_scene_063_office
+      - scene.stress_scene_064_garage
+      - scene.stress_scene_065_kitchen
+      - scene.stress_scene_066_bedroom
+      - scene.stress_scene_067_bathroom
+      - scene.stress_scene_068_office
+      - scene.stress_scene_069_garage
+      - scene.stress_scene_070_kitchen
+      - scene.stress_scene_071_bedroom
+      - scene.stress_scene_072_bathroom
+      - scene.stress_scene_073_office
+      - scene.stress_scene_074_garage
+      - scene.stress_scene_075_kitchen
+      - scene.stress_scene_076_bedroom
+      - scene.stress_scene_077_bathroom
+      - scene.stress_scene_078_office
+      - scene.stress_scene_079_garage
+      - scene.stress_scene_080_kitchen
+      - scene.stress_scene_081_bedroom
+      - scene.stress_scene_082_bathroom
+      - scene.stress_scene_083_office
+      - scene.stress_scene_084_garage
+      - scene.stress_scene_085_kitchen
+      - scene.stress_scene_086_bedroom
+      - scene.stress_scene_087_bathroom
+      - scene.stress_scene_088_office
+      - scene.stress_scene_089_garage
+      - scene.stress_scene_090_kitchen
+      - scene.stress_scene_091_bedroom
+      - scene.stress_scene_092_bathroom
+      - scene.stress_scene_093_office
+      - scene.stress_scene_094_garage
+      - scene.stress_scene_095_kitchen
+      - scene.stress_scene_096_bedroom
+      - scene.stress_scene_097_bathroom
+      - scene.stress_scene_098_office
+      - scene.stress_scene_099_garage
+      - scene.stress_scene_100_kitchen
+    path: woowtech/scenes_loop_simple.yaml
+- alias: R3 Light Sync 50C 50F
+  id: r3_03_50c_50f
+  use_blueprint:
+    input:
+      light_entities:
+      - light.stress_light_050
+      pct_entities:
+      - cover.stress_cover_001
+      - cover.stress_cover_002
+      - cover.stress_cover_003
+      - cover.stress_cover_004
+      - cover.stress_cover_005
+      - cover.stress_cover_006
+      - cover.stress_cover_007
+      - cover.stress_cover_008
+      - cover.stress_cover_009
+      - cover.stress_cover_010
+      - cover.stress_cover_011
+      - cover.stress_cover_012
+      - cover.stress_cover_013
+      - cover.stress_cover_014
+      - cover.stress_cover_015
+      - cover.stress_cover_016
+      - cover.stress_cover_017
+      - cover.stress_cover_018
+      - cover.stress_cover_019
+      - cover.stress_cover_020
+      - cover.stress_cover_021
+      - cover.stress_cover_022
+      - cover.stress_cover_023
+      - cover.stress_cover_024
+      - cover.stress_cover_025
+      - cover.stress_cover_026
+      - cover.stress_cover_027
+      - cover.stress_cover_028
+      - cover.stress_cover_029
+      - cover.stress_cover_030
+      - cover.stress_cover_031
+      - cover.stress_cover_032
+      - cover.stress_cover_033
+      - cover.stress_cover_034
+      - cover.stress_cover_035
+      - cover.stress_cover_036
+      - cover.stress_cover_037
+      - cover.stress_cover_038
+      - cover.stress_cover_039
+      - cover.stress_cover_040
+      - cover.stress_cover_041
+      - cover.stress_cover_042
+      - cover.stress_cover_043
+      - cover.stress_cover_044
+      - cover.stress_cover_045
+      - cover.stress_cover_046
+      - cover.stress_cover_047
+      - cover.stress_cover_048
+      - cover.stress_cover_049
+      - cover.stress_cover_050
+      - fan.stress_fan_001
+      - fan.stress_fan_002
+      - fan.stress_fan_003
+      - fan.stress_fan_004
+      - fan.stress_fan_005
+      - fan.stress_fan_006
+      - fan.stress_fan_007
+      - fan.stress_fan_008
+      - fan.stress_fan_009
+      - fan.stress_fan_010
+      - fan.stress_fan_011
+      - fan.stress_fan_012
+      - fan.stress_fan_013
+      - fan.stress_fan_014
+      - fan.stress_fan_015
+      - fan.stress_fan_016
+      - fan.stress_fan_017
+      - fan.stress_fan_018
+      - fan.stress_fan_019
+      - fan.stress_fan_020
+      - fan.stress_fan_021
+      - fan.stress_fan_022
+      - fan.stress_fan_023
+      - fan.stress_fan_024
+      - fan.stress_fan_025
+      - fan.stress_fan_026
+      - fan.stress_fan_027
+      - fan.stress_fan_028
+      - fan.stress_fan_029
+      - fan.stress_fan_030
+      - fan.stress_fan_031
+      - fan.stress_fan_032
+      - fan.stress_fan_033
+      - fan.stress_fan_034
+      - fan.stress_fan_035
+      - fan.stress_fan_036
+      - fan.stress_fan_037
+      - fan.stress_fan_038
+      - fan.stress_fan_039
+      - fan.stress_fan_040
+      - fan.stress_fan_041
+      - fan.stress_fan_042
+      - fan.stress_fan_043
+      - fan.stress_fan_044
+      - fan.stress_fan_045
+      - fan.stress_fan_046
+      - fan.stress_fan_047
+      - fan.stress_fan_048
+      - fan.stress_fan_049
+      - fan.stress_fan_050
+    path: woowtech/light_sync_cover_and_fan.yaml
+- alias: R3 50 Motion Lights
+  id: r3_04_50_motion
+  use_blueprint:
+    input:
+      my_sensor_entity: binary_sensor.stress_motion_025
+      pir_no_detect_wait_time: 5
+      target_entities:
+      - light.stress_light_001
+      - light.stress_light_002
+      - light.stress_light_003
+      - light.stress_light_004
+      - light.stress_light_005
+      - light.stress_light_006
+      - light.stress_light_007
+      - light.stress_light_008
+      - light.stress_light_009
+      - light.stress_light_010
+      - light.stress_light_011
+      - light.stress_light_012
+      - light.stress_light_013
+      - light.stress_light_014
+      - light.stress_light_015
+      - light.stress_light_016
+      - light.stress_light_017
+      - light.stress_light_018
+      - light.stress_light_019
+      - light.stress_light_020
+      - light.stress_light_021
+      - light.stress_light_022
+      - light.stress_light_023
+      - light.stress_light_024
+      - light.stress_light_025
+      - light.stress_light_026
+      - light.stress_light_027
+      - light.stress_light_028
+      - light.stress_light_029
+      - light.stress_light_030
+      - light.stress_light_031
+      - light.stress_light_032
+      - light.stress_light_033
+      - light.stress_light_034
+      - light.stress_light_035
+      - light.stress_light_036
+      - light.stress_light_037
+      - light.stress_light_038
+      - light.stress_light_039
+      - light.stress_light_040
+      - light.stress_light_041
+      - light.stress_light_042
+      - light.stress_light_043
+      - light.stress_light_044
+      - light.stress_light_045
+      - light.stress_light_046
+      - light.stress_light_047
+      - light.stress_light_048
+      - light.stress_light_049
+      - light.stress_light_050
+    path: woowtech/binary_sensor_trigger_light.yaml
+- alias: R3 Adalight 100
+  id: r3_05_adalight_100
+  use_blueprint:
+    input:
+      light_entities:
+      - light.stress_light_001
+      - light.stress_light_002
+      - light.stress_light_003
+      - light.stress_light_004
+      - light.stress_light_005
+      - light.stress_light_006
+      - light.stress_light_007
+      - light.stress_light_008
+      - light.stress_light_009
+      - light.stress_light_010
+      - light.stress_light_011
+      - light.stress_light_012
+      - light.stress_light_013
+      - light.stress_light_014
+      - light.stress_light_015
+      - light.stress_light_016
+      - light.stress_light_017
+      - light.stress_light_018
+      - light.stress_light_019
+      - light.stress_light_020
+      - light.stress_light_021
+      - light.stress_light_022
+      - light.stress_light_023
+      - light.stress_light_024
+      - light.stress_light_025
+      - light.stress_light_026
+      - light.stress_light_027
+      - light.stress_light_028
+      - light.stress_light_029
+      - light.stress_light_030
+      - light.stress_light_031
+      - light.stress_light_032
+      - light.stress_light_033
+      - light.stress_light_034
+      - light.stress_light_035
+      - light.stress_light_036
+      - light.stress_light_037
+      - light.stress_light_038
+      - light.stress_light_039
+      - light.stress_light_040
+      - light.stress_light_041
+      - light.stress_light_042
+      - light.stress_light_043
+      - light.stress_light_044
+      - light.stress_light_045
+      - light.stress_light_046
+      - light.stress_light_047
+      - light.stress_light_048
+      - light.stress_light_049
+      - light.stress_light_050
+      - light.stress_light_051
+      - light.stress_light_052
+      - light.stress_light_053
+      - light.stress_light_054
+      - light.stress_light_055
+      - light.stress_light_056
+      - light.stress_light_057
+      - light.stress_light_058
+      - light.stress_light_059
+      - light.stress_light_060
+      - light.stress_light_061
+      - light.stress_light_062
+      - light.stress_light_063
+      - light.stress_light_064
+      - light.stress_light_065
+      - light.stress_light_066
+      - light.stress_light_067
+      - light.stress_light_068
+      - light.stress_light_069
+      - light.stress_light_070
+      - light.stress_light_071
+      - light.stress_light_072
+      - light.stress_light_073
+      - light.stress_light_074
+      - light.stress_light_075
+      - light.stress_light_076
+      - light.stress_light_077
+      - light.stress_light_078
+      - light.stress_light_079
+      - light.stress_light_080
+      - light.stress_light_081
+      - light.stress_light_082
+      - light.stress_light_083
+      - light.stress_light_084
+      - light.stress_light_085
+      - light.stress_light_086
+      - light.stress_light_087
+      - light.stress_light_088
+      - light.stress_light_089
+      - light.stress_light_090
+      - light.stress_light_091
+      - light.stress_light_092
+      - light.stress_light_093
+      - light.stress_light_094
+      - light.stress_light_095
+      - light.stress_light_096
+      - light.stress_light_097
+      - light.stress_light_098
+      - light.stress_light_099
+      - light.stress_light_100
+    path: woowtech/adalight.yaml
