@@ -1,0 +1,108 @@
+blueprint:
+  name: 語音指令觸發多場景 / 多腳本（conversation 版）
+  description: 透過舊版 Conversation 語音指令，批次啟動 Scene 與 / 或 Script；支援時間 / 星期 / 全域條件
+  domain: automation
+  author: WOOW TECH CO., LTD. - Matt
+
+  input:
+    # ─── 語音指令清單 ───────────────────────
+    voice:
+      name: 語音指令
+      icon: mdi:account-voice
+      collapsed: true
+      input:
+        my_voice_trigger:
+          name: 指令 (一行一句，不限數量)
+          description: |
+            在此輸入要觸發的完整語音句子，每行一個。
+          default: 派對模式
+          selector:
+            text:
+              multiple: true
+
+    # ─── 目標 Scene / Script ──────────────
+    target:
+      name: 目標執行
+      icon: mdi:play-circle
+      collapsed: true
+      input:
+        target_entities:
+          name: 目標 Scene / Script
+          description: 選擇要執行的 Scene 和/或 Script（可多選）
+          default: []
+          selector:
+            entity:
+              multiple: true
+              filter:
+                - domain: scene
+                - domain: script
+
+    # ─── 時間條件 (選填) ───────────────────
+    condition_time:
+      name: 執行時間 (選填)
+      icon: mdi:clock-time-five-outline
+      collapsed: true
+      input:
+        after_this_time:
+          name: 開始時間
+          default: "00:00:00"
+          selector: { time: {} }
+        before_this_time:
+          name: 結束時間
+          default: "23:59:59"
+          selector: { time: {} }
+        condition_weekday:
+          name: 生效星期
+          default: [mon, tue, wed, thu, fri, sat, sun]
+          selector:
+            select:
+              multiple: true
+              mode: list
+              options:
+                - { label: 週一, value: mon }
+                - { label: 週二, value: tue }
+                - { label: 週三, value: wed }
+                - { label: 週四, value: thu }
+                - { label: 週五, value: fri }
+                - { label: 週六, value: sat }
+                - { label: 週日, value: sun }
+
+    # ─── Global Conditions (選填) ──────────
+    global_conditions_settings:
+      name: Global Conditions (選填)
+      icon: mdi:earth
+      collapsed: true
+      input:
+        global_conditions:
+          name: Global Conditions
+          description: 任何額外條件皆可設定（留空則不檢查）
+          default: []
+          selector:
+            condition: {}
+
+# ─── 變數 ────────────────────────────────
+variables:
+  _targets: !input target_entities
+
+# ─── 觸發：Conversation (多指令) ──────────
+trigger:
+  - platform: conversation
+    command: !input my_voice_trigger
+
+# ─── 條件：時間 / 星期 / Global ───────────
+condition:
+  - condition: time
+    after: !input after_this_time
+    before: !input before_this_time
+    weekday: !input condition_weekday
+  - condition: !input global_conditions
+
+# ─── 動作 ────────────────────────────────
+action:
+  - if: "{{ _targets | length > 0 }}"
+    then:
+      - service: homeassistant.turn_on
+        target:
+          entity_id: "{{ _targets }}"
+
+mode: single

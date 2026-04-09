@@ -1,0 +1,213 @@
+blueprint:
+  name: 場景循環控制 / Scene Loop Control
+  description: |
+    統一的場景循環控制藍圖，支援兩種執行模式與循環功能。
+
+    Unified scene loop control blueprint supporting two execution modes and loop functionality.
+
+    執行模式 / Execution Modes:
+    • sequential: 依序執行，每個場景之間有固定間隔時間
+    • simultaneous: 同時執行所有場景
+
+    Sequential: Execute scenes one-by-one with interval between each.
+    Simultaneous: Execute all scenes at the same time.
+  domain: script
+  author: WOOW TECH CO., LTD.
+
+  input:
+    # ═══════════════════════════════════════════════════════════════
+    # 場景選擇 / Scene Selection
+    # ═══════════════════════════════════════════════════════════════
+    scene_settings:
+      name: 場景設定 / Scene Settings
+      icon: mdi:palette
+      collapsed: false
+      input:
+        scenes:
+          name: 場景清單 / Scene List
+          description: |
+            選擇要執行的場景（可多選）。
+
+            Select scenes to execute (multiple selection allowed).
+          default: []
+          selector:
+            entity:
+              domain: scene
+              multiple: true
+
+    # ═══════════════════════════════════════════════════════════════
+    # 執行模式 / Execution Mode
+    # ═══════════════════════════════════════════════════════════════
+    mode_settings:
+      name: 執行模式 / Execution Mode
+      icon: mdi:cog-play
+      collapsed: true
+      input:
+        execution_mode:
+          name: 執行模式 / Execution Mode
+          description: |
+            選擇場景執行方式：
+
+            • sequential (依序執行): 場景依序執行，每個場景之間有固定間隔時間
+            • simultaneous (同時執行): 所有場景同時啟動
+
+            Choose how scenes are executed:
+
+            • sequential: Execute scenes one-by-one with interval between each
+            • simultaneous: Execute all scenes at the same time
+          default: sequential
+          selector:
+            select:
+              mode: dropdown
+              options:
+                - label: "依序執行 / Sequential"
+                  value: sequential
+                - label: "同時執行 / Simultaneous"
+                  value: simultaneous
+
+    # ═══════════════════════════════════════════════════════════════
+    # 時序設定 / Timing Settings
+    # ═══════════════════════════════════════════════════════════════
+    timing_settings:
+      name: 時序設定 / Timing Settings
+      icon: mdi:timer-cog
+      collapsed: true
+      input:
+        transition_time:
+          name: 過渡時間（秒）/ Transition Time (seconds)
+          description: |
+            場景啟動時的漸變過渡時間，適用於所有場景。
+            設為 0 表示立即切換。
+
+            Fade transition time when activating scenes, applies to all scenes.
+            Set to 0 for instant switching.
+          default: 2
+          selector:
+            number:
+              min: 0
+              max: 300
+              step: 1
+              unit_of_measurement: s
+
+        interval_time:
+          name: 場景間隔時間（秒）/ Interval Between Scenes (seconds)
+          description: |
+            「依序執行」模式下，每個場景之間的等待時間。
+            「同時執行」模式下此設定無效。
+
+            Wait time between scenes in "Sequential" mode.
+            This setting is ignored in "Simultaneous" mode.
+          default: 5
+          selector:
+            number:
+              min: 0
+              max: 300
+              step: 1
+              unit_of_measurement: s
+
+    # ═══════════════════════════════════════════════════════════════
+    # 循環設定 / Loop Settings
+    # ═══════════════════════════════════════════════════════════════
+    loop_settings:
+      name: 循環設定 / Loop Settings
+      icon: mdi:repeat
+      collapsed: true
+      input:
+        loop_count:
+          name: 循環次數 / Loop Count
+          description: |
+            「依序執行」模式下，整個場景序列的重複執行次數。
+            設為 1 表示只執行一次。
+            注意：「同時執行」模式下此設定無效（僅執行一次）。
+
+            Number of times to repeat the entire scene sequence in "Sequential" mode.
+            Set to 1 to run only once.
+            Note: This setting is ignored in "Simultaneous" mode (runs only once).
+          default: 1
+          selector:
+            number:
+              min: 1
+              max: 50
+              step: 1
+
+# ═══════════════════════════════════════════════════════════════════
+# Script 本體 / Script Body
+# ═══════════════════════════════════════════════════════════════════
+mode: restart
+
+variables:
+  # 場景設定 / Scene settings
+  _scenes: !input scenes
+  _mode: !input execution_mode
+
+  # 時序設定 / Timing settings
+  _transition: !input transition_time
+  _interval: !input interval_time
+
+  # 循環設定 / Loop settings
+  _loop_count: !input loop_count
+
+sequence:
+  # ═════════════════════════════════════════════════════════════════
+  # 空清單檢查 / Empty list guard
+  # ═════════════════════════════════════════════════════════════════
+  - condition: template
+    value_template: "{{ _scenes | length > 0 }}"
+
+  # ═════════════════════════════════════════════════════════════════
+  # 外層循環：重複執行整個序列 / Outer loop: repeat entire sequence
+  # ═════════════════════════════════════════════════════════════════
+  - alias: "循環執行場景序列 / Loop through scene sequence"
+    repeat:
+      count: "{{ 1 if _mode == 'simultaneous' else _loop_count }}"
+      sequence:
+        # ═══════════════════════════════════════════════════════════
+        # 根據模式執行 / Execute based on mode
+        # ═══════════════════════════════════════════════════════════
+        - choose:
+            # ─────────────────────────────────────────────────────────
+            # 模式 1: 依序執行 / Mode 1: Sequential
+            # ─────────────────────────────────────────────────────────
+            - conditions:
+                - condition: template
+                  value_template: "{{ _mode == 'sequential' }}"
+              sequence:
+                - alias: "依序執行 / Sequential execution"
+                  repeat:
+                    for_each: "{{ _scenes }}"
+                    sequence:
+                      - action: scene.turn_on
+                        target:
+                          entity_id: "{{ repeat.item }}"
+                        data:
+                          transition: "{{ _transition }}"
+                      - delay:
+                          seconds: "{{ _interval }}"
+
+            # ─────────────────────────────────────────────────────────
+            # 模式 2: 同時執行 / Mode 2: Simultaneous
+            # ─────────────────────────────────────────────────────────
+            - conditions:
+                - condition: template
+                  value_template: "{{ _mode == 'simultaneous' }}"
+              sequence:
+                - alias: "同時執行所有場景 / Execute all scenes simultaneously"
+                  action: scene.turn_on
+                  target:
+                    entity_id: "{{ _scenes }}"
+                  data:
+                    transition: "{{ _transition }}"
+
+          # 預設：依序執行（如果模式無效）/ Default: sequential (if invalid mode)
+          default:
+            - alias: "預設依序執行 / Default sequential execution"
+              repeat:
+                for_each: "{{ _scenes }}"
+                sequence:
+                  - action: scene.turn_on
+                    target:
+                      entity_id: "{{ repeat.item }}"
+                    data:
+                      transition: "{{ _transition }}"
+                  - delay:
+                      seconds: "{{ _interval }}"

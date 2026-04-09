@@ -5,20 +5,9 @@ homeassistant:
   time_zone: Asia/Taipei
   currency: TWD
 
-# Enable frontend
-frontend:
-
-# Enable API
-api:
-
-# Enable default config
+# Default config includes frontend, api, automation, etc.
 default_config:
 
 # Logger
 logger:
   default: info
-
-# HTTP configuration
-http:
-  server_port: 8123
-  use_x_forwarded_for: false

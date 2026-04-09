@@ -1,0 +1,141 @@
+blueprint:
+  name: 感應開關燈
+  description: 感應器在指定時間偵測到有人時開啟設備，沒人時關閉 (支援 light / switch / input_boolean)
+  domain: automation
+  author: WOOW TECH CO., LTD. - Matt
+  source_url: https://github.com/WOOWTECH/HA_blueprint_binary_sensor_trigger_light
+  homeassistant:
+    min_version: "2024.6.0"
+
+  input:
+    # ─── 感應器與等待時間 ─────────────────────
+    binary:
+      name: 感應器
+      collapsed: true
+      input:
+        my_sensor_entity:
+          name: 感應器 (Binary Sensor)
+          selector:
+            entity:
+              filter:
+                domain: binary_sensor
+    pir_no:
+      name: 無人持續時間
+      collapsed: true
+      input:
+        pir_no_detect_wait_time:
+          name: 無人持續時間 (秒)
+          default: 60
+          selector:
+            number:
+              mode: slider
+              min: 0
+              max: 1800
+              step: 1
+
+    # ─── 目標設備：可多選 light / switch / input_boolean ──
+    target:
+      name: 目標設備
+      collapsed: true
+      input:
+        target_entities:
+          name: 目標設備
+          description: 勾選要控制的 light / switch / input_boolean
+          selector:
+            entity:
+              multiple: true
+              filter:
+                domain:
+                  - light
+                  - switch
+                  - input_boolean
+
+    # ─── 時間條件 (選填) ──────────────────────
+    condition_time:
+      name: 執行時間 (選填)
+      icon: mdi:clock-time-five-outline
+      collapsed: true
+      input:
+        after_this_time:
+          name: 開始時間
+          default: "00:00:00"
+          selector: { time: {} }
+        before_this_time:
+          name: 結束時間
+          default: "23:59:59"
+          selector: { time: {} }
+        condition_weekday:
+          name: 生效星期
+          default: [mon, tue, wed, thu, fri, sat, sun]
+          selector:
+            select:
+              multiple: true
+              mode: list
+              options:
+                - { label: 週一, value: mon }
+                - { label: 週二, value: tue }
+                - { label: 週三, value: wed }
+                - { label: 週四, value: thu }
+                - { label: 週五, value: fri }
+                - { label: 週六, value: sat }
+                - { label: 週日, value: sun }
+
+    # ─── 額外全域條件 (選填) ──────────────────
+    global_conditions_settings:
+      name: 額外全域條件 (選填)
+      icon: mdi:earth
+      collapsed: true
+      input:
+        global_conditions:
+          name: 額外全域條件
+          description: 可新增任意條件類型，如：狀態條件、數值條件、範本條件、裝置條件等
+          default: []
+          selector: { condition: {} }
+
+# ─── 變數 ───────────────────────────────────
+variables:
+  _my_sensor_entity: !input my_sensor_entity
+  _target_entities: !input target_entities
+  _pir_no_detect_wait_time: !input pir_no_detect_wait_time
+
+# ─── 觸發 ───────────────────────────────────
+trigger:
+  - platform: state
+    entity_id: !input my_sensor_entity
+    from: "off"
+    to: "on"
+    id: pir_on
+  - platform: state
+    entity_id: !input my_sensor_entity
+    from: "on"
+    to: "off"
+    id: pir_off
+    for:
+      seconds: !input pir_no_detect_wait_time
+
+# ─── 條件 ───────────────────────────────────
+condition:
+  - condition: time
+    after: !input after_this_time
+    before: !input before_this_time
+    weekday: !input condition_weekday
+  - condition: !input global_conditions
+
+# ─── 動作 ───────────────────────────────────
+action:
+  - choose:
+      # ── 有人 ────────────────────────────
+      - conditions: "{{ trigger.id == 'pir_on' }}"
+        sequence:
+          - service: homeassistant.turn_on
+            target:
+              entity_id: "{{ _target_entities }}"
+
+      # ── 無人超時 ──────────────────────────
+      - conditions: "{{ trigger.id == 'pir_off' }}"
+        sequence:
+          - service: homeassistant.turn_off
+            target:
+              entity_id: "{{ _target_entities }}"
+
+mode: single

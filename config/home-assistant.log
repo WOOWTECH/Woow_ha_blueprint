@@ -1,5 +1,187 @@
-2026-04-09 18:00:00.721 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/api/'. (Python-urllib/3.12)
-2026-04-09 18:00:11.564 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/auth/token'. (Python-urllib/3.12)
-2026-04-09 18:00:25.953 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/auth/token'. (curl/8.5.0)
-2026-04-09 18:00:26.066 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.2). Requested URL: '/auth/token'. (curl/8.5.0)
-2026-04-09 18:01:02.438 ERROR (MainThread) [homeassistant.components.http.data_validator] Data does not match schema: required key not provided @ data['redirect_uri']
+2026-04-09 18:14:32.476 INFO (MainThread) [homeassistant.setup] Setting up http
+2026-04-09 18:14:32.546 INFO (MainThread) [homeassistant.setup] Setup of domain system_log took 0.07 seconds
+2026-04-09 18:14:32.546 INFO (MainThread) [homeassistant.setup] Setup of domain logger took 0.07 seconds
+2026-04-09 18:14:32.546 INFO (MainThread) [homeassistant.setup] Setup of domain http took 0.07 seconds
+2026-04-09 18:14:32.546 INFO (MainThread) [homeassistant.setup] Setting up websocket_api
+2026-04-09 18:14:32.547 INFO (MainThread) [homeassistant.setup] Setup of domain websocket_api took 0.00 seconds
+2026-04-09 18:14:32.547 INFO (MainThread) [homeassistant.setup] Setting up network
+2026-04-09 18:14:32.551 INFO (MainThread) [homeassistant.setup] Setup of domain network took 0.00 seconds
+2026-04-09 18:14:32.551 INFO (MainThread) [homeassistant.bootstrap] Setting up stage labs: {'labs'}; already set up: {}
+Dependencies: {}; already set up: {}
+2026-04-09 18:14:32.551 INFO (MainThread) [homeassistant.setup] Setting up labs
+2026-04-09 18:14:32.551 INFO (MainThread) [homeassistant.setup] Setup of domain labs took 0.00 seconds
+2026-04-09 18:14:32.551 INFO (MainThread) [homeassistant.bootstrap] Setting up stage frontend: {'frontend'}; already set up: {}
+Dependencies: {'lovelace', 'api', 'auth', 'onboarding', 'diagnostics', 'search', 'config', 'file_upload', 'device_automation', 'repairs'}; already set up: {'system_log', 'websocket_api', 'http'}
+2026-04-09 18:14:32.552 INFO (MainThread) [homeassistant.setup] Setting up auth
+2026-04-09 18:14:32.553 INFO (MainThread) [homeassistant.setup] Setup of domain auth took 0.00 seconds
+2026-04-09 18:14:32.553 INFO (MainThread) [homeassistant.setup] Setting up onboarding
+2026-04-09 18:14:32.554 INFO (MainThread) [homeassistant.setup] Setup of domain onboarding took 0.00 seconds
+2026-04-09 18:14:32.554 INFO (MainThread) [homeassistant.setup] Setting up lovelace
+2026-04-09 18:14:32.556 INFO (MainThread) [homeassistant.setup] Setup of domain lovelace took 0.00 seconds
+2026-04-09 18:14:32.557 INFO (MainThread) [homeassistant.setup] Setting up api
+2026-04-09 18:14:32.560 INFO (MainThread) [homeassistant.setup] Setup of domain api took 0.00 seconds
+2026-04-09 18:14:32.560 INFO (MainThread) [homeassistant.setup] Setting up diagnostics
+2026-04-09 18:14:32.561 INFO (MainThread) [homeassistant.setup] Setup of domain diagnostics took 0.00 seconds
+2026-04-09 18:14:32.561 INFO (MainThread) [homeassistant.setup] Setting up search
+2026-04-09 18:14:32.561 INFO (MainThread) [homeassistant.setup] Setup of domain search took 0.00 seconds
+2026-04-09 18:14:32.561 INFO (MainThread) [homeassistant.setup] Setting up config
+2026-04-09 18:14:32.565 INFO (MainThread) [homeassistant.setup] Setup of domain config took 0.00 seconds
+2026-04-09 18:14:32.565 INFO (MainThread) [homeassistant.setup] Setting up file_upload
+2026-04-09 18:14:32.566 INFO (MainThread) [homeassistant.setup] Setup of domain file_upload took 0.00 seconds
+2026-04-09 18:14:32.566 INFO (MainThread) [homeassistant.setup] Setting up device_automation
+2026-04-09 18:14:32.566 INFO (MainThread) [homeassistant.setup] Setup of domain device_automation took 0.00 seconds
+2026-04-09 18:14:32.567 INFO (MainThread) [homeassistant.setup] Setting up repairs
+2026-04-09 18:14:32.567 INFO (MainThread) [homeassistant.setup] Setup of domain repairs took 0.00 seconds
+2026-04-09 18:14:32.568 INFO (MainThread) [homeassistant.setup] Setting up frontend
+2026-04-09 18:14:32.576 INFO (MainThread) [homeassistant.setup] Setup of domain frontend took 0.01 seconds
+2026-04-09 18:14:32.576 INFO (MainThread) [homeassistant.bootstrap] Setting up stage recorder: {'recorder'}; already set up: {}
+Dependencies: {}; already set up: {}
+2026-04-09 18:14:32.577 INFO (MainThread) [homeassistant.setup] Setting up recorder
+2026-04-09 18:14:32.580 INFO (MainThread) [homeassistant.components.http] Now listening on port 8123
+2026-04-09 18:14:32.581 INFO (MainThread) [homeassistant.setup] Setup of domain http took 0.00 seconds
+2026-04-09 18:14:32.617 INFO (MainThread) [homeassistant.setup] Setup of domain recorder took 0.04 seconds
+2026-04-09 18:14:32.617 INFO (MainThread) [homeassistant.bootstrap] Nothing to set up in stage debugger: {'debugpy'}
+2026-04-09 18:14:32.617 INFO (MainThread) [homeassistant.bootstrap] Setting up stage zeroconf: {'zeroconf'}; already set up: {}
+Dependencies: {}; already set up: {'websocket_api', 'api', 'http', 'network'}
+2026-04-09 18:14:32.617 INFO (MainThread) [homeassistant.setup] Setting up zeroconf
+2026-04-09 18:14:32.626 INFO (MainThread) [homeassistant.components.zeroconf] Starting Zeroconf broadcast
+2026-04-09 18:14:32.626 INFO (MainThread) [homeassistant.setup] Setup of domain zeroconf took 0.01 seconds
+2026-04-09 18:14:32.626 INFO (MainThread) [homeassistant.bootstrap] Setting up stage 1: {'ssdp', 'bluetooth', 'usb', 'cloud', 'dhcp'}; already set up: {}
+Dependencies: {'web_rtc', 'ffmpeg', 'intent', 'backup', 'stt', 'webhook', 'conversation', 'tts', 'assist_pipeline', 'wake_word'}; already set up: {'websocket_api', 'auth', 'http', 'network', 'repairs'}
+2026-04-09 18:14:32.628 INFO (MainThread) [homeassistant.setup] Setting up backup
+2026-04-09 18:14:32.628 INFO (MainThread) [homeassistant.setup] Setting up webhook
+2026-04-09 18:14:32.629 INFO (MainThread) [homeassistant.setup] Setup of domain webhook took 0.00 seconds
+2026-04-09 18:14:32.632 INFO (MainThread) [homeassistant.setup] Setup of domain backup took 0.00 seconds
+2026-04-09 18:14:32.637 INFO (MainThread) [homeassistant.setup] Setting up wake_word
+2026-04-09 18:14:32.638 INFO (MainThread) [homeassistant.setup] Setup of domain wake_word took 0.00 seconds
+2026-04-09 18:14:32.655 INFO (MainThread) [homeassistant.setup] Setting up intent
+2026-04-09 18:14:32.656 INFO (MainThread) [homeassistant.setup] Setup of domain intent took 0.00 seconds
+2026-04-09 18:14:32.661 INFO (MainThread) [homeassistant.setup] Setting up ffmpeg
+2026-04-09 18:14:32.662 INFO (MainThread) [homeassistant.setup] Setup of domain ffmpeg took 0.00 seconds
+2026-04-09 18:14:32.669 INFO (MainThread) [homeassistant.setup] Setting up stt
+2026-04-09 18:14:32.670 INFO (MainThread) [homeassistant.setup] Setup of domain stt took 0.00 seconds
+2026-04-09 18:14:32.799 INFO (MainThread) [homeassistant.setup] Setting up ssdp
+2026-04-09 18:14:32.804 INFO (MainThread) [homeassistant.setup] Setup of domain ssdp took 0.01 seconds
+2026-04-09 18:14:32.865 INFO (MainThread) [homeassistant.setup] Setting up usb
+2026-04-09 18:14:32.866 INFO (MainThread) [homeassistant.setup] Setup of domain usb took 0.00 seconds
+2026-04-09 18:14:32.872 INFO (MainThread) [homeassistant.setup] Setting up web_rtc
+2026-04-09 18:14:32.872 INFO (MainThread) [homeassistant.setup] Setup of domain web_rtc took 0.00 seconds
+2026-04-09 18:14:32.950 INFO (MainThread) [homeassistant.setup] Setting up dhcp
+2026-04-09 18:14:32.951 INFO (MainThread) [homeassistant.setup] Setup of domain dhcp took 0.00 seconds
+2026-04-09 18:14:33.071 INFO (MainThread) [homeassistant.setup] Setting up conversation
+2026-04-09 18:14:33.072 INFO (MainThread) [homeassistant.setup] Setup of domain conversation took 0.00 seconds
+2026-04-09 18:14:33.105 INFO (MainThread) [homeassistant.setup] Setting up tts
+2026-04-09 18:14:33.110 INFO (MainThread) [homeassistant.setup] Setup of domain tts took 0.00 seconds
+2026-04-09 18:14:33.132 INFO (MainThread) [homeassistant.setup] Setting up bluetooth
+2026-04-09 18:14:33.185 INFO (MainThread) [homeassistant.setup] Setting up assist_pipeline
+2026-04-09 18:14:33.188 INFO (MainThread) [homeassistant.setup] Setup of domain assist_pipeline took 0.00 seconds
+2026-04-09 18:14:33.254 INFO (MainThread) [homeassistant.setup] Setup of domain bluetooth took 0.12 seconds
+2026-04-09 18:14:33.595 INFO (MainThread) [homeassistant.setup] Setting up cloud
+2026-04-09 18:14:33.602 INFO (MainThread) [homeassistant.setup] Setup of domain cloud took 0.01 seconds
+2026-04-09 18:14:33.603 INFO (MainThread) [homeassistant.bootstrap] Setting up stage 2: {'script', 'counter', 'schedule', 'input_datetime', 'input_text', 'input_select', 'scene', 'input_button', 'sun', 'input_boolean', 'zone', 'input_number', 'automation', 'analytics', 'hardware', 'timer', 'google_translate', 'application_credentials', 'default_config', 'system_health', 'person', 'radio_browser', 'shopping_list', 'tag'}; already set up: {'backup', 'homeassistant', 'network', 'logger', 'frontend', 'labs'}
+Dependencies: {'mobile_app', 'file', 'logbook', 'stream', 'energy', 'camera', 'media_source', 'blueprint', 'my', 'go2rtc', 'homeassistant_alerts', 'history', 'trace', 'usage_prediction', 'image_upload'}; already set up: {'intent', 'cloud', 'search', 'conversation', 'tts', 'stt', 'system_log', 'ffmpeg', 'api', 'bluetooth', 'http', 'usb', 'zeroconf', 'recorder', 'web_rtc', 'lovelace', 'diagnostics', 'config', 'dhcp', 'webhook', 'device_automation', 'assist_pipeline', 'repairs', 'websocket_api', 'ssdp', 'auth', 'backup', 'onboarding', 'network', 'file_upload', 'frontend', 'wake_word'}
+2026-04-09 18:14:33.604 INFO (MainThread) [homeassistant.setup] Setting up scene
+2026-04-09 18:14:33.605 INFO (MainThread) [homeassistant.components.scene] Setting up homeassistant.scene
+2026-04-09 18:14:33.607 INFO (MainThread) [homeassistant.setup] Setup of domain scene took 0.00 seconds
+2026-04-09 18:14:33.610 INFO (MainThread) [homeassistant.setup] Setting up camera
+2026-04-09 18:14:33.613 INFO (MainThread) [homeassistant.setup] Setup of domain camera took 0.00 seconds
+2026-04-09 18:14:33.614 INFO (MainThread) [homeassistant.setup] Setting up blueprint
+2026-04-09 18:14:33.614 INFO (MainThread) [homeassistant.setup] Setup of domain blueprint took 0.00 seconds
+2026-04-09 18:14:33.614 INFO (MainThread) [homeassistant.setup] Setting up trace
+2026-04-09 18:14:33.615 INFO (MainThread) [homeassistant.setup] Setup of domain trace took 0.00 seconds
+2026-04-09 18:14:33.617 INFO (MainThread) [homeassistant.setup] Setting up script
+2026-04-09 18:14:33.618 INFO (MainThread) [homeassistant.setup] Setup of domain script took 0.00 seconds
+2026-04-09 18:14:33.619 INFO (MainThread) [homeassistant.setup] Setting up input_select
+2026-04-09 18:14:33.626 INFO (MainThread) [homeassistant.setup] Setup of domain input_select took 0.01 seconds
+2026-04-09 18:14:33.627 INFO (MainThread) [homeassistant.setup] Setting up input_button
+2026-04-09 18:14:33.629 INFO (MainThread) [homeassistant.setup] Setup of domain input_button took 0.00 seconds
+2026-04-09 18:14:33.630 INFO (MainThread) [homeassistant.setup] Setting up stream
+2026-04-09 18:14:33.632 INFO (MainThread) [homeassistant.setup] Setting up input_boolean
+2026-04-09 18:14:33.634 INFO (MainThread) [homeassistant.setup] Setup of domain input_boolean took 0.00 seconds
+2026-04-09 18:14:33.635 INFO (MainThread) [homeassistant.setup] Setting up zone
+2026-04-09 18:14:33.638 INFO (MainThread) [homeassistant.setup] Setup of domain zone took 0.00 seconds
+2026-04-09 18:14:33.639 INFO (MainThread) [homeassistant.setup] Setting up input_number
+2026-04-09 18:14:33.642 INFO (MainThread) [homeassistant.setup] Setup of domain input_number took 0.00 seconds
+2026-04-09 18:14:33.642 INFO (MainThread) [homeassistant.setup] Setting up automation
+2026-04-09 18:14:33.644 INFO (MainThread) [homeassistant.setup] Setup of domain automation took 0.00 seconds
+2026-04-09 18:14:33.644 INFO (MainThread) [homeassistant.setup] Setting up history
+2026-04-09 18:14:33.646 INFO (MainThread) [homeassistant.setup] Setup of domain history took 0.00 seconds
+2026-04-09 18:14:33.648 INFO (MainThread) [homeassistant.setup] Setting up timer
+2026-04-09 18:14:33.652 INFO (MainThread) [homeassistant.setup] Setup of domain timer took 0.00 seconds
+2026-04-09 18:14:33.653 INFO (MainThread) [homeassistant.setup] Setting up image_upload
+2026-04-09 18:14:33.656 INFO (MainThread) [homeassistant.setup] Setup of domain image_upload took 0.00 seconds
+2026-04-09 18:14:33.657 INFO (MainThread) [homeassistant.setup] Setting up person
+2026-04-09 18:14:33.661 INFO (MainThread) [homeassistant.setup] Setup of domain person took 0.00 seconds
+2026-04-09 18:14:33.661 INFO (MainThread) [homeassistant.setup] Setting up logbook
+2026-04-09 18:14:33.663 INFO (MainThread) [homeassistant.setup] Setup of domain logbook took 0.00 seconds
+2026-04-09 18:14:33.663 INFO (MainThread) [homeassistant.setup] Setting up media_source
+2026-04-09 18:14:33.669 INFO (MainThread) [homeassistant.setup] Setup of domain media_source took 0.01 seconds
+2026-04-09 18:14:33.671 INFO (MainThread) [homeassistant.setup] Setting up system_health
+2026-04-09 18:14:33.672 INFO (MainThread) [homeassistant.setup] Setup of domain system_health took 0.00 seconds
+2026-04-09 18:14:33.688 INFO (MainThread) [homeassistant.setup] Setting up counter
+2026-04-09 18:14:33.691 INFO (MainThread) [homeassistant.setup] Setup of domain counter took 0.00 seconds
+2026-04-09 18:14:33.731 INFO (MainThread) [homeassistant.setup] Setting up schedule
+2026-04-09 18:14:33.734 INFO (MainThread) [homeassistant.setup] Setup of domain schedule took 0.00 seconds
+2026-04-09 18:14:33.748 INFO (MainThread) [homeassistant.setup] Setting up input_datetime
+2026-04-09 18:14:33.750 INFO (MainThread) [homeassistant.setup] Setup of domain input_datetime took 0.00 seconds
+2026-04-09 18:14:33.755 INFO (MainThread) [homeassistant.setup] Setting up input_text
+2026-04-09 18:14:33.758 INFO (MainThread) [homeassistant.setup] Setup of domain input_text took 0.00 seconds
+2026-04-09 18:14:33.766 INFO (MainThread) [homeassistant.setup] Setting up file
+2026-04-09 18:14:33.767 INFO (MainThread) [homeassistant.setup] Setup of domain file took 0.00 seconds
+2026-04-09 18:14:33.777 INFO (MainThread) [homeassistant.setup] Setting up sun
+2026-04-09 18:14:33.777 INFO (MainThread) [homeassistant.setup] Setup of domain sun took 0.00 seconds
+2026-04-09 18:14:33.781 INFO (MainThread) [homeassistant.setup] Setting up binary_sensor
+2026-04-09 18:14:33.784 INFO (MainThread) [homeassistant.setup] Setup of domain binary_sensor took 0.00 seconds
+2026-04-09 18:14:33.785 INFO (MainThread) [homeassistant.components.binary_sensor] Setting up sun.binary_sensor
+2026-04-09 18:14:33.786 INFO (MainThread) [homeassistant.setup] Setting up sensor
+2026-04-09 18:14:33.786 INFO (MainThread) [homeassistant.setup] Setup of domain sensor took 0.00 seconds
+2026-04-09 18:14:33.787 INFO (MainThread) [homeassistant.components.sensor] Setting up sun.sensor
+2026-04-09 18:14:33.812 INFO (MainThread) [homeassistant.setup] Setting up my
+2026-04-09 18:14:33.812 INFO (MainThread) [homeassistant.setup] Setup of domain my took 0.00 seconds
+2026-04-09 18:14:33.819 INFO (MainThread) [homeassistant.setup] Setting up homeassistant_alerts
+2026-04-09 18:14:33.819 INFO (MainThread) [homeassistant.setup] Setup of domain homeassistant_alerts took 0.00 seconds
+2026-04-09 18:14:33.851 INFO (MainThread) [homeassistant.setup] Setting up energy
+2026-04-09 18:14:33.852 INFO (MainThread) [homeassistant.setup] Setup of domain energy took 0.00 seconds
+2026-04-09 18:14:33.877 INFO (MainThread) [homeassistant.setup] Setting up hardware
+2026-04-09 18:14:33.934 INFO (MainThread) [homeassistant.setup] Setting up google_translate
+2026-04-09 18:14:33.935 INFO (MainThread) [homeassistant.setup] Setup of domain google_translate took 0.00 seconds
+2026-04-09 18:14:33.960 INFO (MainThread) [homeassistant.setup] Setting up tag
+2026-04-09 18:14:33.965 INFO (MainThread) [homeassistant.setup] Setup of domain tag took 0.00 seconds
+2026-04-09 18:14:33.985 INFO (MainThread) [homeassistant.setup] Setup of domain hardware took 0.11 seconds
+2026-04-09 18:14:34.006 INFO (MainThread) [homeassistant.setup] Setup of domain stream took 0.38 seconds
+2026-04-09 18:14:34.007 INFO (MainThread) [homeassistant.setup] Setting up application_credentials
+2026-04-09 18:14:34.009 INFO (MainThread) [homeassistant.setup] Setup of domain application_credentials took 0.00 seconds
+2026-04-09 18:14:34.166 INFO (MainThread) [homeassistant.setup] Setting up go2rtc
+2026-04-09 18:14:34.178 INFO (MainThread) [homeassistant.setup] Setting up usage_prediction
+2026-04-09 18:14:34.179 INFO (MainThread) [homeassistant.setup] Setup of domain usage_prediction took 0.00 seconds
+2026-04-09 18:14:34.197 INFO (MainThread) [homeassistant.setup] Setup of domain go2rtc took 0.03 seconds
+2026-04-09 18:14:34.355 INFO (MainThread) [homeassistant.setup] Setting up radio_browser
+2026-04-09 18:14:34.355 INFO (MainThread) [homeassistant.setup] Setup of domain radio_browser took 0.00 seconds
+2026-04-09 18:14:34.361 INFO (MainThread) [homeassistant.setup] Setting up shopping_list
+2026-04-09 18:14:34.361 INFO (MainThread) [homeassistant.setup] Setup of domain shopping_list took 0.00 seconds
+2026-04-09 18:14:34.367 INFO (MainThread) [homeassistant.components.sensor] Setting up energy.sensor
+2026-04-09 18:14:34.376 INFO (MainThread) [homeassistant.setup] Setting up analytics
+2026-04-09 18:14:34.376 INFO (MainThread) [homeassistant.setup] Setup of domain analytics took 0.00 seconds
+2026-04-09 18:14:34.387 INFO (MainThread) [homeassistant.components.tts] Setting up google_translate.tts
+2026-04-09 18:14:34.465 INFO (MainThread) [homeassistant.setup] Setting up mobile_app
+2026-04-09 18:14:34.465 INFO (MainThread) [homeassistant.setup] Setting up notify
+2026-04-09 18:14:34.467 INFO (MainThread) [homeassistant.setup] Setup of domain notify took 0.00 seconds
+2026-04-09 18:14:34.467 INFO (MainThread) [homeassistant.setup] Setup of domain mobile_app took 0.00 seconds
+2026-04-09 18:14:34.467 INFO (MainThread) [homeassistant.components.notify] Setting up notify.mobile_app
+2026-04-09 18:14:34.468 INFO (MainThread) [homeassistant.setup] Setting up default_config
+2026-04-09 18:14:34.468 INFO (MainThread) [homeassistant.setup] Setup of domain default_config took 0.00 seconds
+2026-04-09 18:14:34.476 INFO (MainThread) [homeassistant.setup] Setting up todo
+2026-04-09 18:14:34.478 INFO (MainThread) [homeassistant.setup] Setup of domain todo took 0.00 seconds
+2026-04-09 18:14:34.479 INFO (MainThread) [homeassistant.components.todo] Setting up shopping_list.todo
+2026-04-09 18:14:35.062 INFO (MainThread) [homeassistant.bootstrap] Home Assistant initialized in 3.79s
+2026-04-09 18:14:35.063 INFO (MainThread) [homeassistant.core] Starting Home Assistant 2026.1.3
+2026-04-09 18:14:35.229 INFO (MainThread) [homeassistant.setup] Setting up event
+2026-04-09 18:14:35.230 INFO (MainThread) [homeassistant.components.event] Setting up backup.event
+2026-04-09 18:14:35.231 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new event.backup entity: event.backup_automatic_backup
+2026-04-09 18:14:35.232 INFO (MainThread) [homeassistant.components.sensor] Setting up backup.sensor
+2026-04-09 18:14:35.232 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.backup entity: sensor.backup_backup_manager_state
+2026-04-09 18:14:35.233 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.backup entity: sensor.backup_next_scheduled_automatic_backup
+2026-04-09 18:14:35.234 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.backup entity: sensor.backup_last_successful_automatic_backup
+2026-04-09 18:14:35.235 INFO (MainThread) [homeassistant.helpers.entity_registry] Registered new sensor.backup entity: sensor.backup_last_attempted_automatic_backup
+2026-04-09 18:14:36.845 ERROR (SyncWorker_0) [aiodhcpwatcher] Cannot watch for dhcp packets: [Errno 1] Operation not permitted
+2026-04-09 18:15:16.963 WARNING (MainThread) [homeassistant.components.http.ban] Login attempt or request with invalid authentication from 38e22f36d01f (10.89.39.4). Requested URL: '/api/websocket'. (Python/3.12 websockets/16.0)
