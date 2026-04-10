@@ -1,0 +1,40 @@
+# ─── Home Assistant Runtime ────────────────────────
+config/home-assistant.log
+config/home-assistant.log.*
+config/home-assistant.log.fault
+config/home-assistant_v2.db
+config/home-assistant_v2.db-shm
+config/home-assistant_v2.db-wal
+config/.ha_run.lock
+
+# ─── Home Assistant Internal Storage ──────────────
+config/.storage/
+
+# ─── Python ───────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ─── OS ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE ──────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── HA Version & Device Tracking ─────────────────
+config/.HA_VERSION
+config/known_devices.yaml
+
+# ─── Working files ────────────────────────────────
+.vibe-images/
+task_plan.md
+findings.md
+progress.md
+test_results.log
