@@ -179,62 +179,83 @@ graph LR
 
 ## Blueprint Catalog
 
+> Click any blueprint name to view its **full documentation** (installation, configuration, examples, troubleshooting).
+
 ### Automation Blueprints (18)
 
 #### Lighting & Environment
 
-| Blueprint | Trigger | Description |
-|-----------|---------|-------------|
-| **[adalight.yaml](config/blueprints/automation/woowtech/adalight.yaml)** | state + time | Circadian adaptive lighting — auto-adjusts brightness & color temperature across 6 daily periods (midnight → pre-dawn → morning → noon → evening → before-sleep) |
-| **[light_sync_cover_and_fan.yaml](config/blueprints/automation/woowtech/light_sync_cover_and_fan.yaml)** | state | Proportional light-to-device sync — maps light brightness to cover position & fan speed percentage |
-| **[greenhouse.yaml](config/blueprints/automation/woowtech/greenhouse.yaml)** | numeric_state | Hysteresis environment controller — dual high/low thresholds with independent on/off actions for temperature, humidity, CO₂, etc. |
-| **[sync_climate.yaml](config/blueprints/automation/woowtech/sync_climate.yaml)** | state | Bidirectional multi-climate sync — HVAC mode, temperature, fan mode, swing mode, preset, and humidity across multiple climate entities |
+| Blueprint | Trigger | Description | Docs |
+|-----------|---------|-------------|------|
+| **adalight** | state + time | Circadian adaptive lighting — auto-adjusts brightness & color temperature across 6 daily periods | [Details](blueprints/adalight/) |
+| **light_sync_cover_and_fan** | state | Proportional light-to-device sync — maps light brightness to cover position & fan speed | [Details](blueprints/light_sync_cover_and_fan/) |
+| **greenhouse** | numeric_state | Hysteresis environment controller — dual high/low thresholds for temperature, humidity, CO₂ | [Details](blueprints/greenhouse/) |
+| **sync_climate** | state | Bidirectional multi-climate sync — HVAC mode, temperature, fan, swing, preset, humidity | [Details](blueprints/sync_climate/) |
 
 #### Scene & Script Execution
 
-| Blueprint | Trigger | Description |
-|-----------|---------|-------------|
-| **[adascene_single.yaml](config/blueprints/automation/woowtech/adascene_single.yaml)** | time | Single daily time-trigger — executes selected Scenes/Scripts at a specific time |
-| **[adascene_multi.yaml](config/blueprints/automation/woowtech/adascene_multi.yaml)** | time (×10) | 10-slot time scheduler — different Scenes/Scripts at each of 10 configurable time periods throughout the day |
-| **[scenes_loop_detail.yaml](config/blueprints/automation/woowtech/scenes_loop_detail.yaml)** | state | Detailed scene loop — up to 10 scenes with individual transition time and hold duration per scene, controlled by input_boolean |
-| **[scenes_loop_simple.yaml](config/blueprints/automation/woowtech/scenes_loop_simple.yaml)** | state | Simple scene loop — cycles through multiple scenes with uniform timing, controlled by input_boolean |
+| Blueprint | Trigger | Description | Docs |
+|-----------|---------|-------------|------|
+| **adascene_single** | time | Single daily time-trigger — executes selected Scenes/Scripts at a specific time | [Details](blueprints/adascene_single/) |
+| **adascene_multi** | time (×10) | 10-slot time scheduler — different Scenes/Scripts at each of 10 time periods | [Details](blueprints/adascene_multi/) |
+| **scenes_loop** (detail + simple) | state | Scene loop — cycles through multiple scenes controlled by input_boolean | [Details](blueprints/scenes_loop/) |
 
 #### Sensor & Switch Triggers
 
-| Blueprint | Trigger | Description |
-|-----------|---------|-------------|
-| **[binary_sensor_trigger_light.yaml](config/blueprints/automation/woowtech/binary_sensor_trigger_light.yaml)** | state | Motion-activated lighting — PIR sensor turns on devices when motion detected, auto-off after configurable timeout |
-| **[binary_sensor_trigger_things.yaml](config/blueprints/automation/woowtech/binary_sensor_trigger_things.yaml)** | state | Dual-mode motion trigger — separate Scene/Script lists for motion-detected and motion-cleared events |
-| **[switch_trigger_lights.yaml](config/blueprints/automation/woowtech/switch_trigger_lights.yaml)** | state | Multi-switch → multi-entity toggle — maps multiple switches to toggle multiple lights/devices |
-| **[switch_trigger_things.yaml](config/blueprints/automation/woowtech/switch_trigger_things.yaml)** | state | Multi-switch → Scene/Script executor — turns on selected scenes/scripts when any monitored switch activates |
+| Blueprint | Trigger | Description | Docs |
+|-----------|---------|-------------|------|
+| **binary_sensor_trigger_light** | state | Motion-activated lighting — PIR sensor turns on devices, auto-off after timeout | [Details](blueprints/binary_sensor_trigger_light/) |
+| **binary_sensor_trigger_things** | state | Dual-mode motion trigger — separate Scene/Script lists for detected & cleared events | [Details](blueprints/binary_sensor_trigger_things/) |
+| **switch_trigger_lights** | state | Multi-switch → multi-entity toggle — maps switches to toggle lights/devices | [Details](blueprints/switch_trigger_lights/) |
+| **switch_trigger_things** | state | Multi-switch → Scene/Script executor — activates scenes/scripts when switches turn on | [Details](blueprints/switch_trigger_things/) |
 
 #### Time-Pattern Schedulers
 
-| Blueprint | Trigger | Description |
-|-----------|---------|-------------|
-| **[time_pattern_trigger_things_simple.yaml](config/blueprints/automation/woowtech/time_pattern_trigger_things_simple.yaml)** | time_pattern | Seconds-interval scheduler — periodic execution at configurable N-second intervals |
-| **[time_pattern_trigger_things_complex.yaml](config/blueprints/automation/woowtech/time_pattern_trigger_things_complex.yaml)** | time_pattern (×3) | Three-tier scheduler — independent seconds, minutes, and hours pattern triggers (OR logic) |
+| Blueprint | Trigger | Description | Docs |
+|-----------|---------|-------------|------|
+| **time_pattern_trigger_things** (simple + complex) | time_pattern | Seconds/minutes/hours interval scheduler — periodic Scene/Script execution | [Details](blueprints/time_pattern_trigger_things/) |
 
 #### Calendar & Todo
 
-| Blueprint | Trigger | Description |
-|-----------|---------|-------------|
-| **[calendar_trigger_things.yaml](config/blueprints/automation/woowtech/calendar_trigger_things.yaml)** | calendar (×2) | Calendar event executor — triggers Scene/Script at event start and end, with configurable time offset and notifications |
-| **[todo_trigger_notify.yaml](config/blueprints/automation/woowtech/todo_trigger_notify.yaml)** | state + time_pattern | Todo dual-trigger notifier — instant notification on todo state change + periodic N-hour reminders for incomplete items |
+| Blueprint | Trigger | Description | Docs |
+|-----------|---------|-------------|------|
+| **calendar_trigger_things** | calendar (×2) | Calendar event executor — triggers at event start/end with offset & notifications | [Details](blueprints/calendar_trigger_things/) |
+| **todo_trigger_notify** | state + time_pattern | Todo dual-trigger notifier — instant + periodic N-hour reminders | [Details](blueprints/todo_trigger_notify/) |
 
 #### Notification & Voice
 
-| Blueprint | Trigger | Description |
-|-----------|---------|-------------|
-| **[entity_state_trigger_notify.yaml](config/blueprints/automation/woowtech/entity_state_trigger_notify.yaml)** | state | Universal state-change notifier — monitors any entity domain with dual persistent + push notification |
-| **[voice_trigger_things.yaml](config/blueprints/automation/woowtech/voice_trigger_things.yaml)** | conversation | Voice-activated executor — HA Conversation integration triggers Scene/Script execution via voice commands |
+| Blueprint | Trigger | Description | Docs |
+|-----------|---------|-------------|------|
+| **entity_state_trigger_notify** | state | Universal state-change notifier — dual persistent + push notification | [Details](blueprints/entity_state_trigger_notify/) |
+| **voice_trigger_things** | conversation | Voice-activated executor — HA Conversation triggers Scene/Script execution | [Details](blueprints/voice_trigger_things/) |
 
 ### Script Blueprints (2)
 
-| Blueprint | Description |
-|-----------|-------------|
-| **[light_loop.yaml](config/blueprints/script/woowtech/light_loop.yaml)** | 12-mode light cycle controller — sync/async execution with RGB & color-temperature support, per-mode brightness/transition/hold configuration |
-| **[scene_loop.yaml](config/blueprints/script/woowtech/scene_loop.yaml)** | Sequential/simultaneous scene executor — configurable interval, loop count, and execution mode (sequential vs. parallel) |
+| Blueprint | Description | Docs |
+|-----------|-------------|------|
+| **light_loop** | 12-mode light cycle controller — sync/async, RGB & color-temp, per-mode config | [Details](blueprints/light_loop/) |
+| **scene_loop** | Sequential/simultaneous scene executor — configurable interval, loop count, mode | [Details](blueprints/scene_loop/) |
+
+### Consolidated Individual Repositories
+
+This collection consolidates the following standalone GitHub repos (all documentation preserved in `blueprints/` subdirectories):
+
+| Standalone Repo | Blueprint |
+|-----------------|-----------|
+| [HA_blueprint_scene_loop](https://github.com/WOOWTECH/HA_blueprint_scene_loop) | [scene_loop](blueprints/scene_loop/) |
+| [HA_blueprint_light_loop](https://github.com/WOOWTECH/HA_blueprint_light_loop) | [light_loop](blueprints/light_loop/) |
+| [HA_blueprint_time_pattern_trigger_things](https://github.com/WOOWTECH/HA_blueprint_time_pattern_trigger_things) | [time_pattern_trigger_things](blueprints/time_pattern_trigger_things/) |
+| [HA_blueprint_todo_trigger_notify](https://github.com/WOOWTECH/HA_blueprint_todo_trigger_notify) | [todo_trigger_notify](blueprints/todo_trigger_notify/) |
+| [HA_blueprint_switch_trigger_lights](https://github.com/WOOWTECH/HA_blueprint_switch_trigger_lights) | [switch_trigger_lights](blueprints/switch_trigger_lights/) |
+| [HA_blueprint_switch_trigger_things](https://github.com/WOOWTECH/HA_blueprint_switch_trigger_things) | [switch_trigger_things](blueprints/switch_trigger_things/) |
+| [HA_blueprint_calendar_trigger_things](https://github.com/WOOWTECH/HA_blueprint_calendar_trigger_things) | [calendar_trigger_things](blueprints/calendar_trigger_things/) |
+| [HA_blueprint_entity_state_trigger_notify](https://github.com/WOOWTECH/HA_blueprint_entity_state_trigger_notify) | [entity_state_trigger_notify](blueprints/entity_state_trigger_notify/) |
+| [HA_blueprint_voice_trigger_things](https://github.com/WOOWTECH/HA_blueprint_voice_trigger_things) | [voice_trigger_things](blueprints/voice_trigger_things/) |
+| [HA_blueprint_greenhouse](https://github.com/WOOWTECH/HA_blueprint_greenhouse) | [greenhouse](blueprints/greenhouse/) |
+| [HA_blueprint_scenes_loop](https://github.com/WOOWTECH/HA_blueprint_scenes_loop) | [scenes_loop](blueprints/scenes_loop/) |
+| [HA_blueprint_light_sync_cover_and_fan](https://github.com/WOOWTECH/HA_blueprint_light_sync_cover_and_fan) | [light_sync_cover_and_fan](blueprints/light_sync_cover_and_fan/) |
+| [HA_blueprint_sync_climate](https://github.com/WOOWTECH/HA_blueprint_sync_climate) | [sync_climate](blueprints/sync_climate/) |
+| [HA_blueprint_binary_sensor_trigger_things](https://github.com/WOOWTECH/HA_blueprint_binary_sensor_trigger_things) | [binary_sensor_trigger_things](blueprints/binary_sensor_trigger_things/) |
 
 ---
 
@@ -386,6 +407,26 @@ Woow_ha_blueprint/
 │   │
 │   └── packages/
 │       └── stress_test.yaml           # 1,124 stress-test entities
+│
+├── blueprints/                        # 📖 Per-blueprint documentation
+│   ├── adalight/                      #   README.md + README_EN.md for each
+│   ├── adascene_multi/
+│   ├── adascene_single/
+│   ├── binary_sensor_trigger_light/
+│   ├── binary_sensor_trigger_things/
+│   ├── calendar_trigger_things/
+│   ├── entity_state_trigger_notify/
+│   ├── greenhouse/
+│   ├── light_loop/
+│   ├── light_sync_cover_and_fan/
+│   ├── scene_loop/
+│   ├── scenes_loop/
+│   ├── switch_trigger_lights/
+│   ├── switch_trigger_things/
+│   ├── sync_climate/                  #   + custom_components/fake_climate/
+│   ├── time_pattern_trigger_things/
+│   ├── todo_trigger_notify/
+│   └── voice_trigger_things/
 │
 ├── docs/
 │   ├── screenshots/                   # UI screenshots from HA

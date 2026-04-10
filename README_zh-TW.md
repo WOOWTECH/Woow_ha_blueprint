@@ -164,62 +164,83 @@ graph TD
 
 ## 藍圖目錄
 
+> 點擊任一藍圖名稱可檢視**完整文件**（安裝、配置、範例、疑難排解）。
+
 ### 自動化藍圖（18 個）
 
 #### 燈光與環境
 
-| 藍圖 | 觸發方式 | 說明 |
-|------|----------|------|
-| **[adalight.yaml](config/blueprints/automation/woowtech/adalight.yaml)** | state + time | 晝夜節律自適應照明 — 6 個時段自動調整亮度與色溫（午夜 → 黎明前 → 早晨 → 中午 → 傍晚 → 睡前） |
-| **[light_sync_cover_and_fan.yaml](config/blueprints/automation/woowtech/light_sync_cover_and_fan.yaml)** | state | 燈光比例同步 — 將燈光亮度對應到窗簾位置與風扇轉速 |
-| **[greenhouse.yaml](config/blueprints/automation/woowtech/greenhouse.yaml)** | numeric_state | 遲滯環境控制器 — 雙高低閾值，獨立開關動作，適用溫度、濕度、CO₂ 等 |
-| **[sync_climate.yaml](config/blueprints/automation/woowtech/sync_climate.yaml)** | state | 雙向多空調同步 — HVAC 模式、溫度、風速、擺風、預設、濕度全面同步 |
+| 藍圖 | 觸發方式 | 說明 | 文件 |
+|------|----------|------|------|
+| **adalight** | state + time | 晝夜節律自適應照明 — 6 個時段自動調整亮度與色溫 | [詳情](blueprints/adalight/) |
+| **light_sync_cover_and_fan** | state | 燈光比例同步 — 將燈光亮度對應到窗簾位置與風扇轉速 | [詳情](blueprints/light_sync_cover_and_fan/) |
+| **greenhouse** | numeric_state | 遲滯環境控制器 — 雙高低閾值，適用溫度、濕度、CO₂ 等 | [詳情](blueprints/greenhouse/) |
+| **sync_climate** | state | 雙向多空調同步 — HVAC 模式、溫度、風速、擺風、預設、濕度 | [詳情](blueprints/sync_climate/) |
 
 #### 場景與腳本執行
 
-| 藍圖 | 觸發方式 | 說明 |
-|------|----------|------|
-| **[adascene_single.yaml](config/blueprints/automation/woowtech/adascene_single.yaml)** | time | 單一定時觸發 — 每天指定時間執行選定的場景/腳本 |
-| **[adascene_multi.yaml](config/blueprints/automation/woowtech/adascene_multi.yaml)** | time (×10) | 10 時段排程器 — 每天 10 個不同時間點執行不同場景/腳本 |
-| **[scenes_loop_detail.yaml](config/blueprints/automation/woowtech/scenes_loop_detail.yaml)** | state | 詳細場景循環 — 最多 10 個場景，每個獨立轉場時間與停留時間，透過 input_boolean 控制 |
-| **[scenes_loop_simple.yaml](config/blueprints/automation/woowtech/scenes_loop_simple.yaml)** | state | 簡易場景循環 — 統一時間設定循環播放多個場景，透過 input_boolean 控制 |
+| 藍圖 | 觸發方式 | 說明 | 文件 |
+|------|----------|------|------|
+| **adascene_single** | time | 單一定時觸發 — 每天指定時間執行選定的場景/腳本 | [詳情](blueprints/adascene_single/) |
+| **adascene_multi** | time (×10) | 10 時段排程器 — 每天 10 個不同時間點執行不同場景/腳本 | [詳情](blueprints/adascene_multi/) |
+| **scenes_loop**（詳細版 + 簡易版） | state | 場景循環 — 透過 input_boolean 控制多場景循環播放 | [詳情](blueprints/scenes_loop/) |
 
 #### 感測器與開關觸發
 
-| 藍圖 | 觸發方式 | 說明 |
-|------|----------|------|
-| **[binary_sensor_trigger_light.yaml](config/blueprints/automation/woowtech/binary_sensor_trigger_light.yaml)** | state | 感應開關燈 — PIR 偵測到移動開燈，超時自動關閉 |
-| **[binary_sensor_trigger_things.yaml](config/blueprints/automation/woowtech/binary_sensor_trigger_things.yaml)** | state | 雙模式感應觸發 — 偵測到/未偵測到分別執行不同場景/腳本 |
-| **[switch_trigger_lights.yaml](config/blueprints/automation/woowtech/switch_trigger_lights.yaml)** | state | 多開關控制多實體 — 多個開關對應切換多個燈光/裝置 |
-| **[switch_trigger_things.yaml](config/blueprints/automation/woowtech/switch_trigger_things.yaml)** | state | 多開關觸發場景 — 任一監控開關啟動時執行選定場景/腳本 |
+| 藍圖 | 觸發方式 | 說明 | 文件 |
+|------|----------|------|------|
+| **binary_sensor_trigger_light** | state | 感應開關燈 — PIR 偵測到移動開燈，超時自動關閉 | [詳情](blueprints/binary_sensor_trigger_light/) |
+| **binary_sensor_trigger_things** | state | 雙模式感應觸發 — 偵測到/未偵測到分別執行不同場景/腳本 | [詳情](blueprints/binary_sensor_trigger_things/) |
+| **switch_trigger_lights** | state | 多開關控制多實體 — 多個開關對應切換多個燈光/裝置 | [詳情](blueprints/switch_trigger_lights/) |
+| **switch_trigger_things** | state | 多開關觸發場景 — 任一監控開關啟動時執行選定場景/腳本 | [詳情](blueprints/switch_trigger_things/) |
 
 #### 時間模式排程
 
-| 藍圖 | 觸發方式 | 說明 |
-|------|----------|------|
-| **[time_pattern_trigger_things_simple.yaml](config/blueprints/automation/woowtech/time_pattern_trigger_things_simple.yaml)** | time_pattern | 秒數間隔排程 — 每 N 秒週期性執行 |
-| **[time_pattern_trigger_things_complex.yaml](config/blueprints/automation/woowtech/time_pattern_trigger_things_complex.yaml)** | time_pattern (×3) | 三層排程器 — 獨立秒數、分鐘、小時模式觸發（OR 邏輯） |
+| 藍圖 | 觸發方式 | 說明 | 文件 |
+|------|----------|------|------|
+| **time_pattern_trigger_things**（簡易版 + 三合一版） | time_pattern | 秒/分/時間隔排程 — 週期性場景/腳本執行 | [詳情](blueprints/time_pattern_trigger_things/) |
 
 #### 行事曆與待辦
 
-| 藍圖 | 觸發方式 | 說明 |
-|------|----------|------|
-| **[calendar_trigger_things.yaml](config/blueprints/automation/woowtech/calendar_trigger_things.yaml)** | calendar (×2) | 行事曆事件執行 — 事件開始/結束觸發場景/腳本，支援時間偏移與通知 |
-| **[todo_trigger_notify.yaml](config/blueprints/automation/woowtech/todo_trigger_notify.yaml)** | state + time_pattern | 待辦雙觸發通知 — 狀態變化即時通知 + 每 N 小時週期提醒未完成項目 |
+| 藍圖 | 觸發方式 | 說明 | 文件 |
+|------|----------|------|------|
+| **calendar_trigger_things** | calendar (×2) | 行事曆事件執行 — 事件開始/結束觸發，支援偏移與通知 | [詳情](blueprints/calendar_trigger_things/) |
+| **todo_trigger_notify** | state + time_pattern | 待辦雙觸發通知 — 即時通知 + 每 N 小時週期提醒 | [詳情](blueprints/todo_trigger_notify/) |
 
 #### 通知與語音
 
-| 藍圖 | 觸發方式 | 說明 |
-|------|----------|------|
-| **[entity_state_trigger_notify.yaml](config/blueprints/automation/woowtech/entity_state_trigger_notify.yaml)** | state | 通用狀態變化通知 — 監控任意 domain 實體，雙重持久通知 + 推播通知 |
-| **[voice_trigger_things.yaml](config/blueprints/automation/woowtech/voice_trigger_things.yaml)** | conversation | 語音觸發執行 — HA Conversation 語音指令觸發場景/腳本 |
+| 藍圖 | 觸發方式 | 說明 | 文件 |
+|------|----------|------|------|
+| **entity_state_trigger_notify** | state | 通用狀態變化通知 — 雙重持久通知 + 推播通知 | [詳情](blueprints/entity_state_trigger_notify/) |
+| **voice_trigger_things** | conversation | 語音觸發執行 — HA Conversation 語音指令觸發場景/腳本 | [詳情](blueprints/voice_trigger_things/) |
 
 ### 腳本藍圖（2 個）
 
-| 藍圖 | 說明 |
-|------|------|
-| **[light_loop.yaml](config/blueprints/script/woowtech/light_loop.yaml)** | 12 模式燈光循環控制 — 同步/非同步執行，RGB 與色溫支援，每模式獨立亮度/轉場/停留設定 |
-| **[scene_loop.yaml](config/blueprints/script/woowtech/scene_loop.yaml)** | 場景循序/同時執行器 — 可設定間隔、循環次數、執行模式（循序 vs 並行） |
+| 藍圖 | 說明 | 文件 |
+|------|------|------|
+| **light_loop** | 12 模式燈光循環控制 — 同步/非同步執行，RGB 與色溫支援 | [詳情](blueprints/light_loop/) |
+| **scene_loop** | 場景循序/同時執行器 — 可設定間隔、循環次數、執行模式 | [詳情](blueprints/scene_loop/) |
+
+### 已整合的獨立倉庫
+
+本合集整合了以下獨立 GitHub 倉庫（所有文件保留於 `blueprints/` 子目錄）：
+
+| 獨立倉庫 | 藍圖 |
+|----------|------|
+| [HA_blueprint_scene_loop](https://github.com/WOOWTECH/HA_blueprint_scene_loop) | [scene_loop](blueprints/scene_loop/) |
+| [HA_blueprint_light_loop](https://github.com/WOOWTECH/HA_blueprint_light_loop) | [light_loop](blueprints/light_loop/) |
+| [HA_blueprint_time_pattern_trigger_things](https://github.com/WOOWTECH/HA_blueprint_time_pattern_trigger_things) | [time_pattern_trigger_things](blueprints/time_pattern_trigger_things/) |
+| [HA_blueprint_todo_trigger_notify](https://github.com/WOOWTECH/HA_blueprint_todo_trigger_notify) | [todo_trigger_notify](blueprints/todo_trigger_notify/) |
+| [HA_blueprint_switch_trigger_lights](https://github.com/WOOWTECH/HA_blueprint_switch_trigger_lights) | [switch_trigger_lights](blueprints/switch_trigger_lights/) |
+| [HA_blueprint_switch_trigger_things](https://github.com/WOOWTECH/HA_blueprint_switch_trigger_things) | [switch_trigger_things](blueprints/switch_trigger_things/) |
+| [HA_blueprint_calendar_trigger_things](https://github.com/WOOWTECH/HA_blueprint_calendar_trigger_things) | [calendar_trigger_things](blueprints/calendar_trigger_things/) |
+| [HA_blueprint_entity_state_trigger_notify](https://github.com/WOOWTECH/HA_blueprint_entity_state_trigger_notify) | [entity_state_trigger_notify](blueprints/entity_state_trigger_notify/) |
+| [HA_blueprint_voice_trigger_things](https://github.com/WOOWTECH/HA_blueprint_voice_trigger_things) | [voice_trigger_things](blueprints/voice_trigger_things/) |
+| [HA_blueprint_greenhouse](https://github.com/WOOWTECH/HA_blueprint_greenhouse) | [greenhouse](blueprints/greenhouse/) |
+| [HA_blueprint_scenes_loop](https://github.com/WOOWTECH/HA_blueprint_scenes_loop) | [scenes_loop](blueprints/scenes_loop/) |
+| [HA_blueprint_light_sync_cover_and_fan](https://github.com/WOOWTECH/HA_blueprint_light_sync_cover_and_fan) | [light_sync_cover_and_fan](blueprints/light_sync_cover_and_fan/) |
+| [HA_blueprint_sync_climate](https://github.com/WOOWTECH/HA_blueprint_sync_climate) | [sync_climate](blueprints/sync_climate/) |
+| [HA_blueprint_binary_sensor_trigger_things](https://github.com/WOOWTECH/HA_blueprint_binary_sensor_trigger_things) | [binary_sensor_trigger_things](blueprints/binary_sensor_trigger_things/) |
 
 ---
 
