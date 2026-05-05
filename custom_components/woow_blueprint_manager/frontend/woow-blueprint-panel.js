@@ -388,6 +388,26 @@ class WoowBlueprintPanel extends HTMLElement {
           align-items: center;
           padding: 0 16px 16px;
         }
+        .menu-btn {
+          width: 48px;
+          height: 48px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          background: none;
+          border: none;
+          cursor: pointer;
+          border-radius: 50%;
+          margin-right: 4px;
+          color: var(--sidebar-icon-color, var(--secondary-text-color));
+          -webkit-tap-highlight-color: transparent;
+        }
+        .menu-btn:hover {
+          background: var(--secondary-background-color, rgba(0,0,0,0.05));
+        }
+        .menu-btn ha-icon {
+          --mdc-icon-size: 24px;
+        }
         .header h1 {
           font-size: 20px;
           font-weight: 500;
@@ -525,6 +545,9 @@ class WoowBlueprintPanel extends HTMLElement {
         }
       </style>
       <div class="header">
+        <button class="menu-btn" id="menu-toggle" aria-label="Toggle menu">
+          <ha-icon icon="mdi:menu"></ha-icon>
+        </button>
         <h1>${ui.title}</h1>
       </div>
       <div class="tabs">
@@ -553,6 +576,15 @@ class WoowBlueprintPanel extends HTMLElement {
         this._navigateToEdit(btn.dataset.id);
       });
     });
+
+    const menuBtn = this.shadowRoot.getElementById("menu-toggle");
+    if (menuBtn) {
+      menuBtn.addEventListener("click", () => {
+        this.dispatchEvent(
+          new Event("hass-toggle-menu", { bubbles: true, composed: true })
+        );
+      });
+    }
   }
 
   _escHtml(str) {
