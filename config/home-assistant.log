@@ -249,3 +249,7 @@
 2026-05-05 16:30:45.288 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
 2026-05-05 16:31:00.289 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
 2026-05-05 16:31:00.377 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 16:31:15.292 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 16:31:30.294 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 16:31:30.377 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 16:31:45.291 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
