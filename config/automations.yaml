@@ -201,3 +201,22 @@
       target_entities:
       - scene.stress_scene_012_kitchen
     path: woowtech/voice_trigger_things.yaml
+- alias: DT-calendar
+  id: deep_test_018
+  use_blueprint:
+    input:
+      my_calendar_entity: calendar.calendar_1
+      offset_time_event_start:
+        hours: 0
+        minutes: 0
+        seconds: 0
+      offset_time_event_end:
+        hours: 0
+        minutes: 0
+        seconds: 0
+      target_entities_start:
+      - scene.stress_scene_013_kitchen
+      target_entities_end:
+      - scene.stress_scene_014_kitchen
+      send_push_notify: 'n'
+    path: woowtech/calendar_trigger_things.yaml

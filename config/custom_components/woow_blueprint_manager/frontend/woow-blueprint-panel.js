@@ -235,26 +235,50 @@ class WoowBlueprintPanel extends HTMLElement {
     const automations = [];
     for (const state of states) {
       try {
-        const config = await this._hass.callWS({
-          type: "automation/config",
-          entity_id: state.entity_id,
-        });
+        // Try REST API first (works for both YAML and UI-based automations)
+        const autoId = state.attributes.id;
+        const resp = await this._hass.callApi(
+          "GET",
+          `config/automation/config/${autoId}`
+        );
         if (
-          config &&
-          config.use_blueprint &&
-          config.use_blueprint.path &&
-          config.use_blueprint.path.includes("woowtech/")
+          resp &&
+          resp.use_blueprint &&
+          resp.use_blueprint.path &&
+          resp.use_blueprint.path.includes("woowtech/")
         ) {
           automations.push({
             entity_id: state.entity_id,
             name: state.attributes.friendly_name || state.entity_id,
             state: state.state,
-            blueprint_path: config.use_blueprint.path,
-            automation_id: state.attributes.id,
+            blueprint_path: resp.use_blueprint.path,
+            automation_id: autoId,
           });
         }
       } catch (e) {
-        // Skip automations we can't read config for
+        // Fallback: try WS API
+        try {
+          const config = await this._hass.callWS({
+            type: "automation/config",
+            entity_id: state.entity_id,
+          });
+          if (
+            config &&
+            config.use_blueprint &&
+            config.use_blueprint.path &&
+            config.use_blueprint.path.includes("woowtech/")
+          ) {
+            automations.push({
+              entity_id: state.entity_id,
+              name: state.attributes.friendly_name || state.entity_id,
+              state: state.state,
+              blueprint_path: config.use_blueprint.path,
+              automation_id: state.attributes.id,
+            });
+          }
+        } catch (e2) {
+          // Skip automations we can't read config for
+        }
       }
     }
     this._automations = automations;
