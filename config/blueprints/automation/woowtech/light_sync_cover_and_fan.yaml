@@ -110,6 +110,16 @@ blueprint:
           default: []
           selector: { condition: {} }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "燈光同步窗簾風扇"
+        name_en: "Light Sync Cover & Fan"
+        desc_zh: "燈光狀態同步控制窗簾與風扇"
+        desc_en: "Sync cover and fan control based on light state"
+        category: "climate"
 # ─── 變數 ────────────────────────────────
 variables:
   _lights: !input light_entities

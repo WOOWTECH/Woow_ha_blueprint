@@ -10,6 +10,7 @@ from homeassistant.components.frontend import (
     async_register_built_in_panel,
     async_remove_panel,
 )
+from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
 
@@ -27,11 +28,13 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     # Deploy blueprints
     await hass.async_add_executor_job(_deploy_blueprints, hass)
 
-    # Register frontend panel
-    hass.http.register_static_path(
-        "/woow_blueprint_manager",
-        str(Path(__file__).parent / "frontend"),
-        cache_headers=False,
+    # Register frontend panel static path
+    await hass.http.async_register_static_paths(
+        [StaticPathConfig(
+            url_path="/woow_blueprint_manager",
+            path=str(Path(__file__).parent / "frontend"),
+            cache_headers=False,
+        )]
     )
 
     async_register_built_in_panel(

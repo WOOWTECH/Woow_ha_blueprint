@@ -175,6 +175,16 @@ blueprint:
           default: ""
           selector: { text: {} }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "行事曆觸發動作"
+        name_en: "Calendar Trigger Things"
+        desc_zh: "行事曆事件觸發各種實體動作"
+        desc_en: "Calendar events trigger various entity actions"
+        category: "device"
 # ─── 變數 ────────────────────────────────
 variables:
   _cal: !input my_calendar_entity

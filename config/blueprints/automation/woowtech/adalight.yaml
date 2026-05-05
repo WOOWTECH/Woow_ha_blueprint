@@ -318,6 +318,16 @@ blueprint:
               step: 1
               unit_of_measurement: s
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "自適應燈光"
+        name_en: "Adaptive Lighting"
+        desc_zh: "根據一天中 6 個時段自動調整燈光亮度與色溫"
+        desc_en: "Auto-adjust brightness and color temperature across 6 daily time periods"
+        category: "lighting"
 variables:
   _light_entities: !input light_entities
 

@@ -257,6 +257,16 @@ blueprint:
           default: []
           selector: { condition: {} }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "溫室自動控制"
+        name_en: "Greenhouse Control"
+        desc_zh: "溫室環境自動監控與控制"
+        desc_en: "Automated greenhouse environment monitoring and control"
+        category: "climate"
 # ═══════════════════════════════════════════════
 # 變數
 # ═══════════════════════════════════════════════

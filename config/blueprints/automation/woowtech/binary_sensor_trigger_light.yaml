@@ -120,6 +120,16 @@ blueprint:
           default: []
           selector: { condition: {} }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "感測器觸發燈光"
+        name_en: "Binary Sensor Trigger Light"
+        desc_zh: "二元感測器觸發燈光自動開關"
+        desc_en: "Binary sensor triggers automatic light on/off"
+        category: "lighting"
 # ─── 變數 ───────────────────────────────────
 variables:
   _my_sensor_entity: !input my_sensor_entity

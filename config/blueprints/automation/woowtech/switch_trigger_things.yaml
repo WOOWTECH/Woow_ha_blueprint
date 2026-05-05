@@ -115,6 +115,16 @@ blueprint:
           selector:
             condition: {}
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "開關觸發動作"
+        name_en: "Switch Trigger Things"
+        desc_zh: "多切開關觸發各種實體動作"
+        desc_en: "Multi-switch triggers various entity actions"
+        category: "device"
 # ─── 變數 ────────────────────────────────
 variables:
   _triggers: !input switch_entities

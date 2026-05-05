@@ -268,6 +268,16 @@ blueprint:
                 - { label: 週六, value: sat }
                 - { label: 週日, value: sun }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "自適應場景（多場景）"
+        name_en: "Adaptive Scene (Multi)"
+        desc_zh: "根據時段自動切換多個場景"
+        desc_en: "Auto-switch multiple scenes based on time period"
+        category: "scene"
 # ─── 變數 ───────────────────────────────────
 variables:
   _global_conds:          !input global_conditions

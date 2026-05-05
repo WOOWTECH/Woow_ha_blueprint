@@ -141,6 +141,16 @@ blueprint:
           default: ""
           selector: { text: {} }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "時間模式觸發動作（進階）"
+        name_en: "Time Pattern Trigger (Complex)"
+        desc_zh: "進階時間模式觸發，支援多時段與條件"
+        desc_en: "Advanced time pattern trigger with multiple periods and conditions"
+        category: "device"
 # ─── Variables ─────────────────────────────────────
 variables:
   _spat:     !input interval_seconds_pattern
