@@ -4,8 +4,10 @@ from __future__ import annotations
 
 import logging
 import shutil
+import time
 from pathlib import Path
 
+from homeassistant.components import frontend
 from homeassistant.components.frontend import (
     async_register_built_in_panel,
     async_remove_panel,
@@ -50,6 +52,13 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
             }
         },
         require_admin=False,
+    )
+
+    # Load sidebar-title.js on every page for dynamic i18n of sidebar title.
+    # Cache buster ensures browsers pick up new versions after upgrades.
+    cache_buster = int(time.time())
+    frontend.add_extra_js_url(
+        hass, f"/woow_blueprint_manager/sidebar-title.js?v={cache_buster}"
     )
 
     return True

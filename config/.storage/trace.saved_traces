@@ -7,12 +7,12 @@
       {
         "extended_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "6c44540896b7777c0fabe7215b065dfc",
+          "run_id": "09025f910c8d322b9df7604d84c8a35d",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:00.414184+00:00",
-            "finish": "2026-05-05T10:49:00.416545+00:00"
+            "start": "2026-05-05T11:35:45.361629+00:00",
+            "finish": "2026-05-05T11:35:45.365417+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -21,23 +21,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-05-05T10:49:00.414628+00:00",
+                "timestamp": "2026-05-05T11:35:45.362237+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_simple",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_009",
-                      "last_triggered": "2026-05-05T10:48:45.414002+00:00",
+                      "last_triggered": "2026-05-05T11:35:30.361961+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "DT-timepattern-simple"
                     },
-                    "last_changed": "2026-05-05T10:47:28.590891+00:00",
-                    "last_reported": "2026-05-05T10:48:45.416624+00:00",
-                    "last_updated": "2026-05-05T10:48:45.416624+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721548+00:00",
+                    "last_reported": "2026-05-05T11:35:30.364121+00:00",
+                    "last_updated": "2026-05-05T11:35:30.364121+00:00",
                     "context": {
-                      "id": "01KQVW2B359BXG5PCPDNF897N8",
+                      "id": "01KQVYQY9SP0YHJB4WGM6YZ63F",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -47,11 +47,11 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:49:00.414021+08:00",
+                    "now": "2026-05-05T19:35:45.361318+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/15",
-                  "_when": "2026-05-05 18:49:00",
+                  "_when": "2026-05-05 19:35:45",
                   "_entities": [
                     "scene.stress_scene_006_kitchen"
                   ],
@@ -75,7 +75,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:49:00.414657+00:00",
+                "timestamp": "2026-05-05T11:35:45.362293+00:00",
                 "result": {
                   "result": true
                 }
@@ -84,7 +84,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:49:00.414690+00:00",
+                "timestamp": "2026-05-05T11:35:45.362369+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -92,7 +92,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:49:00.414707"
+                    "isoformat": "19:35:45.362406"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -115,10 +115,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-05-05T10:49:00.414934+00:00",
+                "timestamp": "2026-05-05T11:35:45.362813+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01KQVW2SQYWW2J0Z7QKAE3N6ME",
+                    "id": "01KQVYRCYHT2ARBCT6MGJQHT2E",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -128,7 +128,7 @@
             "action/0/if": [
               {
                 "path": "action/0/if",
-                "timestamp": "2026-05-05T10:49:00.415016+00:00",
+                "timestamp": "2026-05-05T11:35:45.362942+00:00",
                 "result": {
                   "result": false
                 }
@@ -137,7 +137,7 @@
             "action/0/if/condition/0": [
               {
                 "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:49:00.415082+00:00",
+                "timestamp": "2026-05-05T11:35:45.363031+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -147,7 +147,7 @@
             "action/1": [
               {
                 "path": "action/1",
-                "timestamp": "2026-05-05T10:49:00.415283+00:00",
+                "timestamp": "2026-05-05T11:35:45.363308+00:00",
                 "result": {
                   "params": {
                     "domain": "homeassistant",
@@ -166,13 +166,13 @@
             "action/2": [
               {
                 "path": "action/2",
-                "timestamp": "2026-05-05T10:49:00.416128+00:00"
+                "timestamp": "2026-05-05T11:35:45.364858+00:00"
               }
             ],
             "action/2/if": [
               {
                 "path": "action/2/if",
-                "timestamp": "2026-05-05T10:49:00.416186+00:00",
+                "timestamp": "2026-05-05T11:35:45.364946+00:00",
                 "result": {
                   "result": false
                 }
@@ -181,7 +181,7 @@
             "action/2/if/condition/0": [
               {
                 "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:49:00.416242+00:00",
+                "timestamp": "2026-05-05T11:35:45.365026+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -305,19 +305,19 @@
             }
           },
           "context": {
-            "id": "01KQVW2SQYWW2J0Z7QKAE3N6ME",
+            "id": "01KQVYRCYHT2ARBCT6MGJQHT2E",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "6c44540896b7777c0fabe7215b065dfc",
+          "run_id": "09025f910c8d322b9df7604d84c8a35d",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:00.414184+00:00",
-            "finish": "2026-05-05T10:49:00.416545+00:00"
+            "start": "2026-05-05T11:35:45.361629+00:00",
+            "finish": "2026-05-05T11:35:45.365417+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -327,12 +327,12 @@
       {
         "extended_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "1f0a2c660b1849010a5408fb3b55bd12",
+          "run_id": "b70dcf08fb24280edc29cef05d096ca2",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:15.413311+00:00",
-            "finish": "2026-05-05T10:49:15.416395+00:00"
+            "start": "2026-05-05T11:36:00.361473+00:00",
+            "finish": "2026-05-05T11:36:00.364664+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -341,23 +341,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-05-05T10:49:15.413802+00:00",
+                "timestamp": "2026-05-05T11:36:00.361832+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_simple",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_009",
-                      "last_triggered": "2026-05-05T10:49:00.414821+00:00",
+                      "last_triggered": "2026-05-05T11:35:45.362644+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "DT-timepattern-simple"
                     },
-                    "last_changed": "2026-05-05T10:47:28.590891+00:00",
-                    "last_reported": "2026-05-05T10:49:00.416470+00:00",
-                    "last_updated": "2026-05-05T10:49:00.416470+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721548+00:00",
+                    "last_reported": "2026-05-05T11:35:45.365299+00:00",
+                    "last_updated": "2026-05-05T11:35:45.365299+00:00",
                     "context": {
-                      "id": "01KQVW2SQYWW2J0Z7QKAE3N6ME",
+                      "id": "01KQVYRCYHT2ARBCT6MGJQHT2E",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -367,11 +367,11 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:49:15.413087+08:00",
+                    "now": "2026-05-05T19:36:00.361267+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/15",
-                  "_when": "2026-05-05 18:49:15",
+                  "_when": "2026-05-05 19:36:00",
                   "_entities": [
                     "scene.stress_scene_006_kitchen"
                   ],
@@ -395,7 +395,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:49:15.413846+00:00",
+                "timestamp": "2026-05-05T11:36:00.361878+00:00",
                 "result": {
                   "result": true
                 }
@@ -404,7 +404,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:49:15.413892+00:00",
+                "timestamp": "2026-05-05T11:36:00.361944+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -412,7 +412,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:49:15.413918"
+                    "isoformat": "19:36:00.361971"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -435,10 +435,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-05-05T10:49:15.414173+00:00",
+                "timestamp": "2026-05-05T11:36:00.362234+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01KQVW38CN0J4RDSQBN36KRH1B",
+                    "id": "01KQVYRVK9P3BWXHGFS90GGSG7",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -448,7 +448,7 @@
             "action/0/if": [
               {
                 "path": "action/0/if",
-                "timestamp": "2026-05-05T10:49:15.414287+00:00",
+                "timestamp": "2026-05-05T11:36:00.362395+00:00",
                 "result": {
                   "result": false
                 }
@@ -457,7 +457,7 @@
             "action/0/if/condition/0": [
               {
                 "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:49:15.414402+00:00",
+                "timestamp": "2026-05-05T11:36:00.362498+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -467,7 +467,7 @@
             "action/1": [
               {
                 "path": "action/1",
-                "timestamp": "2026-05-05T10:49:15.414683+00:00",
+                "timestamp": "2026-05-05T11:36:00.362817+00:00",
                 "result": {
                   "params": {
                     "domain": "homeassistant",
@@ -486,13 +486,13 @@
             "action/2": [
               {
                 "path": "action/2",
-                "timestamp": "2026-05-05T10:49:15.415799+00:00"
+                "timestamp": "2026-05-05T11:36:00.363900+00:00"
               }
             ],
             "action/2/if": [
               {
                 "path": "action/2/if",
-                "timestamp": "2026-05-05T10:49:15.415884+00:00",
+                "timestamp": "2026-05-05T11:36:00.363992+00:00",
                 "result": {
                   "result": false
                 }
@@ -501,7 +501,7 @@
             "action/2/if/condition/0": [
               {
                 "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:49:15.415969+00:00",
+                "timestamp": "2026-05-05T11:36:00.364086+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -625,19 +625,19 @@
             }
           },
           "context": {
-            "id": "01KQVW38CN0J4RDSQBN36KRH1B",
+            "id": "01KQVYRVK9P3BWXHGFS90GGSG7",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "1f0a2c660b1849010a5408fb3b55bd12",
+          "run_id": "b70dcf08fb24280edc29cef05d096ca2",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:15.413311+00:00",
-            "finish": "2026-05-05T10:49:15.416395+00:00"
+            "start": "2026-05-05T11:36:00.361473+00:00",
+            "finish": "2026-05-05T11:36:00.364664+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -647,12 +647,12 @@
       {
         "extended_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "26fb6cea4f05a37e36d90577353f8f9b",
+          "run_id": "ce79b7ac7f1a7319c4e59d7965c78f1a",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:30.414006+00:00",
-            "finish": "2026-05-05T10:49:30.420954+00:00"
+            "start": "2026-05-05T11:36:15.368584+00:00",
+            "finish": "2026-05-05T11:36:15.454746+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -661,23 +661,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-05-05T10:49:30.414726+00:00",
+                "timestamp": "2026-05-05T11:36:15.393616+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_simple",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_009",
-                      "last_triggered": "2026-05-05T10:49:15.414031+00:00",
+                      "last_triggered": "2026-05-05T11:36:00.362080+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "DT-timepattern-simple"
                     },
-                    "last_changed": "2026-05-05T10:47:28.590891+00:00",
-                    "last_reported": "2026-05-05T10:49:15.416242+00:00",
-                    "last_updated": "2026-05-05T10:49:15.416242+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721548+00:00",
+                    "last_reported": "2026-05-05T11:36:00.364451+00:00",
+                    "last_updated": "2026-05-05T11:36:00.364451+00:00",
                     "context": {
-                      "id": "01KQVW38CN0J4RDSQBN36KRH1B",
+                      "id": "01KQVYRVK9P3BWXHGFS90GGSG7",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -687,11 +687,11 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:49:30.413624+08:00",
+                    "now": "2026-05-05T19:36:15.361827+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/15",
-                  "_when": "2026-05-05 18:49:30",
+                  "_when": "2026-05-05 19:36:15",
                   "_entities": [
                     "scene.stress_scene_006_kitchen"
                   ],
@@ -715,7 +715,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:49:30.414808+00:00",
+                "timestamp": "2026-05-05T11:36:15.393678+00:00",
                 "result": {
                   "result": true
                 }
@@ -724,7 +724,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:49:30.414887+00:00",
+                "timestamp": "2026-05-05T11:36:15.393723+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -732,7 +732,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:49:30.414927"
+                    "isoformat": "19:36:15.393744"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -755,10 +755,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-05-05T10:49:30.415495+00:00",
+                "timestamp": "2026-05-05T11:36:15.424881+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01KQVW3Q1DTM4K311XFVAD2BJH",
+                    "id": "01KQVYSA83QME9782194RZEVYF",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -768,7 +768,7 @@
             "action/0/if": [
               {
                 "path": "action/0/if",
-                "timestamp": "2026-05-05T10:49:30.415701+00:00",
+                "timestamp": "2026-05-05T11:36:15.425003+00:00",
                 "result": {
                   "result": false
                 }
@@ -777,7 +777,7 @@
             "action/0/if/condition/0": [
               {
                 "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:49:30.415869+00:00",
+                "timestamp": "2026-05-05T11:36:15.425086+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -787,7 +787,7 @@
             "action/1": [
               {
                 "path": "action/1",
-                "timestamp": "2026-05-05T10:49:30.416444+00:00",
+                "timestamp": "2026-05-05T11:36:15.425337+00:00",
                 "result": {
                   "params": {
                     "domain": "homeassistant",
@@ -806,13 +806,13 @@
             "action/2": [
               {
                 "path": "action/2",
-                "timestamp": "2026-05-05T10:49:30.419298+00:00"
+                "timestamp": "2026-05-05T11:36:15.453846+00:00"
               }
             ],
             "action/2/if": [
               {
                 "path": "action/2/if",
-                "timestamp": "2026-05-05T10:49:30.419460+00:00",
+                "timestamp": "2026-05-05T11:36:15.453935+00:00",
                 "result": {
                   "result": false
                 }
@@ -821,7 +821,7 @@
             "action/2/if/condition/0": [
               {
                 "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:49:30.419576+00:00",
+                "timestamp": "2026-05-05T11:36:15.454011+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -945,19 +945,19 @@
             }
           },
           "context": {
-            "id": "01KQVW3Q1DTM4K311XFVAD2BJH",
+            "id": "01KQVYSA83QME9782194RZEVYF",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "26fb6cea4f05a37e36d90577353f8f9b",
+          "run_id": "ce79b7ac7f1a7319c4e59d7965c78f1a",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:30.414006+00:00",
-            "finish": "2026-05-05T10:49:30.420954+00:00"
+            "start": "2026-05-05T11:36:15.368584+00:00",
+            "finish": "2026-05-05T11:36:15.454746+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -967,12 +967,12 @@
       {
         "extended_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "1b6cb5ad7b37026f8577ec12f41c7937",
+          "run_id": "bcf457268896a0f054b340128599a1ed",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:45.414108+00:00",
-            "finish": "2026-05-05T10:49:45.440407+00:00"
+            "start": "2026-05-05T11:36:30.532658+00:00",
+            "finish": "2026-05-05T11:36:30.595944+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -981,23 +981,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-05-05T10:49:45.415312+00:00",
+                "timestamp": "2026-05-05T11:36:30.533037+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_simple",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_009",
-                      "last_triggered": "2026-05-05T10:49:30.415097+00:00",
+                      "last_triggered": "2026-05-05T11:36:15.393841+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "DT-timepattern-simple"
                     },
-                    "last_changed": "2026-05-05T10:47:28.590891+00:00",
-                    "last_reported": "2026-05-05T10:49:30.419984+00:00",
-                    "last_updated": "2026-05-05T10:49:30.419984+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721548+00:00",
+                    "last_reported": "2026-05-05T11:36:15.454321+00:00",
+                    "last_updated": "2026-05-05T11:36:15.454321+00:00",
                     "context": {
-                      "id": "01KQVW3Q1DTM4K311XFVAD2BJH",
+                      "id": "01KQVYSA83QME9782194RZEVYF",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -1007,11 +1007,11 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:49:45.413530+08:00",
+                    "now": "2026-05-05T19:36:30.532492+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/15",
-                  "_when": "2026-05-05 18:49:45",
+                  "_when": "2026-05-05 19:36:30",
                   "_entities": [
                     "scene.stress_scene_006_kitchen"
                   ],
@@ -1035,7 +1035,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:49:45.415444+00:00",
+                "timestamp": "2026-05-05T11:36:30.533074+00:00",
                 "result": {
                   "result": true
                 }
@@ -1044,7 +1044,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:49:45.415538+00:00",
+                "timestamp": "2026-05-05T11:36:30.533113+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -1052,7 +1052,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:49:45.415583"
+                    "isoformat": "19:36:30.533132"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -1075,10 +1075,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-05-05T10:49:45.419936+00:00",
+                "timestamp": "2026-05-05T11:36:30.533495+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01KQVW45P52KE123N3CZT2RX0J",
+                    "id": "01KQVYSS24PYYDDJG50R1DNE9Z",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -1088,7 +1088,7 @@
             "action/0/if": [
               {
                 "path": "action/0/if",
-                "timestamp": "2026-05-05T10:49:45.420309+00:00",
+                "timestamp": "2026-05-05T11:36:30.533597+00:00",
                 "result": {
                   "result": false
                 }
@@ -1097,7 +1097,7 @@
             "action/0/if/condition/0": [
               {
                 "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:49:45.420618+00:00",
+                "timestamp": "2026-05-05T11:36:30.533675+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -1107,7 +1107,7 @@
             "action/1": [
               {
                 "path": "action/1",
-                "timestamp": "2026-05-05T10:49:45.421416+00:00",
+                "timestamp": "2026-05-05T11:36:30.533916+00:00",
                 "result": {
                   "params": {
                     "domain": "homeassistant",
@@ -1126,13 +1126,13 @@
             "action/2": [
               {
                 "path": "action/2",
-                "timestamp": "2026-05-05T10:49:45.438808+00:00"
+                "timestamp": "2026-05-05T11:36:30.594686+00:00"
               }
             ],
             "action/2/if": [
               {
                 "path": "action/2/if",
-                "timestamp": "2026-05-05T10:49:45.438977+00:00",
+                "timestamp": "2026-05-05T11:36:30.594772+00:00",
                 "result": {
                   "result": false
                 }
@@ -1141,7 +1141,7 @@
             "action/2/if/condition/0": [
               {
                 "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:49:45.439166+00:00",
+                "timestamp": "2026-05-05T11:36:30.594854+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -1265,19 +1265,19 @@
             }
           },
           "context": {
-            "id": "01KQVW45P52KE123N3CZT2RX0J",
+            "id": "01KQVYSS24PYYDDJG50R1DNE9Z",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "1b6cb5ad7b37026f8577ec12f41c7937",
+          "run_id": "bcf457268896a0f054b340128599a1ed",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:45.414108+00:00",
-            "finish": "2026-05-05T10:49:45.440407+00:00"
+            "start": "2026-05-05T11:36:30.532658+00:00",
+            "finish": "2026-05-05T11:36:30.595944+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -1287,12 +1287,12 @@
       {
         "extended_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "3f76ac3210b4b2a85d7c578f3f1d4289",
+          "run_id": "62717612ada38e2b8b6a17edaa00e5f9",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:50:00.413883+00:00",
-            "finish": "2026-05-05T10:50:00.420927+00:00"
+            "start": "2026-05-05T11:36:45.363408+00:00",
+            "finish": "2026-05-05T11:36:45.372683+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -1301,23 +1301,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-05-05T10:50:00.414799+00:00",
+                "timestamp": "2026-05-05T11:36:45.363977+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_simple",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_009",
-                      "last_triggered": "2026-05-05T10:49:45.415867+00:00",
+                      "last_triggered": "2026-05-05T11:36:30.533219+00:00",
                       "mode": "single",
                       "current": 0,
                       "friendly_name": "DT-timepattern-simple"
                     },
-                    "last_changed": "2026-05-05T10:47:28.590891+00:00",
-                    "last_reported": "2026-05-05T10:49:45.439808+00:00",
-                    "last_updated": "2026-05-05T10:49:45.439808+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721548+00:00",
+                    "last_reported": "2026-05-05T11:36:30.595124+00:00",
+                    "last_updated": "2026-05-05T11:36:30.595124+00:00",
                     "context": {
-                      "id": "01KQVW45P52KE123N3CZT2RX0J",
+                      "id": "01KQVYSS24PYYDDJG50R1DNE9Z",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -1327,11 +1327,11 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:50:00.413464+08:00",
+                    "now": "2026-05-05T19:36:45.363078+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/15",
-                  "_when": "2026-05-05 18:50:00",
+                  "_when": "2026-05-05 19:36:45",
                   "_entities": [
                     "scene.stress_scene_006_kitchen"
                   ],
@@ -1355,7 +1355,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:50:00.414938+00:00",
+                "timestamp": "2026-05-05T11:36:45.364025+00:00",
                 "result": {
                   "result": true
                 }
@@ -1364,7 +1364,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:50:00.415030+00:00",
+                "timestamp": "2026-05-05T11:36:45.364076+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -1372,7 +1372,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:50:00.415076"
+                    "isoformat": "19:36:45.364097"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -1395,10 +1395,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-05-05T10:50:00.415645+00:00",
+                "timestamp": "2026-05-05T11:36:45.365455+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01KQVW4MAXB255PAKBZQC6Y9FX",
+                    "id": "01KQVYT7HK0SEMMHTSFFQKRCZD",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -1408,7 +1408,7 @@
             "action/0/if": [
               {
                 "path": "action/0/if",
-                "timestamp": "2026-05-05T10:50:00.415940+00:00",
+                "timestamp": "2026-05-05T11:36:45.365590+00:00",
                 "result": {
                   "result": false
                 }
@@ -1417,7 +1417,7 @@
             "action/0/if/condition/0": [
               {
                 "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:50:00.416119+00:00",
+                "timestamp": "2026-05-05T11:36:45.365684+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -1427,7 +1427,7 @@
             "action/1": [
               {
                 "path": "action/1",
-                "timestamp": "2026-05-05T10:50:00.416691+00:00",
+                "timestamp": "2026-05-05T11:36:45.365967+00:00",
                 "result": {
                   "params": {
                     "domain": "homeassistant",
@@ -1446,13 +1446,13 @@
             "action/2": [
               {
                 "path": "action/2",
-                "timestamp": "2026-05-05T10:50:00.419532+00:00"
+                "timestamp": "2026-05-05T11:36:45.371880+00:00"
               }
             ],
             "action/2/if": [
               {
                 "path": "action/2/if",
-                "timestamp": "2026-05-05T10:50:00.419755+00:00",
+                "timestamp": "2026-05-05T11:36:45.371972+00:00",
                 "result": {
                   "result": false
                 }
@@ -1461,7 +1461,7 @@
             "action/2/if/condition/0": [
               {
                 "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:50:00.419933+00:00",
+                "timestamp": "2026-05-05T11:36:45.372048+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -1585,19 +1585,19 @@
             }
           },
           "context": {
-            "id": "01KQVW4MAXB255PAKBZQC6Y9FX",
+            "id": "01KQVYT7HK0SEMMHTSFFQKRCZD",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "3f76ac3210b4b2a85d7c578f3f1d4289",
+          "run_id": "62717612ada38e2b8b6a17edaa00e5f9",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:50:00.413883+00:00",
-            "finish": "2026-05-05T10:50:00.420927+00:00"
+            "start": "2026-05-05T11:36:45.363408+00:00",
+            "finish": "2026-05-05T11:36:45.372683+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_009",
@@ -1608,13 +1608,13 @@
     "automation.deep_test_010": [
       {
         "extended_dict": {
-          "last_step": "action/2/if/condition/0",
-          "run_id": "08baa8973d99f9c18c10732b5230fe7a",
+          "last_step": "condition/1",
+          "run_id": "cc83b33d745d17178c5aced30de64d98",
           "state": "stopped",
-          "script_execution": "finished",
+          "script_execution": "cancelled",
           "timestamp": {
-            "start": "2026-05-05T10:48:30.446513+00:00",
-            "finish": "2026-05-05T10:48:30.449549+00:00"
+            "start": "2026-05-05T11:35:02.504697+00:00",
+            "finish": "2026-05-05T11:35:03.378846+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_010",
@@ -1623,23 +1623,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-05-05T10:48:30.446898+00:00",
+                "timestamp": "2026-05-05T11:35:02.921386+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_complex",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_010",
-                      "last_triggered": "2026-05-05T10:48:00.447298+00:00",
+                      "last_triggered": "2026-05-05T11:33:44.813465+00:00",
                       "mode": "restart",
-                      "current": 0,
+                      "current": 1,
                       "friendly_name": "DT-timepattern-complex"
                     },
-                    "last_changed": "2026-05-05T10:47:28.591005+00:00",
-                    "last_reported": "2026-05-05T10:48:00.449399+00:00",
-                    "last_updated": "2026-05-05T10:48:00.449399+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721697+00:00",
+                    "last_reported": "2026-05-05T11:33:44.813562+00:00",
+                    "last_updated": "2026-05-05T11:33:44.813562+00:00",
                     "context": {
-                      "id": "01KQVW0Z5YNH7DZ4EVG6E1TW1V",
+                      "id": "01KQVYMC41PRBW0JBXFFG1YM00",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -1649,13 +1649,13 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:48:30.446287+08:00",
+                    "now": "2026-05-05T19:35:02.299446+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/30",
                   "_mpat": "/5",
                   "_hpat": "/1",
-                  "_when": "2026-05-05 18:48:30",
+                  "_when": "2026-05-05 19:35:02",
                   "_entities": [
                     "scene.stress_scene_007_kitchen"
                   ],
@@ -1679,7 +1679,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:48:30.446942+00:00",
+                "timestamp": "2026-05-05T11:35:02.940466+00:00",
                 "result": {
                   "result": true
                 }
@@ -1688,7 +1688,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:48:30.446995+00:00",
+                "timestamp": "2026-05-05T11:35:02.940575+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -1696,7 +1696,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:48:30.447022"
+                    "isoformat": "19:35:02.940621"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -1713,82 +1713,6 @@
                   ],
                   "now_weekday": "tue",
                   "result": true
-                }
-              }
-            ],
-            "action/0": [
-              {
-                "path": "action/0",
-                "timestamp": "2026-05-05T10:48:30.447289+00:00",
-                "changed_variables": {
-                  "context": {
-                    "id": "01KQVW1WFE7R7EV3XNPH5HPA1V",
-                    "parent_id": null,
-                    "user_id": null
-                  }
-                }
-              }
-            ],
-            "action/0/if": [
-              {
-                "path": "action/0/if",
-                "timestamp": "2026-05-05T10:48:30.447435+00:00",
-                "result": {
-                  "result": false
-                }
-              }
-            ],
-            "action/0/if/condition/0": [
-              {
-                "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:48:30.447546+00:00",
-                "result": {
-                  "result": false,
-                  "entities": []
-                }
-              }
-            ],
-            "action/1": [
-              {
-                "path": "action/1",
-                "timestamp": "2026-05-05T10:48:30.447869+00:00",
-                "result": {
-                  "params": {
-                    "domain": "homeassistant",
-                    "service": "turn_on",
-                    "service_data": {},
-                    "target": {
-                      "entity_id": [
-                        "scene.stress_scene_007_kitchen"
-                      ]
-                    }
-                  },
-                  "running_script": false
-                }
-              }
-            ],
-            "action/2": [
-              {
-                "path": "action/2",
-                "timestamp": "2026-05-05T10:48:30.448999+00:00"
-              }
-            ],
-            "action/2/if": [
-              {
-                "path": "action/2/if",
-                "timestamp": "2026-05-05T10:48:30.449083+00:00",
-                "result": {
-                  "result": false
-                }
-              }
-            ],
-            "action/2/if/condition/0": [
-              {
-                "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:48:30.449168+00:00",
-                "result": {
-                  "result": false,
-                  "entities": []
                 }
               }
             ]
@@ -1924,19 +1848,19 @@
             }
           },
           "context": {
-            "id": "01KQVW1WFE7R7EV3XNPH5HPA1V",
+            "id": "01KQVYQ30TJGADFRJVDXW5ZNXV",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
-          "last_step": "action/2/if/condition/0",
-          "run_id": "08baa8973d99f9c18c10732b5230fe7a",
+          "last_step": "condition/1",
+          "run_id": "cc83b33d745d17178c5aced30de64d98",
           "state": "stopped",
-          "script_execution": "finished",
+          "script_execution": "cancelled",
           "timestamp": {
-            "start": "2026-05-05T10:48:30.446513+00:00",
-            "finish": "2026-05-05T10:48:30.449549+00:00"
+            "start": "2026-05-05T11:35:02.504697+00:00",
+            "finish": "2026-05-05T11:35:03.378846+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_010",
@@ -1946,686 +1870,12 @@
       {
         "extended_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "4f954ade75540dd9032f05085435b9f4",
+          "run_id": "06bc735ad7e8d37827a6e604f0a8aa45",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:49:00.446905+00:00",
-            "finish": "2026-05-05T10:49:00.449616+00:00"
-          },
-          "domain": "automation",
-          "item_id": "deep_test_010",
-          "trigger": "time pattern",
-          "trace": {
-            "trigger/0": [
-              {
-                "path": "trigger/0",
-                "timestamp": "2026-05-05T10:49:00.447181+00:00",
-                "changed_variables": {
-                  "this": {
-                    "entity_id": "automation.dt_timepattern_complex",
-                    "state": "on",
-                    "attributes": {
-                      "id": "deep_test_010",
-                      "last_triggered": "2026-05-05T10:48:30.447148+00:00",
-                      "mode": "restart",
-                      "current": 0,
-                      "friendly_name": "DT-timepattern-complex"
-                    },
-                    "last_changed": "2026-05-05T10:47:28.591005+00:00",
-                    "last_reported": "2026-05-05T10:48:30.449450+00:00",
-                    "last_updated": "2026-05-05T10:48:30.449450+00:00",
-                    "context": {
-                      "id": "01KQVW1WFE7R7EV3XNPH5HPA1V",
-                      "parent_id": null,
-                      "user_id": null
-                    }
-                  },
-                  "trigger": {
-                    "id": "0",
-                    "idx": "0",
-                    "alias": null,
-                    "platform": "time_pattern",
-                    "now": "2026-05-05T18:49:00.446720+08:00",
-                    "description": "time pattern"
-                  },
-                  "_spat": "/30",
-                  "_mpat": "/5",
-                  "_hpat": "/1",
-                  "_when": "2026-05-05 18:49:00",
-                  "_entities": [
-                    "scene.stress_scene_007_kitchen"
-                  ],
-                  "_after": "00:00:00",
-                  "_before": "23:59:59",
-                  "_wday": [
-                    "mon",
-                    "tue",
-                    "wed",
-                    "thu",
-                    "fri",
-                    "sat",
-                    "sun"
-                  ],
-                  "_send": "n",
-                  "_title": "",
-                  "_msg_in": ""
-                }
-              }
-            ],
-            "condition/0": [
-              {
-                "path": "condition/0",
-                "timestamp": "2026-05-05T10:49:00.447215+00:00",
-                "result": {
-                  "result": true
-                }
-              }
-            ],
-            "condition/1": [
-              {
-                "path": "condition/1",
-                "timestamp": "2026-05-05T10:49:00.447256+00:00",
-                "result": {
-                  "after": {
-                    "__type": "<class 'datetime.time'>",
-                    "isoformat": "00:00:00"
-                  },
-                  "now_time": {
-                    "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:49:00.447276"
-                  },
-                  "before": {
-                    "__type": "<class 'datetime.time'>",
-                    "isoformat": "23:59:59"
-                  },
-                  "weekday": [
-                    "mon",
-                    "tue",
-                    "wed",
-                    "thu",
-                    "fri",
-                    "sat",
-                    "sun"
-                  ],
-                  "now_weekday": "tue",
-                  "result": true
-                }
-              }
-            ],
-            "action/0": [
-              {
-                "path": "action/0",
-                "timestamp": "2026-05-05T10:49:00.447481+00:00",
-                "changed_variables": {
-                  "context": {
-                    "id": "01KQVW2SRYWS6V3GGA627QW8MS",
-                    "parent_id": null,
-                    "user_id": null
-                  }
-                }
-              }
-            ],
-            "action/0/if": [
-              {
-                "path": "action/0/if",
-                "timestamp": "2026-05-05T10:49:00.447571+00:00",
-                "result": {
-                  "result": false
-                }
-              }
-            ],
-            "action/0/if/condition/0": [
-              {
-                "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:49:00.447659+00:00",
-                "result": {
-                  "result": false,
-                  "entities": []
-                }
-              }
-            ],
-            "action/1": [
-              {
-                "path": "action/1",
-                "timestamp": "2026-05-05T10:49:00.447906+00:00",
-                "result": {
-                  "params": {
-                    "domain": "homeassistant",
-                    "service": "turn_on",
-                    "service_data": {},
-                    "target": {
-                      "entity_id": [
-                        "scene.stress_scene_007_kitchen"
-                      ]
-                    }
-                  },
-                  "running_script": false
-                }
-              }
-            ],
-            "action/2": [
-              {
-                "path": "action/2",
-                "timestamp": "2026-05-05T10:49:00.448998+00:00"
-              }
-            ],
-            "action/2/if": [
-              {
-                "path": "action/2/if",
-                "timestamp": "2026-05-05T10:49:00.449091+00:00",
-                "result": {
-                  "result": false
-                }
-              }
-            ],
-            "action/2/if/condition/0": [
-              {
-                "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:49:00.449184+00:00",
-                "result": {
-                  "result": false,
-                  "entities": []
-                }
-              }
-            ]
-          },
-          "config": {
-            "variables": {
-              "_spat": "/30",
-              "_mpat": "/5",
-              "_hpat": "/1",
-              "_when": "{{ now().strftime('%Y-%m-%d %H:%M:%S') }}",
-              "_entities": [
-                "scene.stress_scene_007_kitchen"
-              ],
-              "_after": "00:00:00",
-              "_before": "23:59:59",
-              "_wday": [
-                "mon",
-                "tue",
-                "wed",
-                "thu",
-                "fri",
-                "sat",
-                "sun"
-              ],
-              "_send": "n",
-              "_title": "",
-              "_msg_in": ""
-            },
-            "mode": "restart",
-            "triggers": [
-              {
-                "platform": "time_pattern",
-                "seconds": "/30"
-              },
-              {
-                "platform": "time_pattern",
-                "minutes": "/5",
-                "seconds": 0
-              },
-              {
-                "platform": "time_pattern",
-                "hours": "/1",
-                "minutes": 0,
-                "seconds": 0
-              }
-            ],
-            "actions": [
-              {
-                "if": [
-                  "{{ _entities | length == 0 }}"
-                ],
-                "then": [
-                  {
-                    "data": {
-                      "title": "\u983b\u7387\u89f8\u767c\u8a2d\u5b9a\u932f\u8aa4",
-                      "message": "\u672a\u6307\u5b9a\u4efb\u4f55 Scene \u6216 Script\uff0c\u7121\u6cd5\u57f7\u884c\u3002"
-                    },
-                    "action": "persistent_notification.create"
-                  },
-                  {
-                    "stop": ""
-                  }
-                ]
-              },
-              {
-                "target": {
-                  "entity_id": "{{ _entities }}"
-                },
-                "action": "homeassistant.turn_on"
-              },
-              {
-                "if": "{{ _send == 'y' }}",
-                "then": [
-                  {
-                    "variables": {
-                      "_title_f": "{{ _title | default('\u983b\u7387\u89f8\u767c\u57f7\u884c\u5b8c\u6210', true) }}",
-                      "_msg": "{% if _msg_in %}\n  {{ _msg_in }}\n{% else %}\n  \u6642\u9593\uff1a{{ _when }}<br>\n  {% for e in _entities %}\n    \u5df2\u57f7\u884c\u300c{{ state_attr(e,'friendly_name') or e }}\u300d\n    (\u5340\u57df\uff1a{{ area_name(e) or '\u672a\u8a2d\u5b9a' }}){% if not loop.last %}<br>{% endif %}\n  {% endfor %}\n{% endif %}\n"
-                    }
-                  },
-                  {
-                    "data": {
-                      "title": "{{ _title_f }}",
-                      "message": "{{ _msg }}"
-                    },
-                    "action": "persistent_notification.create"
-                  },
-                  {
-                    "data": {
-                      "title": "{{ _title_f }}",
-                      "message": "{{ _msg }}"
-                    },
-                    "action": "notify.notify"
-                  }
-                ]
-              }
-            ],
-            "conditions": [
-              {
-                "condition": []
-              },
-              {
-                "condition": "time",
-                "after": "00:00:00",
-                "before": "23:59:59",
-                "weekday": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ]
-              }
-            ],
-            "alias": "DT-timepattern-complex",
-            "id": "deep_test_010"
-          },
-          "blueprint_inputs": {
-            "alias": "DT-timepattern-complex",
-            "id": "deep_test_010",
-            "use_blueprint": {
-              "input": {
-                "interval_hours_pattern": "/1",
-                "interval_minutes_pattern": "/5",
-                "interval_seconds_pattern": "/30",
-                "send_notify": "n",
-                "target_entities": [
-                  "scene.stress_scene_007_kitchen"
-                ]
-              },
-              "path": "woowtech/time_pattern_trigger_things_complex.yaml"
-            }
-          },
-          "context": {
-            "id": "01KQVW2SRYWS6V3GGA627QW8MS",
-            "parent_id": null,
-            "user_id": null
-          }
-        },
-        "short_dict": {
-          "last_step": "action/2/if/condition/0",
-          "run_id": "4f954ade75540dd9032f05085435b9f4",
-          "state": "stopped",
-          "script_execution": "finished",
-          "timestamp": {
-            "start": "2026-05-05T10:49:00.446905+00:00",
-            "finish": "2026-05-05T10:49:00.449616+00:00"
-          },
-          "domain": "automation",
-          "item_id": "deep_test_010",
-          "trigger": "time pattern"
-        }
-      },
-      {
-        "extended_dict": {
-          "last_step": "action/2/if/condition/0",
-          "run_id": "1e7f5afb124b959b6b2080793ac368ee",
-          "state": "stopped",
-          "script_execution": "finished",
-          "timestamp": {
-            "start": "2026-05-05T10:49:30.451413+00:00",
-            "finish": "2026-05-05T10:49:30.460149+00:00"
-          },
-          "domain": "automation",
-          "item_id": "deep_test_010",
-          "trigger": "time pattern",
-          "trace": {
-            "trigger/0": [
-              {
-                "path": "trigger/0",
-                "timestamp": "2026-05-05T10:49:30.452026+00:00",
-                "changed_variables": {
-                  "this": {
-                    "entity_id": "automation.dt_timepattern_complex",
-                    "state": "on",
-                    "attributes": {
-                      "id": "deep_test_010",
-                      "last_triggered": "2026-05-05T10:49:00.447378+00:00",
-                      "mode": "restart",
-                      "current": 0,
-                      "friendly_name": "DT-timepattern-complex"
-                    },
-                    "last_changed": "2026-05-05T10:47:28.591005+00:00",
-                    "last_reported": "2026-05-05T10:49:00.449496+00:00",
-                    "last_updated": "2026-05-05T10:49:00.449496+00:00",
-                    "context": {
-                      "id": "01KQVW2SRYWS6V3GGA627QW8MS",
-                      "parent_id": null,
-                      "user_id": null
-                    }
-                  },
-                  "trigger": {
-                    "id": "0",
-                    "idx": "0",
-                    "alias": null,
-                    "platform": "time_pattern",
-                    "now": "2026-05-05T18:49:30.451090+08:00",
-                    "description": "time pattern"
-                  },
-                  "_spat": "/30",
-                  "_mpat": "/5",
-                  "_hpat": "/1",
-                  "_when": "2026-05-05 18:49:30",
-                  "_entities": [
-                    "scene.stress_scene_007_kitchen"
-                  ],
-                  "_after": "00:00:00",
-                  "_before": "23:59:59",
-                  "_wday": [
-                    "mon",
-                    "tue",
-                    "wed",
-                    "thu",
-                    "fri",
-                    "sat",
-                    "sun"
-                  ],
-                  "_send": "n",
-                  "_title": "",
-                  "_msg_in": ""
-                }
-              }
-            ],
-            "condition/0": [
-              {
-                "path": "condition/0",
-                "timestamp": "2026-05-05T10:49:30.452105+00:00",
-                "result": {
-                  "result": true
-                }
-              }
-            ],
-            "condition/1": [
-              {
-                "path": "condition/1",
-                "timestamp": "2026-05-05T10:49:30.452192+00:00",
-                "result": {
-                  "after": {
-                    "__type": "<class 'datetime.time'>",
-                    "isoformat": "00:00:00"
-                  },
-                  "now_time": {
-                    "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:49:30.452236"
-                  },
-                  "before": {
-                    "__type": "<class 'datetime.time'>",
-                    "isoformat": "23:59:59"
-                  },
-                  "weekday": [
-                    "mon",
-                    "tue",
-                    "wed",
-                    "thu",
-                    "fri",
-                    "sat",
-                    "sun"
-                  ],
-                  "now_weekday": "tue",
-                  "result": true
-                }
-              }
-            ],
-            "action/0": [
-              {
-                "path": "action/0",
-                "timestamp": "2026-05-05T10:49:30.453084+00:00",
-                "changed_variables": {
-                  "context": {
-                    "id": "01KQVW3Q2KTNWVT8V9QZT5NNT9",
-                    "parent_id": null,
-                    "user_id": null
-                  }
-                }
-              }
-            ],
-            "action/0/if": [
-              {
-                "path": "action/0/if",
-                "timestamp": "2026-05-05T10:49:30.453328+00:00",
-                "result": {
-                  "result": false
-                }
-              }
-            ],
-            "action/0/if/condition/0": [
-              {
-                "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:49:30.453517+00:00",
-                "result": {
-                  "result": false,
-                  "entities": []
-                }
-              }
-            ],
-            "action/1": [
-              {
-                "path": "action/1",
-                "timestamp": "2026-05-05T10:49:30.453977+00:00",
-                "result": {
-                  "params": {
-                    "domain": "homeassistant",
-                    "service": "turn_on",
-                    "service_data": {},
-                    "target": {
-                      "entity_id": [
-                        "scene.stress_scene_007_kitchen"
-                      ]
-                    }
-                  },
-                  "running_script": false
-                }
-              }
-            ],
-            "action/2": [
-              {
-                "path": "action/2",
-                "timestamp": "2026-05-05T10:49:30.458727+00:00"
-              }
-            ],
-            "action/2/if": [
-              {
-                "path": "action/2/if",
-                "timestamp": "2026-05-05T10:49:30.458877+00:00",
-                "result": {
-                  "result": false
-                }
-              }
-            ],
-            "action/2/if/condition/0": [
-              {
-                "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:49:30.459015+00:00",
-                "result": {
-                  "result": false,
-                  "entities": []
-                }
-              }
-            ]
-          },
-          "config": {
-            "variables": {
-              "_spat": "/30",
-              "_mpat": "/5",
-              "_hpat": "/1",
-              "_when": "{{ now().strftime('%Y-%m-%d %H:%M:%S') }}",
-              "_entities": [
-                "scene.stress_scene_007_kitchen"
-              ],
-              "_after": "00:00:00",
-              "_before": "23:59:59",
-              "_wday": [
-                "mon",
-                "tue",
-                "wed",
-                "thu",
-                "fri",
-                "sat",
-                "sun"
-              ],
-              "_send": "n",
-              "_title": "",
-              "_msg_in": ""
-            },
-            "mode": "restart",
-            "triggers": [
-              {
-                "platform": "time_pattern",
-                "seconds": "/30"
-              },
-              {
-                "platform": "time_pattern",
-                "minutes": "/5",
-                "seconds": 0
-              },
-              {
-                "platform": "time_pattern",
-                "hours": "/1",
-                "minutes": 0,
-                "seconds": 0
-              }
-            ],
-            "actions": [
-              {
-                "if": [
-                  "{{ _entities | length == 0 }}"
-                ],
-                "then": [
-                  {
-                    "data": {
-                      "title": "\u983b\u7387\u89f8\u767c\u8a2d\u5b9a\u932f\u8aa4",
-                      "message": "\u672a\u6307\u5b9a\u4efb\u4f55 Scene \u6216 Script\uff0c\u7121\u6cd5\u57f7\u884c\u3002"
-                    },
-                    "action": "persistent_notification.create"
-                  },
-                  {
-                    "stop": ""
-                  }
-                ]
-              },
-              {
-                "target": {
-                  "entity_id": "{{ _entities }}"
-                },
-                "action": "homeassistant.turn_on"
-              },
-              {
-                "if": "{{ _send == 'y' }}",
-                "then": [
-                  {
-                    "variables": {
-                      "_title_f": "{{ _title | default('\u983b\u7387\u89f8\u767c\u57f7\u884c\u5b8c\u6210', true) }}",
-                      "_msg": "{% if _msg_in %}\n  {{ _msg_in }}\n{% else %}\n  \u6642\u9593\uff1a{{ _when }}<br>\n  {% for e in _entities %}\n    \u5df2\u57f7\u884c\u300c{{ state_attr(e,'friendly_name') or e }}\u300d\n    (\u5340\u57df\uff1a{{ area_name(e) or '\u672a\u8a2d\u5b9a' }}){% if not loop.last %}<br>{% endif %}\n  {% endfor %}\n{% endif %}\n"
-                    }
-                  },
-                  {
-                    "data": {
-                      "title": "{{ _title_f }}",
-                      "message": "{{ _msg }}"
-                    },
-                    "action": "persistent_notification.create"
-                  },
-                  {
-                    "data": {
-                      "title": "{{ _title_f }}",
-                      "message": "{{ _msg }}"
-                    },
-                    "action": "notify.notify"
-                  }
-                ]
-              }
-            ],
-            "conditions": [
-              {
-                "condition": []
-              },
-              {
-                "condition": "time",
-                "after": "00:00:00",
-                "before": "23:59:59",
-                "weekday": [
-                  "mon",
-                  "tue",
-                  "wed",
-                  "thu",
-                  "fri",
-                  "sat",
-                  "sun"
-                ]
-              }
-            ],
-            "alias": "DT-timepattern-complex",
-            "id": "deep_test_010"
-          },
-          "blueprint_inputs": {
-            "alias": "DT-timepattern-complex",
-            "id": "deep_test_010",
-            "use_blueprint": {
-              "input": {
-                "interval_hours_pattern": "/1",
-                "interval_minutes_pattern": "/5",
-                "interval_seconds_pattern": "/30",
-                "send_notify": "n",
-                "target_entities": [
-                  "scene.stress_scene_007_kitchen"
-                ]
-              },
-              "path": "woowtech/time_pattern_trigger_things_complex.yaml"
-            }
-          },
-          "context": {
-            "id": "01KQVW3Q2KTNWVT8V9QZT5NNT9",
-            "parent_id": null,
-            "user_id": null
-          }
-        },
-        "short_dict": {
-          "last_step": "action/2/if/condition/0",
-          "run_id": "1e7f5afb124b959b6b2080793ac368ee",
-          "state": "stopped",
-          "script_execution": "finished",
-          "timestamp": {
-            "start": "2026-05-05T10:49:30.451413+00:00",
-            "finish": "2026-05-05T10:49:30.460149+00:00"
-          },
-          "domain": "automation",
-          "item_id": "deep_test_010",
-          "trigger": "time pattern"
-        }
-      },
-      {
-        "extended_dict": {
-          "last_step": "action/2/if/condition/0",
-          "run_id": "dd3af0b1724b4fb6ff0524db59085fed",
-          "state": "stopped",
-          "script_execution": "finished",
-          "timestamp": {
-            "start": "2026-05-05T10:50:00.432726+00:00",
-            "finish": "2026-05-05T10:50:00.438212+00:00"
+            "start": "2026-05-05T11:35:03.240999+00:00",
+            "finish": "2026-05-05T11:35:03.625120+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_010",
@@ -2634,23 +1884,23 @@
             "trigger/1": [
               {
                 "path": "trigger/1",
-                "timestamp": "2026-05-05T10:50:00.433513+00:00",
+                "timestamp": "2026-05-05T11:35:03.271078+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_complex",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_010",
-                      "last_triggered": "2026-05-05T10:49:30.452676+00:00",
+                      "last_triggered": "2026-05-05T11:33:44.813465+00:00",
                       "mode": "restart",
-                      "current": 0,
+                      "current": 1,
                       "friendly_name": "DT-timepattern-complex"
                     },
-                    "last_changed": "2026-05-05T10:47:28.591005+00:00",
-                    "last_reported": "2026-05-05T10:49:30.459531+00:00",
-                    "last_updated": "2026-05-05T10:49:30.459531+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721697+00:00",
+                    "last_reported": "2026-05-05T11:33:44.813562+00:00",
+                    "last_updated": "2026-05-05T11:33:44.813562+00:00",
                     "context": {
-                      "id": "01KQVW3Q2KTNWVT8V9QZT5NNT9",
+                      "id": "01KQVYMC41PRBW0JBXFFG1YM00",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -2660,13 +1910,13 @@
                     "idx": "1",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:50:00.432247+08:00",
+                    "now": "2026-05-05T19:35:03.240781+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/30",
                   "_mpat": "/5",
                   "_hpat": "/1",
-                  "_when": "2026-05-05 18:50:00",
+                  "_when": "2026-05-05 19:35:03",
                   "_entities": [
                     "scene.stress_scene_007_kitchen"
                   ],
@@ -2690,7 +1940,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:50:00.433597+00:00",
+                "timestamp": "2026-05-05T11:35:03.271142+00:00",
                 "result": {
                   "result": true
                 }
@@ -2699,7 +1949,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:50:00.433686+00:00",
+                "timestamp": "2026-05-05T11:35:03.271202+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -2707,7 +1957,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:50:00.433731"
+                    "isoformat": "19:35:03.271237"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -2730,10 +1980,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-05-05T10:50:00.434192+00:00",
+                "timestamp": "2026-05-05T11:35:03.379633+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01KQVW4MBGTKC6NC192XGNSHYB",
+                    "id": "01KQVYQ3T8JB5TKD69BD9946ZM",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -2743,7 +1993,7 @@
             "action/0/if": [
               {
                 "path": "action/0/if",
-                "timestamp": "2026-05-05T10:50:00.434410+00:00",
+                "timestamp": "2026-05-05T11:35:03.379710+00:00",
                 "result": {
                   "result": false
                 }
@@ -2752,7 +2002,7 @@
             "action/0/if/condition/0": [
               {
                 "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:50:00.434595+00:00",
+                "timestamp": "2026-05-05T11:35:03.379795+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -2762,7 +2012,7 @@
             "action/1": [
               {
                 "path": "action/1",
-                "timestamp": "2026-05-05T10:50:00.435174+00:00",
+                "timestamp": "2026-05-05T11:35:03.380030+00:00",
                 "result": {
                   "params": {
                     "domain": "homeassistant",
@@ -2781,13 +2031,13 @@
             "action/2": [
               {
                 "path": "action/2",
-                "timestamp": "2026-05-05T10:50:00.437126+00:00"
+                "timestamp": "2026-05-05T11:35:03.576138+00:00"
               }
             ],
             "action/2/if": [
               {
                 "path": "action/2/if",
-                "timestamp": "2026-05-05T10:50:00.437281+00:00",
+                "timestamp": "2026-05-05T11:35:03.576279+00:00",
                 "result": {
                   "result": false
                 }
@@ -2796,7 +2046,7 @@
             "action/2/if/condition/0": [
               {
                 "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:50:00.437501+00:00",
+                "timestamp": "2026-05-05T11:35:03.576415+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -2935,19 +2185,19 @@
             }
           },
           "context": {
-            "id": "01KQVW4MBGTKC6NC192XGNSHYB",
+            "id": "01KQVYQ3T8JB5TKD69BD9946ZM",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "dd3af0b1724b4fb6ff0524db59085fed",
+          "run_id": "06bc735ad7e8d37827a6e604f0a8aa45",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:50:00.432726+00:00",
-            "finish": "2026-05-05T10:50:00.438212+00:00"
+            "start": "2026-05-05T11:35:03.240999+00:00",
+            "finish": "2026-05-05T11:35:03.625120+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_010",
@@ -2957,12 +2207,12 @@
       {
         "extended_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "c4254b22acef5df3931eeecb2f5daf21",
+          "run_id": "bdceb2024dc37defed162ef3c3a30dba",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:50:00.446822+00:00",
-            "finish": "2026-05-05T10:50:00.451662+00:00"
+            "start": "2026-05-05T11:35:30.354209+00:00",
+            "finish": "2026-05-05T11:35:30.357195+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_010",
@@ -2971,23 +2221,23 @@
             "trigger/0": [
               {
                 "path": "trigger/0",
-                "timestamp": "2026-05-05T10:50:00.447813+00:00",
+                "timestamp": "2026-05-05T11:35:30.354824+00:00",
                 "changed_variables": {
                   "this": {
                     "entity_id": "automation.dt_timepattern_complex",
                     "state": "on",
                     "attributes": {
                       "id": "deep_test_010",
-                      "last_triggered": "2026-05-05T10:50:00.433927+00:00",
+                      "last_triggered": "2026-05-05T11:35:03.393981+00:00",
                       "mode": "restart",
                       "current": 0,
                       "friendly_name": "DT-timepattern-complex"
                     },
-                    "last_changed": "2026-05-05T10:47:28.591005+00:00",
-                    "last_reported": "2026-05-05T10:50:00.438014+00:00",
-                    "last_updated": "2026-05-05T10:50:00.438014+00:00",
+                    "last_changed": "2026-05-05T11:22:02.721697+00:00",
+                    "last_reported": "2026-05-05T11:35:03.598492+00:00",
+                    "last_updated": "2026-05-05T11:35:03.598492+00:00",
                     "context": {
-                      "id": "01KQVW4MBGTKC6NC192XGNSHYB",
+                      "id": "01KQVYQ3T8JB5TKD69BD9946ZM",
                       "parent_id": null,
                       "user_id": null
                     }
@@ -2997,13 +2247,13 @@
                     "idx": "0",
                     "alias": null,
                     "platform": "time_pattern",
-                    "now": "2026-05-05T18:50:00.446545+08:00",
+                    "now": "2026-05-05T19:35:30.353975+08:00",
                     "description": "time pattern"
                   },
                   "_spat": "/30",
                   "_mpat": "/5",
                   "_hpat": "/1",
-                  "_when": "2026-05-05 18:50:00",
+                  "_when": "2026-05-05 19:35:30",
                   "_entities": [
                     "scene.stress_scene_007_kitchen"
                   ],
@@ -3027,7 +2277,7 @@
             "condition/0": [
               {
                 "path": "condition/0",
-                "timestamp": "2026-05-05T10:50:00.447895+00:00",
+                "timestamp": "2026-05-05T11:35:30.354874+00:00",
                 "result": {
                   "result": true
                 }
@@ -3036,7 +2286,7 @@
             "condition/1": [
               {
                 "path": "condition/1",
-                "timestamp": "2026-05-05T10:50:00.447969+00:00",
+                "timestamp": "2026-05-05T11:35:30.354920+00:00",
                 "result": {
                   "after": {
                     "__type": "<class 'datetime.time'>",
@@ -3044,7 +2294,7 @@
                   },
                   "now_time": {
                     "__type": "<class 'datetime.time'>",
-                    "isoformat": "18:50:00.448003"
+                    "isoformat": "19:35:30.354953"
                   },
                   "before": {
                     "__type": "<class 'datetime.time'>",
@@ -3067,10 +2317,10 @@
             "action/0": [
               {
                 "path": "action/0",
-                "timestamp": "2026-05-05T10:50:00.448386+00:00",
+                "timestamp": "2026-05-05T11:35:30.355215+00:00",
                 "changed_variables": {
                   "context": {
-                    "id": "01KQVW4MBYD79PMZ2APS1V70CC",
+                    "id": "01KQVYQY9JPYB44ASAS63SVPXZ",
                     "parent_id": null,
                     "user_id": null
                   }
@@ -3080,7 +2330,7 @@
             "action/0/if": [
               {
                 "path": "action/0/if",
-                "timestamp": "2026-05-05T10:50:00.448552+00:00",
+                "timestamp": "2026-05-05T11:35:30.355332+00:00",
                 "result": {
                   "result": false
                 }
@@ -3089,7 +2339,7 @@
             "action/0/if/condition/0": [
               {
                 "path": "action/0/if/condition/0",
-                "timestamp": "2026-05-05T10:50:00.448706+00:00",
+                "timestamp": "2026-05-05T11:35:30.355453+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -3099,7 +2349,7 @@
             "action/1": [
               {
                 "path": "action/1",
-                "timestamp": "2026-05-05T10:50:00.449137+00:00",
+                "timestamp": "2026-05-05T11:35:30.355728+00:00",
                 "result": {
                   "params": {
                     "domain": "homeassistant",
@@ -3118,13 +2368,13 @@
             "action/2": [
               {
                 "path": "action/2",
-                "timestamp": "2026-05-05T10:50:00.450808+00:00"
+                "timestamp": "2026-05-05T11:35:30.356728+00:00"
               }
             ],
             "action/2/if": [
               {
                 "path": "action/2/if",
-                "timestamp": "2026-05-05T10:50:00.450936+00:00",
+                "timestamp": "2026-05-05T11:35:30.356799+00:00",
                 "result": {
                   "result": false
                 }
@@ -3133,7 +2383,7 @@
             "action/2/if/condition/0": [
               {
                 "path": "action/2/if/condition/0",
-                "timestamp": "2026-05-05T10:50:00.451068+00:00",
+                "timestamp": "2026-05-05T11:35:30.356874+00:00",
                 "result": {
                   "result": false,
                   "entities": []
@@ -3272,19 +2522,693 @@
             }
           },
           "context": {
-            "id": "01KQVW4MBYD79PMZ2APS1V70CC",
+            "id": "01KQVYQY9JPYB44ASAS63SVPXZ",
             "parent_id": null,
             "user_id": null
           }
         },
         "short_dict": {
           "last_step": "action/2/if/condition/0",
-          "run_id": "c4254b22acef5df3931eeecb2f5daf21",
+          "run_id": "bdceb2024dc37defed162ef3c3a30dba",
           "state": "stopped",
           "script_execution": "finished",
           "timestamp": {
-            "start": "2026-05-05T10:50:00.446822+00:00",
-            "finish": "2026-05-05T10:50:00.451662+00:00"
+            "start": "2026-05-05T11:35:30.354209+00:00",
+            "finish": "2026-05-05T11:35:30.357195+00:00"
+          },
+          "domain": "automation",
+          "item_id": "deep_test_010",
+          "trigger": "time pattern"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/2/if/condition/0",
+          "run_id": "fc7eed6dbd4318943da2c646600b1a25",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-05-05T11:36:00.354283+00:00",
+            "finish": "2026-05-05T11:36:00.358089+00:00"
+          },
+          "domain": "automation",
+          "item_id": "deep_test_010",
+          "trigger": "time pattern",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-05-05T11:36:00.354960+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.dt_timepattern_complex",
+                    "state": "on",
+                    "attributes": {
+                      "id": "deep_test_010",
+                      "last_triggered": "2026-05-05T11:35:30.355065+00:00",
+                      "mode": "restart",
+                      "current": 0,
+                      "friendly_name": "DT-timepattern-complex"
+                    },
+                    "last_changed": "2026-05-05T11:22:02.721697+00:00",
+                    "last_reported": "2026-05-05T11:35:30.357110+00:00",
+                    "last_updated": "2026-05-05T11:35:30.357110+00:00",
+                    "context": {
+                      "id": "01KQVYQY9JPYB44ASAS63SVPXZ",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "time_pattern",
+                    "now": "2026-05-05T19:36:00.353971+08:00",
+                    "description": "time pattern"
+                  },
+                  "_spat": "/30",
+                  "_mpat": "/5",
+                  "_hpat": "/1",
+                  "_when": "2026-05-05 19:36:00",
+                  "_entities": [
+                    "scene.stress_scene_007_kitchen"
+                  ],
+                  "_after": "00:00:00",
+                  "_before": "23:59:59",
+                  "_wday": [
+                    "mon",
+                    "tue",
+                    "wed",
+                    "thu",
+                    "fri",
+                    "sat",
+                    "sun"
+                  ],
+                  "_send": "n",
+                  "_title": "",
+                  "_msg_in": ""
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-05-05T11:36:00.355021+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/1": [
+              {
+                "path": "condition/1",
+                "timestamp": "2026-05-05T11:36:00.355079+00:00",
+                "result": {
+                  "after": {
+                    "__type": "<class 'datetime.time'>",
+                    "isoformat": "00:00:00"
+                  },
+                  "now_time": {
+                    "__type": "<class 'datetime.time'>",
+                    "isoformat": "19:36:00.355109"
+                  },
+                  "before": {
+                    "__type": "<class 'datetime.time'>",
+                    "isoformat": "23:59:59"
+                  },
+                  "weekday": [
+                    "mon",
+                    "tue",
+                    "wed",
+                    "thu",
+                    "fri",
+                    "sat",
+                    "sun"
+                  ],
+                  "now_weekday": "tue",
+                  "result": true
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-05-05T11:36:00.355425+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KQVYRVK2F02S88N1X1NKYHCJ",
+                    "parent_id": null,
+                    "user_id": null
+                  }
+                }
+              }
+            ],
+            "action/0/if": [
+              {
+                "path": "action/0/if",
+                "timestamp": "2026-05-05T11:36:00.355572+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "action/0/if/condition/0": [
+              {
+                "path": "action/0/if/condition/0",
+                "timestamp": "2026-05-05T11:36:00.355722+00:00",
+                "result": {
+                  "result": false,
+                  "entities": []
+                }
+              }
+            ],
+            "action/1": [
+              {
+                "path": "action/1",
+                "timestamp": "2026-05-05T11:36:00.356089+00:00",
+                "result": {
+                  "params": {
+                    "domain": "homeassistant",
+                    "service": "turn_on",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "scene.stress_scene_007_kitchen"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ],
+            "action/2": [
+              {
+                "path": "action/2",
+                "timestamp": "2026-05-05T11:36:00.357417+00:00"
+              }
+            ],
+            "action/2/if": [
+              {
+                "path": "action/2/if",
+                "timestamp": "2026-05-05T11:36:00.357520+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "action/2/if/condition/0": [
+              {
+                "path": "action/2/if/condition/0",
+                "timestamp": "2026-05-05T11:36:00.357627+00:00",
+                "result": {
+                  "result": false,
+                  "entities": []
+                }
+              }
+            ]
+          },
+          "config": {
+            "variables": {
+              "_spat": "/30",
+              "_mpat": "/5",
+              "_hpat": "/1",
+              "_when": "{{ now().strftime('%Y-%m-%d %H:%M:%S') }}",
+              "_entities": [
+                "scene.stress_scene_007_kitchen"
+              ],
+              "_after": "00:00:00",
+              "_before": "23:59:59",
+              "_wday": [
+                "mon",
+                "tue",
+                "wed",
+                "thu",
+                "fri",
+                "sat",
+                "sun"
+              ],
+              "_send": "n",
+              "_title": "",
+              "_msg_in": ""
+            },
+            "mode": "restart",
+            "triggers": [
+              {
+                "platform": "time_pattern",
+                "seconds": "/30"
+              },
+              {
+                "platform": "time_pattern",
+                "minutes": "/5",
+                "seconds": 0
+              },
+              {
+                "platform": "time_pattern",
+                "hours": "/1",
+                "minutes": 0,
+                "seconds": 0
+              }
+            ],
+            "actions": [
+              {
+                "if": [
+                  "{{ _entities | length == 0 }}"
+                ],
+                "then": [
+                  {
+                    "data": {
+                      "title": "\u983b\u7387\u89f8\u767c\u8a2d\u5b9a\u932f\u8aa4",
+                      "message": "\u672a\u6307\u5b9a\u4efb\u4f55 Scene \u6216 Script\uff0c\u7121\u6cd5\u57f7\u884c\u3002"
+                    },
+                    "action": "persistent_notification.create"
+                  },
+                  {
+                    "stop": ""
+                  }
+                ]
+              },
+              {
+                "target": {
+                  "entity_id": "{{ _entities }}"
+                },
+                "action": "homeassistant.turn_on"
+              },
+              {
+                "if": "{{ _send == 'y' }}",
+                "then": [
+                  {
+                    "variables": {
+                      "_title_f": "{{ _title | default('\u983b\u7387\u89f8\u767c\u57f7\u884c\u5b8c\u6210', true) }}",
+                      "_msg": "{% if _msg_in %}\n  {{ _msg_in }}\n{% else %}\n  \u6642\u9593\uff1a{{ _when }}<br>\n  {% for e in _entities %}\n    \u5df2\u57f7\u884c\u300c{{ state_attr(e,'friendly_name') or e }}\u300d\n    (\u5340\u57df\uff1a{{ area_name(e) or '\u672a\u8a2d\u5b9a' }}){% if not loop.last %}<br>{% endif %}\n  {% endfor %}\n{% endif %}\n"
+                    }
+                  },
+                  {
+                    "data": {
+                      "title": "{{ _title_f }}",
+                      "message": "{{ _msg }}"
+                    },
+                    "action": "persistent_notification.create"
+                  },
+                  {
+                    "data": {
+                      "title": "{{ _title_f }}",
+                      "message": "{{ _msg }}"
+                    },
+                    "action": "notify.notify"
+                  }
+                ]
+              }
+            ],
+            "conditions": [
+              {
+                "condition": []
+              },
+              {
+                "condition": "time",
+                "after": "00:00:00",
+                "before": "23:59:59",
+                "weekday": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ]
+              }
+            ],
+            "alias": "DT-timepattern-complex",
+            "id": "deep_test_010"
+          },
+          "blueprint_inputs": {
+            "alias": "DT-timepattern-complex",
+            "id": "deep_test_010",
+            "use_blueprint": {
+              "input": {
+                "interval_hours_pattern": "/1",
+                "interval_minutes_pattern": "/5",
+                "interval_seconds_pattern": "/30",
+                "send_notify": "n",
+                "target_entities": [
+                  "scene.stress_scene_007_kitchen"
+                ]
+              },
+              "path": "woowtech/time_pattern_trigger_things_complex.yaml"
+            }
+          },
+          "context": {
+            "id": "01KQVYRVK2F02S88N1X1NKYHCJ",
+            "parent_id": null,
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/2/if/condition/0",
+          "run_id": "fc7eed6dbd4318943da2c646600b1a25",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-05-05T11:36:00.354283+00:00",
+            "finish": "2026-05-05T11:36:00.358089+00:00"
+          },
+          "domain": "automation",
+          "item_id": "deep_test_010",
+          "trigger": "time pattern"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/2/if/condition/0",
+          "run_id": "54acad786045a51a679b03115a50192d",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-05-05T11:36:30.354653+00:00",
+            "finish": "2026-05-05T11:36:30.595879+00:00"
+          },
+          "domain": "automation",
+          "item_id": "deep_test_010",
+          "trigger": "time pattern",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-05-05T11:36:30.469908+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.dt_timepattern_complex",
+                    "state": "on",
+                    "attributes": {
+                      "id": "deep_test_010",
+                      "last_triggered": "2026-05-05T11:36:00.355245+00:00",
+                      "mode": "restart",
+                      "current": 0,
+                      "friendly_name": "DT-timepattern-complex"
+                    },
+                    "last_changed": "2026-05-05T11:22:02.721697+00:00",
+                    "last_reported": "2026-05-05T11:36:00.357954+00:00",
+                    "last_updated": "2026-05-05T11:36:00.357954+00:00",
+                    "context": {
+                      "id": "01KQVYRVK2F02S88N1X1NKYHCJ",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "time_pattern",
+                    "now": "2026-05-05T19:36:30.354331+08:00",
+                    "description": "time pattern"
+                  },
+                  "_spat": "/30",
+                  "_mpat": "/5",
+                  "_hpat": "/1",
+                  "_when": "2026-05-05 19:36:30",
+                  "_entities": [
+                    "scene.stress_scene_007_kitchen"
+                  ],
+                  "_after": "00:00:00",
+                  "_before": "23:59:59",
+                  "_wday": [
+                    "mon",
+                    "tue",
+                    "wed",
+                    "thu",
+                    "fri",
+                    "sat",
+                    "sun"
+                  ],
+                  "_send": "n",
+                  "_title": "",
+                  "_msg_in": ""
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-05-05T11:36:30.478951+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/1": [
+              {
+                "path": "condition/1",
+                "timestamp": "2026-05-05T11:36:30.479107+00:00",
+                "result": {
+                  "after": {
+                    "__type": "<class 'datetime.time'>",
+                    "isoformat": "00:00:00"
+                  },
+                  "now_time": {
+                    "__type": "<class 'datetime.time'>",
+                    "isoformat": "19:36:30.479170"
+                  },
+                  "before": {
+                    "__type": "<class 'datetime.time'>",
+                    "isoformat": "23:59:59"
+                  },
+                  "weekday": [
+                    "mon",
+                    "tue",
+                    "wed",
+                    "thu",
+                    "fri",
+                    "sat",
+                    "sun"
+                  ],
+                  "now_weekday": "tue",
+                  "result": true
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-05-05T11:36:30.505821+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KQVYSRWJ6T8EVSV6XZSZYVRF",
+                    "parent_id": null,
+                    "user_id": null
+                  }
+                }
+              }
+            ],
+            "action/0/if": [
+              {
+                "path": "action/0/if",
+                "timestamp": "2026-05-05T11:36:30.505981+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "action/0/if/condition/0": [
+              {
+                "path": "action/0/if/condition/0",
+                "timestamp": "2026-05-05T11:36:30.506086+00:00",
+                "result": {
+                  "result": false,
+                  "entities": []
+                }
+              }
+            ],
+            "action/1": [
+              {
+                "path": "action/1",
+                "timestamp": "2026-05-05T11:36:30.513284+00:00",
+                "result": {
+                  "params": {
+                    "domain": "homeassistant",
+                    "service": "turn_on",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "scene.stress_scene_007_kitchen"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ],
+            "action/2": [
+              {
+                "path": "action/2",
+                "timestamp": "2026-05-05T11:36:30.593616+00:00"
+              }
+            ],
+            "action/2/if": [
+              {
+                "path": "action/2/if",
+                "timestamp": "2026-05-05T11:36:30.593732+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "action/2/if/condition/0": [
+              {
+                "path": "action/2/if/condition/0",
+                "timestamp": "2026-05-05T11:36:30.593848+00:00",
+                "result": {
+                  "result": false,
+                  "entities": []
+                }
+              }
+            ]
+          },
+          "config": {
+            "variables": {
+              "_spat": "/30",
+              "_mpat": "/5",
+              "_hpat": "/1",
+              "_when": "{{ now().strftime('%Y-%m-%d %H:%M:%S') }}",
+              "_entities": [
+                "scene.stress_scene_007_kitchen"
+              ],
+              "_after": "00:00:00",
+              "_before": "23:59:59",
+              "_wday": [
+                "mon",
+                "tue",
+                "wed",
+                "thu",
+                "fri",
+                "sat",
+                "sun"
+              ],
+              "_send": "n",
+              "_title": "",
+              "_msg_in": ""
+            },
+            "mode": "restart",
+            "triggers": [
+              {
+                "platform": "time_pattern",
+                "seconds": "/30"
+              },
+              {
+                "platform": "time_pattern",
+                "minutes": "/5",
+                "seconds": 0
+              },
+              {
+                "platform": "time_pattern",
+                "hours": "/1",
+                "minutes": 0,
+                "seconds": 0
+              }
+            ],
+            "actions": [
+              {
+                "if": [
+                  "{{ _entities | length == 0 }}"
+                ],
+                "then": [
+                  {
+                    "data": {
+                      "title": "\u983b\u7387\u89f8\u767c\u8a2d\u5b9a\u932f\u8aa4",
+                      "message": "\u672a\u6307\u5b9a\u4efb\u4f55 Scene \u6216 Script\uff0c\u7121\u6cd5\u57f7\u884c\u3002"
+                    },
+                    "action": "persistent_notification.create"
+                  },
+                  {
+                    "stop": ""
+                  }
+                ]
+              },
+              {
+                "target": {
+                  "entity_id": "{{ _entities }}"
+                },
+                "action": "homeassistant.turn_on"
+              },
+              {
+                "if": "{{ _send == 'y' }}",
+                "then": [
+                  {
+                    "variables": {
+                      "_title_f": "{{ _title | default('\u983b\u7387\u89f8\u767c\u57f7\u884c\u5b8c\u6210', true) }}",
+                      "_msg": "{% if _msg_in %}\n  {{ _msg_in }}\n{% else %}\n  \u6642\u9593\uff1a{{ _when }}<br>\n  {% for e in _entities %}\n    \u5df2\u57f7\u884c\u300c{{ state_attr(e,'friendly_name') or e }}\u300d\n    (\u5340\u57df\uff1a{{ area_name(e) or '\u672a\u8a2d\u5b9a' }}){% if not loop.last %}<br>{% endif %}\n  {% endfor %}\n{% endif %}\n"
+                    }
+                  },
+                  {
+                    "data": {
+                      "title": "{{ _title_f }}",
+                      "message": "{{ _msg }}"
+                    },
+                    "action": "persistent_notification.create"
+                  },
+                  {
+                    "data": {
+                      "title": "{{ _title_f }}",
+                      "message": "{{ _msg }}"
+                    },
+                    "action": "notify.notify"
+                  }
+                ]
+              }
+            ],
+            "conditions": [
+              {
+                "condition": []
+              },
+              {
+                "condition": "time",
+                "after": "00:00:00",
+                "before": "23:59:59",
+                "weekday": [
+                  "mon",
+                  "tue",
+                  "wed",
+                  "thu",
+                  "fri",
+                  "sat",
+                  "sun"
+                ]
+              }
+            ],
+            "alias": "DT-timepattern-complex",
+            "id": "deep_test_010"
+          },
+          "blueprint_inputs": {
+            "alias": "DT-timepattern-complex",
+            "id": "deep_test_010",
+            "use_blueprint": {
+              "input": {
+                "interval_hours_pattern": "/1",
+                "interval_minutes_pattern": "/5",
+                "interval_seconds_pattern": "/30",
+                "send_notify": "n",
+                "target_entities": [
+                  "scene.stress_scene_007_kitchen"
+                ]
+              },
+              "path": "woowtech/time_pattern_trigger_things_complex.yaml"
+            }
+          },
+          "context": {
+            "id": "01KQVYSRWJ6T8EVSV6XZSZYVRF",
+            "parent_id": null,
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/2/if/condition/0",
+          "run_id": "54acad786045a51a679b03115a50192d",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-05-05T11:36:30.354653+00:00",
+            "finish": "2026-05-05T11:36:30.595879+00:00"
           },
           "domain": "automation",
           "item_id": "deep_test_010",

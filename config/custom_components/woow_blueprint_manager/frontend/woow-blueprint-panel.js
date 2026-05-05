@@ -189,7 +189,6 @@ class WoowBlueprintPanel extends HTMLElement {
     const oldHass = this._hass;
     this._hass = hass;
     if (!oldHass || oldHass.language !== hass.language) {
-      this._updateSidebarTitle();
       this._render();
     }
     if (!oldHass || oldHass.states !== hass.states) {
@@ -225,45 +224,6 @@ class WoowBlueprintPanel extends HTMLElement {
 
   _getDesc(meta) {
     return this._lang === "zh" ? meta.desc_zh : meta.desc_en;
-  }
-
-  _updateSidebarTitle() {
-    if (!this._hass) return;
-    const title =
-      this._lang === "zh" ? "WOOW 藍圖管理器" : "WOOW Blueprint Manager";
-    // Update the panel title in hass.panels so sidebar reflects correct language
-    try {
-      const panelKey = "woow-blueprints";
-      if (this._hass.panels && this._hass.panels[panelKey]) {
-        this._hass.panels[panelKey].title = title;
-      }
-      // Also update sidebar DOM directly for immediate effect
-      const ha = document.querySelector("home-assistant");
-      if (ha && ha.shadowRoot) {
-        const haPanel =
-          ha.shadowRoot.querySelector("home-assistant-main") ||
-          ha.shadowRoot.querySelector("ha-panel-custom");
-        if (haPanel && haPanel.shadowRoot) {
-          const sidebar = haPanel.shadowRoot.querySelector("ha-sidebar");
-          if (sidebar && sidebar.shadowRoot) {
-            const items = sidebar.shadowRoot.querySelectorAll("a.sidebar-item");
-            for (const item of items) {
-              const span = item.querySelector(".item-text");
-              if (
-                span &&
-                (span.textContent.includes("WOOW") ||
-                  span.textContent.includes("藍圖"))
-              ) {
-                span.textContent = title;
-                break;
-              }
-            }
-          }
-        }
-      }
-    } catch (e) {
-      // Sidebar update is best-effort, panel content title always works
-    }
   }
 
   connectedCallback() {

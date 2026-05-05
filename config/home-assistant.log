@@ -1,17 +1,19 @@
-2026-05-05 10:50:42.979 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
-2026-05-05 10:50:42.980 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
-2026-05-05 10:50:49.183 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-05 10:50:49.183 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-05 10:50:49.183 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-05 10:50:49.183 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-05 10:50:50.850 ERROR (SyncWorker_3) [aiodhcpwatcher] Cannot watch for dhcp packets: [Errno 1] Operation not permitted
-2026-05-05 10:50:51.189 ERROR (Recorder) [homeassistant.components.recorder.util] Error executing query: (sqlite3.DatabaseError) database disk image is malformed
+2026-05-05 11:37:37.194 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-05-05 11:37:37.195 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-05-05 11:37:38.889 WARNING (Recorder) [homeassistant.components.recorder.util] The system could not validate that the sqlite3 database at //config/home-assistant_v2.db was shutdown cleanly
+2026-05-05 11:37:42.207 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-05 11:37:42.207 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-05 11:37:42.207 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-05 11:37:42.207 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-05 11:37:43.562 ERROR (SyncWorker_0) [aiodhcpwatcher] Cannot watch for dhcp packets: [Errno 1] Operation not permitted
+2026-05-05 11:37:44.823 ERROR (Recorder) [homeassistant.components.recorder.util] Error executing query: (sqlite3.DatabaseError) database disk image is malformed
 (Background on this error at: https://sqlalche.me/e/20/4xp6)
-2026-05-05 10:50:51.856 ERROR (Recorder) [homeassistant.components.recorder.util] Error executing query: (sqlite3.DatabaseError) database disk image is malformed
+2026-05-05 11:37:45.068 ERROR (Recorder) [homeassistant.components.recorder.util] Error executing query: (sqlite3.DatabaseError) database disk image is malformed
 (Background on this error at: https://sqlalche.me/e/20/4xp6)
-2026-05-05 10:50:52.021 ERROR (Recorder) [homeassistant.components.recorder.util] Error executing query: (sqlite3.DatabaseError) database disk image is malformed
+2026-05-05 11:37:45.212 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:37:45.249 ERROR (Recorder) [homeassistant.components.recorder.util] Error executing query: (sqlite3.DatabaseError) database disk image is malformed
 (Background on this error at: https://sqlalche.me/e/20/4xp6)
-2026-05-05 10:50:52.021 ERROR (Recorder) [homeassistant.components.recorder.core] Recorder._run threw unexpected exception, recorder shutting down
+2026-05-05 11:37:45.249 ERROR (Recorder) [homeassistant.components.recorder.core] Recorder._run threw unexpected exception, recorder shutting down
 Traceback (most recent call last):
   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/cursor.py", line 1137, in fetchall
     rows = dbapi_cursor.fetchall()
@@ -69,24 +71,87 @@ Traceback (most recent call last):
     rows = dbapi_cursor.fetchall()
 sqlalchemy.exc.DatabaseError: (sqlite3.DatabaseError) database disk image is malformed
 (Background on this error at: https://sqlalche.me/e/20/4xp6)
-2026-05-05 10:51:00.233 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-05 10:51:00.459 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:51:15.577 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:51:30.214 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-05 10:51:30.488 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:51:45.570 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:52:00.365 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-05 10:52:00.460 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:52:15.459 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:52:30.223 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-05 10:52:30.459 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:52:45.582 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:53:00.212 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-05 10:53:00.458 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:53:15.460 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:53:30.213 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-05 10:53:30.465 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:53:45.459 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:54:00.212 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-05 10:54:00.459 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-05 10:54:15.459 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:38:00.118 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:38:00.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:38:15.206 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:38:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:38:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:38:45.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:39:00.114 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:39:00.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:39:15.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:39:30.116 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:39:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:39:45.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:40:00.059 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:40:00.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:40:00.202 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:40:15.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:40:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:40:30.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:40:45.208 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:41:00.118 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:41:00.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:41:15.208 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:41:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:41:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:41:45.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:42:00.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:42:00.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:42:15.206 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:42:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:42:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:42:45.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:43:00.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:43:00.202 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:43:15.206 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:43:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:43:30.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:43:45.205 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:44:00.114 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:44:00.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:44:15.206 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:44:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:44:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:44:45.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:45:00.059 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:45:00.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:45:00.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:45:15.206 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:45:30.116 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:45:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:45:45.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:46:00.114 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:46:00.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:46:15.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:46:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:46:30.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:46:45.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:47:00.116 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:47:00.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:47:15.205 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:47:30.114 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:47:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:47:45.205 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:48:00.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:48:00.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:48:15.208 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:48:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:48:30.208 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:48:45.208 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:49:00.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:49:00.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:49:15.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:49:30.116 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:49:30.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:49:45.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:50:00.059 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:50:00.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:50:00.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:50:15.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:50:30.115 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:50:30.203 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:50:45.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:51:00.114 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
+2026-05-05 11:51:00.204 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-05 11:51:15.207 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
