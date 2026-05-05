@@ -3,13 +3,6 @@
   "minor_version": 1,
   "key": "frontend.user_data_c9730443b78b4be993fa46dab9ea3a15",
   "data": {
-    "language": {
-      "language": "en",
-      "number_format": "language",
-      "time_format": "language",
-      "date_format": "language",
-      "time_zone": "local",
-      "first_weekday": "language"
-    }
+    "language": "en"
   }
 }
