@@ -10,6 +10,10 @@ homeassistant:
 # Default config includes frontend, api, automation, etc.
 default_config:
 
+# Frontend themes
+frontend:
+  themes: !include_dir_merge_named themes
+
 # Automation from file
 automation: !include automations.yaml
 
