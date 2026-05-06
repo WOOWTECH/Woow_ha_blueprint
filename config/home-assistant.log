@@ -1,13 +1,11 @@
-2026-05-06 06:18:21.126 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
-2026-05-06 06:18:21.127 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
-2026-05-06 06:18:25.296 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-06 06:18:25.297 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-06 06:18:25.297 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-06 06:18:25.297 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
-2026-05-06 06:18:26.512 ERROR (SyncWorker_4) [aiodhcpwatcher] Cannot watch for dhcp packets: [Errno 1] Operation not permitted
-2026-05-06 06:18:30.080 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-06 06:18:30.463 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-06 06:18:45.462 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-06 06:19:00.077 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
-2026-05-06 06:19:00.462 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
-2026-05-06 06:19:15.463 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-06 14:36:23.271 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-05-06 14:36:23.272 WARNING (SyncWorker_0) [homeassistant.loader] We found a custom integration woow_blueprint_manager which has not been tested by Home Assistant. This component might cause stability problems, be sure to disable it if you experience issues with Home Assistant
+2026-05-06 14:36:25.000 WARNING (Recorder) [homeassistant.components.recorder.util] The system could not validate that the sqlite3 database at //config/home-assistant_v2.db was shutdown cleanly
+2026-05-06 14:36:25.025 WARNING (Recorder) [homeassistant.components.recorder.util] Ended unfinished session (id=5 from 2026-05-06 06:18:22.858035)
+2026-05-06 14:36:27.941 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-06 14:36:27.941 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-06 14:36:27.941 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-06 14:36:27.941 WARNING (MainThread) [homeassistant.components.homeassistant.triggers.numeric_state] Error initializing 'DT-greenhouse' trigger: In 'numeric_state' condition: unknown entity sensor.stress_temp_001
+2026-05-06 14:36:28.477 ERROR (SyncWorker_4) [aiodhcpwatcher] Cannot watch for dhcp packets: [Errno 1] Operation not permitted
+2026-05-06 14:36:30.224 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_006_kitchen are missing or not currently available
+2026-05-06 14:36:30.457 WARNING (MainThread) [homeassistant.helpers.service] Referenced entities scene.stress_scene_007_kitchen are missing or not currently available
