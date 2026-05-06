@@ -381,12 +381,16 @@ class WoowBlueprintPanel extends HTMLElement {
       <style>
         :host {
           display: block;
-          padding: 16px;
         }
-        .header {
+        .toolbar {
           display: flex;
           align-items: center;
-          padding: 0 16px 16px;
+          height: 56px;
+          padding: 0 4px;
+          background-color: var(--app-header-background-color, var(--primary-color, #03a9f4));
+          color: var(--app-header-text-color, var(--text-primary-color, #fff));
+          font-size: 20px;
+          box-sizing: border-box;
         }
         .menu-btn {
           width: 48px;
@@ -398,28 +402,32 @@ class WoowBlueprintPanel extends HTMLElement {
           border: none;
           cursor: pointer;
           border-radius: 50%;
-          margin-right: 4px;
-          color: var(--sidebar-icon-color, var(--secondary-text-color));
+          color: var(--app-header-text-color, var(--text-primary-color, #fff));
           -webkit-tap-highlight-color: transparent;
+          flex-shrink: 0;
         }
         .menu-btn:hover {
-          background: var(--secondary-background-color, rgba(0,0,0,0.05));
+          background: rgba(255,255,255,0.15);
         }
         .menu-btn ha-icon {
           --mdc-icon-size: 24px;
         }
-        .header h1 {
+        .toolbar h1 {
           font-size: 20px;
-          font-weight: 500;
+          font-weight: 400;
           margin: 0;
-          color: var(--primary-text-color);
+          padding-left: 4px;
+          flex: 1;
+          overflow: hidden;
+          text-overflow: ellipsis;
+          white-space: nowrap;
         }
         .tabs {
           display: flex;
           border-bottom: 1px solid var(--divider-color, #e0e0e0);
-          margin-bottom: 16px;
           overflow-x: auto;
           padding: 0 16px;
+          background: var(--primary-background-color, #fafafa);
         }
         .tab {
           padding: 12px 20px;
@@ -442,7 +450,7 @@ class WoowBlueprintPanel extends HTMLElement {
           border-bottom-color: var(--primary-color, #03a9f4);
         }
         .content {
-          padding: 0 16px;
+          padding: 16px;
         }
         .blueprint-card {
           background: var(--ha-card-background, var(--card-background-color, #fff));
@@ -544,7 +552,7 @@ class WoowBlueprintPanel extends HTMLElement {
           font-style: italic;
         }
       </style>
-      <div class="header">
+      <div class="toolbar">
         <button class="menu-btn" id="menu-toggle" aria-label="Toggle menu">
           <ha-icon icon="mdi:menu"></ha-icon>
         </button>
