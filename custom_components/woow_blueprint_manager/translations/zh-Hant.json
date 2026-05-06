@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WOOW 藍圖管理器",
+        "description": "安裝 WOOW 藍圖管理器以自動部署所有 WOOW 藍圖，並在側邊欄存取管理面板。"
+      }
+    },
+    "abort": {
+      "already_configured": "WOOW 藍圖管理器已設定完成。"
+    }
+  }
+}

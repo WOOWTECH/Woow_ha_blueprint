@@ -1,0 +1,13 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WOOW Blueprint Manager",
+        "description": "Install WOOW Blueprint Manager to auto-deploy all WOOW blueprints and access the management panel from the sidebar."
+      }
+    },
+    "abort": {
+      "already_configured": "WOOW Blueprint Manager is already configured."
+    }
+  }
+}
