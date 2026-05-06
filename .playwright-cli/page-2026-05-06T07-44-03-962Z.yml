@@ -1,0 +1,145 @@
+- generic [ref=e10]:
+  - complementary [ref=e11]:
+    - generic [ref=e13]:
+      - generic [ref=e20]: Home Assistant
+      - generic [ref=e21]:
+        - generic:
+          - listitem [ref=e23] [cursor=pointer]:
+            - generic [ref=e24]:
+              - generic [ref=e25]:
+                - img
+              - generic [ref=e27]: 總覽
+          - listitem [ref=e29] [cursor=pointer]:
+            - generic [ref=e30]:
+              - generic [ref=e31]:
+                - img
+              - generic [ref=e33]: Map
+          - listitem [ref=e35] [cursor=pointer]:
+            - generic [ref=e36]:
+              - generic [ref=e37]:
+                - img
+              - generic [ref=e39]: 能源
+          - listitem [ref=e41] [cursor=pointer]:
+            - generic [ref=e42]:
+              - generic [ref=e43]:
+                - img
+              - generic [ref=e45]: 活動
+          - listitem [ref=e47] [cursor=pointer]:
+            - generic [ref=e48]:
+              - generic [ref=e49]:
+                - img
+              - generic [ref=e51]: 歷史
+          - listitem [ref=e53] [cursor=pointer]:
+            - generic [ref=e54]:
+              - generic [ref=e55]:
+                - img
+              - generic [ref=e57]: 行事曆
+          - listitem [ref=e59] [cursor=pointer]:
+            - generic [ref=e60]:
+              - generic [ref=e61]:
+                - img
+              - generic [ref=e63]: 媒體
+          - listitem [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]:
+              - generic [ref=e67]:
+                - img
+              - generic [ref=e69]: 待辦事項列表
+          - listitem [ref=e71] [cursor=pointer]:
+            - generic [ref=e72]:
+              - generic [ref=e74]:
+                - img
+              - generic [ref=e76]: WOOW 藍圖管理器
+          - listitem [ref=e78] [cursor=pointer]:
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - img
+              - generic [ref=e82]: 開發工具
+          - listitem [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]:
+              - generic [ref=e86]:
+                - img
+              - generic [ref=e88]: 設定
+              - generic [ref=e89]: "305"
+      - generic [ref=e91]:
+        - generic:
+          - listitem [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - img
+              - generic [ref=e97]: 通知提示
+              - generic [ref=e98]: "3"
+          - listitem [ref=e100] [cursor=pointer]:
+            - generic [ref=e101]:
+              - generic [ref=e103]: a
+              - generic [ref=e105]: admin
+  - generic [ref=e3655]:
+    - generic [ref=e4137]:
+      - generic "側邊欄開關" [ref=e4140]:
+        - button "側邊欄開關" [ref=e4141] [cursor=pointer]:
+          - generic [ref=e4143]:
+            - img
+      - heading "WOOW 藍圖管理器" [level=1] [ref=e4144]
+    - generic [ref=e4145]:
+      - generic [ref=e4146] [cursor=pointer]:
+        - generic [ref=e4148]:
+          - img
+        - generic [ref=e4149]: 燈光控制
+      - generic [ref=e4150] [cursor=pointer]:
+        - generic [ref=e4152]:
+          - img
+        - generic [ref=e4153]: 場景循環
+      - generic [ref=e4154] [cursor=pointer]:
+        - generic [ref=e4156]:
+          - img
+        - generic [ref=e4157]: 通知提醒
+      - generic [ref=e4158] [cursor=pointer]:
+        - generic [ref=e4160]:
+          - img
+        - generic [ref=e4161]: 環境控制
+      - generic [ref=e4162] [cursor=pointer]:
+        - generic [ref=e4164]:
+          - img
+        - generic [ref=e4165]: 設備控制
+    - generic [ref=e4166]:
+      - generic [ref=e4167]:
+        - generic [ref=e4168]:
+          - generic [ref=e4169]: 自適應燈光
+          - generic [ref=e4170]: ✓ 已部署
+        - generic [ref=e4171]: 根據一天中 6 個時段自動調整燈光亮度與色溫
+        - generic [ref=e4172]:
+          - generic [ref=e4173]: 已建立的自動化 (1)
+          - generic [ref=e4174]:
+            - generic [ref=e4175]:
+              - generic [ref=e4176]: DT-adalight
+              - generic [ref=e4177]: 啟用中
+            - generic [ref=e4178]:
+              - button "⏸" [ref=e4179] [cursor=pointer]
+              - button "編輯 ↗" [ref=e4180] [cursor=pointer]
+      - generic [ref=e4181]:
+        - generic [ref=e4182]:
+          - generic [ref=e4183]: 開關觸發燈光
+          - generic [ref=e4184]: ✓ 已部署
+        - generic [ref=e4185]: 多切開關控制燈光實體，支援同步切換
+        - generic [ref=e4186]:
+          - generic [ref=e4187]: 已建立的自動化 (1)
+          - generic [ref=e4188]:
+            - generic [ref=e4189]:
+              - generic [ref=e4190]: DT-sw-lights
+              - generic [ref=e4191]: 啟用中
+            - generic [ref=e4192]:
+              - button "⏸" [ref=e4193] [cursor=pointer]
+              - button "編輯 ↗" [ref=e4194] [cursor=pointer]
+      - generic [ref=e4195]:
+        - generic [ref=e4196]:
+          - generic [ref=e4197]: 感測器觸發燈光
+          - generic [ref=e4198]: ✓ 已部署
+        - generic [ref=e4199]: 二元感測器觸發燈光自動開關
+        - generic [ref=e4200]:
+          - generic [ref=e4201]: 已建立的自動化 (1)
+          - generic [ref=e4202]:
+            - generic [ref=e4203]:
+              - generic [ref=e4204]: DT-pir-light
+              - generic [ref=e4205]: 啟用中
+            - generic [ref=e4206]:
+              - button "⏸" [ref=e4207] [cursor=pointer]
+              - button "編輯 ↗" [ref=e4208] [cursor=pointer]

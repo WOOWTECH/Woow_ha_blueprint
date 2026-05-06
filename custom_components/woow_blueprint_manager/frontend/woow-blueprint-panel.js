@@ -188,6 +188,13 @@ class WoowBlueprintPanel extends HTMLElement {
   set hass(hass) {
     const oldHass = this._hass;
     this._hass = hass;
+    // Forward hass to ha-menu-button
+    if (this.shadowRoot) {
+      const menuBtn = this.shadowRoot.getElementById("ha-menu-btn");
+      if (menuBtn) {
+        menuBtn.hass = hass;
+      }
+    }
     if (!oldHass || oldHass.language !== hass.language) {
       this._render();
     }
@@ -206,6 +213,13 @@ class WoowBlueprintPanel extends HTMLElement {
 
   set narrow(narrow) {
     this._narrow = narrow;
+    // Update ha-menu-button when narrow state changes
+    if (this.shadowRoot) {
+      const menuBtn = this.shadowRoot.getElementById("ha-menu-btn");
+      if (menuBtn) {
+        menuBtn.narrow = narrow;
+      }
+    }
   }
 
   get _lang() {
@@ -532,6 +546,7 @@ class WoowBlueprintPanel extends HTMLElement {
         }
       </style>
       <div class="toolbar">
+        <ha-menu-button id="ha-menu-btn"></ha-menu-button>
         <h1>${ui.title}</h1>
       </div>
       <div class="tabs">
@@ -541,6 +556,13 @@ class WoowBlueprintPanel extends HTMLElement {
         ${blueprintsHtml}
       </div>
     `;
+
+    // Set ha-menu-button properties
+    const menuBtn = this.shadowRoot.getElementById("ha-menu-btn");
+    if (menuBtn) {
+      menuBtn.hass = this._hass;
+      menuBtn.narrow = this._narrow;
+    }
 
     // Attach event listeners
     this.shadowRoot.querySelectorAll(".tab").forEach((tab) => {
