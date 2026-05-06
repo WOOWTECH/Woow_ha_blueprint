@@ -386,37 +386,16 @@ class WoowBlueprintPanel extends HTMLElement {
           display: flex;
           align-items: center;
           height: 56px;
-          padding: 0 4px;
+          padding: 0 16px;
           background-color: var(--app-header-background-color, var(--primary-color, #03a9f4));
           color: var(--app-header-text-color, var(--text-primary-color, #fff));
           font-size: 20px;
           box-sizing: border-box;
         }
-        .menu-btn {
-          width: 48px;
-          height: 48px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          background: none;
-          border: none;
-          cursor: pointer;
-          border-radius: 50%;
-          color: var(--app-header-text-color, var(--text-primary-color, #fff));
-          -webkit-tap-highlight-color: transparent;
-          flex-shrink: 0;
-        }
-        .menu-btn:hover {
-          background: rgba(255,255,255,0.15);
-        }
-        .menu-btn ha-icon {
-          --mdc-icon-size: 24px;
-        }
         .toolbar h1 {
           font-size: 20px;
           font-weight: 400;
           margin: 0;
-          padding-left: 4px;
           flex: 1;
           overflow: hidden;
           text-overflow: ellipsis;
@@ -553,9 +532,6 @@ class WoowBlueprintPanel extends HTMLElement {
         }
       </style>
       <div class="toolbar">
-        <button class="menu-btn" id="menu-toggle" aria-label="Toggle menu">
-          <ha-icon icon="mdi:menu"></ha-icon>
-        </button>
         <h1>${ui.title}</h1>
       </div>
       <div class="tabs">
@@ -585,14 +561,6 @@ class WoowBlueprintPanel extends HTMLElement {
       });
     });
 
-    const menuBtn = this.shadowRoot.getElementById("menu-toggle");
-    if (menuBtn) {
-      menuBtn.addEventListener("click", () => {
-        this.dispatchEvent(
-          new Event("hass-toggle-menu", { bubbles: true, composed: true })
-        );
-      });
-    }
   }
 
   _escHtml(str) {
