@@ -1,0 +1,123 @@
+- generic [ref=e10]:
+  - complementary [ref=e11]:
+    - generic [ref=e13]:
+      - generic "側邊欄開關" [ref=e16]:
+        - button "側邊欄開關" [ref=e17] [cursor=pointer]:
+          - generic [ref=e19]:
+            - img
+      - generic [ref=e21]:
+        - generic:
+          - listitem [ref=e23] [cursor=pointer]:
+            - generic [ref=e25]:
+              - img
+          - listitem [ref=e29] [cursor=pointer]:
+            - generic [ref=e31]:
+              - img
+          - listitem [ref=e35] [cursor=pointer]:
+            - generic [ref=e37]:
+              - img
+          - listitem [ref=e41] [cursor=pointer]:
+            - generic [ref=e43]:
+              - img
+          - listitem [ref=e47] [cursor=pointer]:
+            - generic [ref=e49]:
+              - img
+          - listitem [ref=e53] [cursor=pointer]:
+            - generic [ref=e55]:
+              - img
+          - listitem [ref=e59] [cursor=pointer]:
+            - generic [ref=e61]:
+              - img
+          - listitem [ref=e65] [cursor=pointer]:
+            - generic [ref=e67]:
+              - img
+          - listitem [ref=e71] [cursor=pointer]:
+            - generic [ref=e74]:
+              - img
+          - listitem [ref=e78] [cursor=pointer]:
+            - generic [ref=e80]:
+              - img
+          - listitem [ref=e84] [cursor=pointer]:
+            - generic [ref=e85]:
+              - generic:
+                - generic:
+                  - generic [ref=e86]:
+                    - img
+                  - generic [ref=e176]: "305"
+      - generic [ref=e91]:
+        - generic:
+          - listitem [ref=e93] [cursor=pointer]:
+            - generic [ref=e94]:
+              - generic:
+                - generic:
+                  - generic [ref=e95]:
+                    - img
+                  - generic [ref=e177]: "3"
+          - listitem [ref=e100] [cursor=pointer]:
+            - generic [ref=e103]: a
+  - generic [ref=e109]:
+    - heading "WOOW 藍圖管理器" [level=1] [ref=e111]
+    - generic [ref=e112]:
+      - generic [ref=e113] [cursor=pointer]:
+        - generic [ref=e115]:
+          - img
+        - generic [ref=e116]: 燈光控制
+      - generic [ref=e117] [cursor=pointer]:
+        - generic [ref=e119]:
+          - img
+        - generic [ref=e120]: 場景循環
+      - generic [ref=e121] [cursor=pointer]:
+        - generic [ref=e123]:
+          - img
+        - generic [ref=e124]: 通知提醒
+      - generic [ref=e125] [cursor=pointer]:
+        - generic [ref=e127]:
+          - img
+        - generic [ref=e128]: 環境控制
+      - generic [ref=e129] [cursor=pointer]:
+        - generic [ref=e131]:
+          - img
+        - generic [ref=e132]: 設備控制
+    - generic [ref=e133]:
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - generic [ref=e136]: 自適應燈光
+          - generic [ref=e137]: ✓ 已部署
+        - generic [ref=e138]: 根據一天中 6 個時段自動調整燈光亮度與色溫
+        - generic [ref=e139]:
+          - generic [ref=e140]: 已建立的自動化 (1)
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - generic [ref=e143]: DT-adalight
+              - generic [ref=e144]: 啟用中
+            - generic [ref=e145]:
+              - button "⏸" [ref=e146] [cursor=pointer]
+              - button "編輯 ↗" [ref=e147] [cursor=pointer]
+      - generic [ref=e148]:
+        - generic [ref=e149]:
+          - generic [ref=e150]: 開關觸發燈光
+          - generic [ref=e151]: ✓ 已部署
+        - generic [ref=e152]: 多切開關控制燈光實體，支援同步切換
+        - generic [ref=e153]:
+          - generic [ref=e154]: 已建立的自動化 (1)
+          - generic [ref=e155]:
+            - generic [ref=e156]:
+              - generic [ref=e157]: DT-sw-lights
+              - generic [ref=e158]: 啟用中
+            - generic [ref=e159]:
+              - button "⏸" [ref=e160] [cursor=pointer]
+              - button "編輯 ↗" [ref=e161] [cursor=pointer]
+      - generic [ref=e162]:
+        - generic [ref=e163]:
+          - generic [ref=e164]: 感測器觸發燈光
+          - generic [ref=e165]: ✓ 已部署
+        - generic [ref=e166]: 二元感測器觸發燈光自動開關
+        - generic [ref=e167]:
+          - generic [ref=e168]: 已建立的自動化 (1)
+          - generic [ref=e169]:
+            - generic [ref=e170]:
+              - generic [ref=e171]: DT-pir-light
+              - generic [ref=e172]: 啟用中
+            - generic [ref=e173]:
+              - button "⏸" [ref=e174] [cursor=pointer]
+              - button "編輯 ↗" [ref=e175] [cursor=pointer]
