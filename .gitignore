@@ -1,0 +1,20 @@
+# Home Assistant runtime
+config/home-assistant.log
+config/home-assistant_v2.db
+config/home-assistant_v2.db-shm
+config/home-assistant_v2.db-wal
+config/.storage/core.restore_state
+config/.storage/auth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Playwright
+ha-auth.json
+.playwright-cli/
+
+# OS
+.DS_Store
+Thumbs.db
