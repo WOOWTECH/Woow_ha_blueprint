@@ -218,5 +218,5 @@
       - scene.stress_scene_013_kitchen
       target_entities_end:
       - scene.stress_scene_014_kitchen
-      send_push_notify: 'n'
+      send_push_notify: n
     path: woowtech/calendar_trigger_things.yaml

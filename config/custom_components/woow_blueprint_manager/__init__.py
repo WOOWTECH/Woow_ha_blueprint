@@ -20,15 +20,20 @@ from .const import DOMAIN, PANEL_ICON, PANEL_TITLE, PANEL_URL
 
 _LOGGER = logging.getLogger(__name__)
 
-BLUEPRINTS_SOURCE = Path(__file__).parent / "blueprints"
+BLUEPRINTS_AUTO_SOURCE = Path(__file__).parent / "blueprints" / "automation"
+BLUEPRINTS_SCRIPT_SOURCE = Path(__file__).parent / "blueprints" / "script"
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Set up WOOW Blueprint Manager from a config entry."""
     hass.data.setdefault(DOMAIN, {})
 
-    # Deploy blueprints
+    # Deploy blueprints (automation + script)
     await hass.async_add_executor_job(_deploy_blueprints, hass)
+
+    # Register services
+    from .services import async_register_services
+    await async_register_services(hass)
 
     # Register frontend panel static path
     await hass.http.async_register_static_paths(
@@ -67,6 +72,11 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Unload a config entry."""
     async_remove_panel(hass, PANEL_URL.lstrip("/"))
+
+    # Unregister services
+    from .services import async_unregister_services
+    async_unregister_services(hass)
+
     hass.data.pop(DOMAIN, None)
     return True
 
@@ -74,23 +84,30 @@ async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 def _deploy_blueprints(hass: HomeAssistant) -> None:
     """Deploy blueprint YAML files to HA config directory."""
     config_dir = Path(hass.config.path())
-    dest_dir = config_dir / "blueprints" / "automation" / "woowtech"
-    dest_dir.mkdir(parents=True, exist_ok=True)
+
+    sources = [
+        (BLUEPRINTS_AUTO_SOURCE, config_dir / "blueprints" / "automation" / "woowtech"),
+        (BLUEPRINTS_SCRIPT_SOURCE, config_dir / "blueprints" / "script" / "woowtech"),
+    ]
 
     deployed = 0
     skipped = 0
 
-    for src_file in BLUEPRINTS_SOURCE.glob("*.yaml"):
-        dest_file = dest_dir / src_file.name
+    for src_dir, dest_dir in sources:
+        if not src_dir.is_dir():
+            continue
+        dest_dir.mkdir(parents=True, exist_ok=True)
 
-        if dest_file.exists():
-            # Compare content - skip if identical
-            if src_file.read_bytes() == dest_file.read_bytes():
-                skipped += 1
-                continue
+        for src_file in src_dir.glob("*.yaml"):
+            dest_file = dest_dir / src_file.name
 
-        shutil.copy2(src_file, dest_file)
-        deployed += 1
+            if dest_file.exists():
+                if src_file.read_bytes() == dest_file.read_bytes():
+                    skipped += 1
+                    continue
+
+            shutil.copy2(src_file, dest_file)
+            deployed += 1
 
     _LOGGER.info(
         "WOOW Blueprint Manager: deployed %d blueprints, skipped %d (unchanged)",

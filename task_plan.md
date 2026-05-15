@@ -1,50 +1,86 @@
-# Task Plan: HA Blueprint 全面測試
+# Task Plan: WOOW Blueprint Manager Services Implementation
 
 ## Goal
-對 20 個 WOOWTECH HA Blueprint 進行商用企業部署等級的全面測試
+Implement 10 HA services for the woow_blueprint_manager integration, enabling AI assistants to manage blueprints, automations, and scripts via hass.services.call().
 
-## Phases
+## Design Docs
+- `docs/plans/2026-05-15-services-design.md`
+- `docs/plans/2026-05-15-ai-service-guide.md`
 
-### Phase 1: 測試基礎建設 `complete`
-- [x] 建立 HA 環境 (port 15123)
-- [x] 建立 admin/admin 帳號
-- [x] 載入 20 個 Blueprint
-- [x] 建立 1,124 個測試實體
-- [x] Code Review 報告
+---
 
-### Phase 2: Round 1 — 基礎功能驗證 `complete`
-- [x] 2.1 驗證全部 20 Blueprint 可建立實例 (file-based + reload API)
-- [x] 2.2 基本觸發測試 — 狀態變化觸發 (12/12)
-- [x] 2.3 Trace 驗證 — 5 automations confirmed triggered
-- [x] 2.4 Script Blueprint 執行測試 (2/2)
-- [x] 2.5 Frontend/API 驗證 (HA 2026.1.3, 159 components, 20 blueprints)
+## Phase 1: Infrastructure Fixes [status: pending]
 
-### Phase 3: Round 2 — 邊界與多實體測試 `complete`
-- [x] 3.1 多實體選擇 (50 lights, 30 switches, 20 scenes)
-- [x] 3.2 Unavailable/Unknown 狀態測試 (4/4 stable)
-- [x] 3.3 Global Conditions 測試 (time + weekday + night window)
-- [x] 3.4 Greenhouse 寬閾值測試
+### 1.1 Restructure blueprint source directory
+- Create `blueprints/automation/` and `blueprints/script/` subdirs
+- Move 18 automation YAMLs into `blueprints/automation/`
+- Copy 2 script YAMLs from `config/blueprints/script/woowtech/` into `blueprints/script/`
 
-### Phase 4: Round 3 — 壓力與企業級測試 `complete`
-- [x] 4.1 100 實體大規模自動化 (5 configs, all loaded)
-- [x] 4.2 高頻連續觸發 (20x motion, 20x temp, 10x switches)
-- [x] 4.3 並行自動化衝突測試 (15 simultaneous triggers)
-- [x] 4.4 壓力後健康檢查 (API, entities, automations, template engine)
+### 1.2 Update const.py
+- Add `"domain": "automation"` to all 18 existing BLUEPRINT_META entries
+- Add `"script"` category to CATEGORIES
+- Add `light_loop` and `scene_loop` to BLUEPRINT_META with `"domain": "script"`
 
-### Phase 5: 報告與收尾 `complete`
-- [x] 5.1 整理測試結果 → progress.md
-- [x] 5.2 整理發現 → findings.md
-- [x] 5.3 最終報告
+### 1.3 Update __init__.py deployment logic
+- Change BLUEPRINTS_SOURCE to handle both automation/ and script/ subdirs
+- Deploy to both `config/blueprints/automation/woowtech/` and `config/blueprints/script/woowtech/`
+- Add service registration call
 
-## Final Results
-- **90/91 tests passed (98.9%)**
-- **1 known issue**: calendar_trigger_things unavailable (no calendar entity in demo)
-- **0 crashes, 0 data loss, 0 stability issues**
+---
+
+## Phase 2: Core Service Files [status: pending]
+
+### 2.1 Create blueprint_parser.py
+- Parse blueprint YAML `input:` sections at runtime
+- Handle nested input sections (collapsed groups)
+- Return structured list: key, name, description, selector, default
+
+### 2.2 Create services.yaml
+- All 10 service schemas with HA-compatible field definitions
+
+### 2.3 Create services.py
+- async_register_services(hass) registration function
+- 10 handler functions using SupportsResponse.ONLY
+
+---
+
+## Phase 3: Implement Read Services (6) [status: pending]
+- list_blueprints — read from CATEGORIES + BLUEPRINT_META + count instances
+- get_blueprint_detail — parse YAML at runtime via blueprint_parser
+- list_instances — scan hass.states for woowtech automations/scripts
+- get_instance_detail — read config via REST API
+- recommend_blueprint — keyword matching against descriptions
+- get_system_status — aggregate counts
+
+---
+
+## Phase 4: Implement Write Services (4) [status: pending]
+- create_instance — POST to HA config API
+- update_instance — GET config, merge input, PUT back
+- delete_instance — DELETE via HA config API
+- toggle_instance — call automation.toggle / automation.turn_on / turn_off
+
+---
+
+## Phase 5: Translations [status: pending]
+- Update strings.json with service descriptions
+- Update translations/en.json
+- Update translations/zh-Hant.json
+
+---
+
+## Phase 6: Deploy & Test [status: pending]
+- Copy all files to config/custom_components/
+- Restart HA container
+- Test each service via developer tools / API
+- Verify JSON response format
+
+---
 
 ## Errors Encountered
 | Error | Attempt | Resolution |
 |-------|---------|------------|
-| 0 automations created (v2) | 1 | configuration.yaml 缺少 `automation: !include automations.yaml` |
-| Wrong blueprint input names (v2) | 1 | 研究 blueprint YAML 取得正確參數名 → v3 |
-| calendar blueprint unavailable | - | Known: demo integration 不含 calendar entity |
-| test_verify_automation leftover | - | 測試用殘留，已記錄為 known issue |
+
+## Files Created/Modified
+| File | Action | Phase |
+|------|--------|-------|
