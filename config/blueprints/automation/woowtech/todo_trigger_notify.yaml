@@ -138,6 +138,16 @@ blueprint:
           selector:
             text: {}
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "待辦事項觸發通知"
+        name_en: "Todo Trigger Notify"
+        desc_zh: "待辦事項更新時觸發通知"
+        desc_en: "Trigger notification when todo item updates"
+        category: "notify"
 # ─── 變數 ────────────────────────────────
 variables:
   _todos: !input todo_entities

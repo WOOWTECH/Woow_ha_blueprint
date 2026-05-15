@@ -5,7 +5,7 @@ services:
     container_name: ha-blueprint
     image: ghcr.io/home-assistant/home-assistant:stable
     ports:
-      - "15123:8123"
+      - "15133:8123"
     volumes:
       - ./config:/config
     environment:

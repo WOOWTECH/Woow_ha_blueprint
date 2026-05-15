@@ -120,6 +120,16 @@ blueprint:
           selector:
             condition: {}
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "開關觸發燈光"
+        name_en: "Switch Trigger Lights"
+        desc_zh: "多切開關控制燈光實體，支援同步切換"
+        desc_en: "Multi-switch controls light entities with synchronized toggle"
+        category: "lighting"
 # ─── 變數 ────────────────────────────────
 variables:
   _triggers: !input switch_entities

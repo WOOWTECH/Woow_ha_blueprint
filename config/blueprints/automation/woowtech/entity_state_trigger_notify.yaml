@@ -119,6 +119,16 @@ blueprint:
           selector:
             text: {}
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "實體狀態觸發通知"
+        name_en: "Entity State Trigger Notify"
+        desc_zh: "實體狀態變化時發送通知"
+        desc_en: "Send notification when entity state changes"
+        category: "notify"
 # ─── 變數 ────────────────────────────────
 variables:
   _send: !input send_notify

@@ -246,7 +246,28 @@ graph TD
 
 ## 安裝方式
 
-### 方法一：HA UI 匯入（推薦）
+### 方法一：HACS 整合套件安裝（推薦）
+
+透過 HACS 安裝 **WOOW Blueprint Manager** 自定義整合，自動部署所有藍圖並提供管理面板。
+
+1. 將此倉庫加入 HACS 自定義倉庫：
+   - HACS → **整合** → **⋮** → **自定義倉庫**
+   - URL：`https://github.com/WOOWTECH/Woow_ha_blueprint`
+   - 類別：**Integration**
+2. 從 HACS 安裝 **WOOW Blueprint Manager**
+3. 重啟 Home Assistant
+4. 前往 **設定** → **裝置與服務** → **新增整合** → 搜尋 **WOOW Blueprint Manager**
+5. 完成！所有 18 個藍圖自動部署，側邊欄出現管理面板。
+
+**功能：**
+- 自動部署所有藍圖到 `config/blueprints/automation/woowtech/`
+- 側邊欄管理面板，5 個分頁（燈光控制 / 場景循環 / 通知提醒 / 環境控制 / 設備控制）
+- 顯示根據 WOOW 藍圖建立的自動化列表，支援啟用/停用切換
+- 雙語介面（跟隨 HA 系統語言：English / 繁體中文）
+
+---
+
+### 方法二：HA UI 匯入
 
 1. 開啟 Home Assistant → **設定** → **自動化與場景** → **藍圖**
 2. 點擊右下角 **匯入藍圖**
@@ -256,7 +277,7 @@ graph TD
    ```
 4. 點擊 **預覽** → **匯入**
 
-### 方法二：手動複製
+### 方法三：手動複製
 
 1. 下載本倉庫：
    ```bash
@@ -274,7 +295,7 @@ graph TD
    ```
 3. 重啟 Home Assistant 或重新載入自動化
 
-### 方法三：Docker / Podman 掛載
+### 方法四：Docker / Podman 掛載
 
 容器化部署時，掛載藍圖目錄：
 

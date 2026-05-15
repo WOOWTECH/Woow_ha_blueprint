@@ -162,6 +162,16 @@ blueprint:
           default: []
           selector: { condition: {} }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "感測器觸發動作"
+        name_en: "Binary Sensor Trigger Things"
+        desc_zh: "二元感測器觸發各種實體動作"
+        desc_en: "Binary sensor triggers various entity actions"
+        category: "device"
 # ─── Trigger Variables (用於啟用/停用觸發器) ───
 trigger_variables:
   _enable_on: !input enable_on_trigger

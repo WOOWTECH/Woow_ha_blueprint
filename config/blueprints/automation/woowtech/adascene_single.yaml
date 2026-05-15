@@ -84,6 +84,16 @@ blueprint:
                 - { label: 週六, value: sat }
                 - { label: 週日, value: sun }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "自適應場景（單場景）"
+        name_en: "Adaptive Scene (Single)"
+        desc_zh: "根據時段自動套用單一場景"
+        desc_en: "Auto-apply single scene based on time period"
+        category: "scene"
 # ─── 變數 ───────────────────────────────────
 variables:
   _weekday:        !input condition_weekday

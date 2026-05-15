@@ -120,6 +120,16 @@ blueprint:
           default: []
           selector: { condition: {} }
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "場景循環（簡易）"
+        name_en: "Scene Loop (Simple)"
+        desc_zh: "簡易場景循環播放"
+        desc_en: "Simple scene loop playback"
+        category: "scene"
 # ─────────────────── 變數 ───────────────────
 variables:
   _boolean: !input input_boolean_entity

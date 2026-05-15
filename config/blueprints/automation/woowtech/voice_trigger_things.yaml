@@ -106,6 +106,16 @@ blueprint:
           selector:
             condition: {}
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "語音觸發動作"
+        name_en: "Voice Trigger Things"
+        desc_zh: "語音助手觸發各種實體動作"
+        desc_en: "Voice assistant triggers various entity actions"
+        category: "device"
 # ─── 變數 ────────────────────────────────
 variables:
   _targets: !input target_entities

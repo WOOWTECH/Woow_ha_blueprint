@@ -61,6 +61,16 @@ blueprint:
           selector:
             condition: {}
 
+    _woow_meta:
+      name: "WOOW Metadata"
+      description: "Internal metadata - do not modify"
+      default:
+        version: "1.0.0"
+        name_zh: "同步溫控"
+        name_en: "Sync Climate"
+        desc_zh: "多台冷氣同步控制溫度與模式"
+        desc_en: "Synchronize temperature and mode across multiple climate devices"
+        category: "climate"
 mode: restart
 max_exceeded: silent
 

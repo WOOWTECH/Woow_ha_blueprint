@@ -261,7 +261,28 @@ This collection consolidates the following standalone GitHub repos (all document
 
 ## Installation
 
-### Method 1: Import via HA UI (Recommended)
+### Method 1: HACS Integration (Recommended)
+
+Install the **WOOW Blueprint Manager** custom integration via HACS for automatic blueprint deployment and a management panel.
+
+1. Add this repository to HACS as a custom repository:
+   - HACS → **Integrations** → **⋮** → **Custom repositories**
+   - URL: `https://github.com/WOOWTECH/Woow_ha_blueprint`
+   - Category: **Integration**
+2. Install **WOOW Blueprint Manager** from HACS
+3. Restart Home Assistant
+4. Go to **Settings** → **Devices & Services** → **Add Integration** → search **WOOW Blueprint Manager**
+5. Done! All 18 blueprints are auto-deployed and a management panel appears in the sidebar.
+
+**Features:**
+- Auto-deploys all blueprints to `config/blueprints/automation/woowtech/`
+- Sidebar panel with 5-tab category view (Lighting / Scene Loop / Notification / Climate / Device Control)
+- Shows automations created from WOOW blueprints with enable/disable toggle
+- Bilingual UI (follows HA system language: English / 繁體中文)
+
+---
+
+### Method 2: Import via HA UI
 
 1. Open Home Assistant → **Settings** → **Automations & Scenes** → **Blueprints**
 2. Click **Import Blueprint** (bottom right)
@@ -271,7 +292,7 @@ This collection consolidates the following standalone GitHub repos (all document
    ```
 4. Click **Preview** → **Import**
 
-### Method 2: Manual Copy
+### Method 3: Manual Copy
 
 1. Clone or download this repository:
    ```bash
@@ -289,7 +310,7 @@ This collection consolidates the following standalone GitHub repos (all document
    ```
 3. Restart Home Assistant or reload automations
 
-### Method 3: Docker / Podman Mount
+### Method 4: Docker / Podman Mount
 
 If running HA in a container, mount the blueprint directory:
 
