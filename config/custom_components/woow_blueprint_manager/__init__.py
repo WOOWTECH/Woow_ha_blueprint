@@ -1,4 +1,4 @@
-"""WOOW Blueprint Manager - Auto-deploy blueprints and management panel."""
+"""Blueprint Manager - Auto-deploy blueprints and management panel."""
 
 from __future__ import annotations
 
@@ -25,7 +25,7 @@ BLUEPRINTS_SCRIPT_SOURCE = Path(__file__).parent / "blueprints" / "script"
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
-    """Set up WOOW Blueprint Manager from a config entry."""
+    """Set up Blueprint Manager from a config entry."""
     hass.data.setdefault(DOMAIN, {})
 
     # Deploy blueprints (automation + script)
@@ -110,7 +110,7 @@ def _deploy_blueprints(hass: HomeAssistant) -> None:
             deployed += 1
 
     _LOGGER.info(
-        "WOOW Blueprint Manager: deployed %d blueprints, skipped %d (unchanged)",
+        "Blueprint Manager: deployed %d blueprints, skipped %d (unchanged)",
         deployed,
         skipped,
     )

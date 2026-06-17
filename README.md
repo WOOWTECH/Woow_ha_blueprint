@@ -263,15 +263,15 @@ This collection consolidates the following standalone GitHub repos (all document
 
 ### Method 1: HACS Integration (Recommended)
 
-Install the **WOOW Blueprint Manager** custom integration via HACS for automatic blueprint deployment and a management panel.
+Install the **Blueprint Manager** custom integration via HACS for automatic blueprint deployment and a management panel.
 
 1. Add this repository to HACS as a custom repository:
    - HACS → **Integrations** → **⋮** → **Custom repositories**
    - URL: `https://github.com/WOOWTECH/Woow_ha_blueprint`
    - Category: **Integration**
-2. Install **WOOW Blueprint Manager** from HACS
+2. Install **Blueprint Manager** from HACS
 3. Restart Home Assistant
-4. Go to **Settings** → **Devices & Services** → **Add Integration** → search **WOOW Blueprint Manager**
+4. Go to **Settings** → **Devices & Services** → **Add Integration** → search **Blueprint Manager**
 5. Done! All 18 blueprints are auto-deployed and a management panel appears in the sidebar.
 
 **Features:**

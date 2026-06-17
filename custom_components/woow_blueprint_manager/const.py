@@ -1,8 +1,8 @@
-"""Constants for WOOW Blueprint Manager."""
+"""Constants for Blueprint Manager."""
 
 DOMAIN = "woow_blueprint_manager"
 PANEL_URL = "/woow-blueprints"
-PANEL_TITLE = "WOOW 藍圖管理器"
+PANEL_TITLE = "藍圖管理器"
 PANEL_ICON = "mdi:puzzle"
 
 BLUEPRINT_DEST_DIR = "blueprints/automation/woowtech"

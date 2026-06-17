@@ -1,6 +1,6 @@
 {
   "domain": "woow_blueprint_manager",
-  "name": "WOOW Blueprint Manager",
+  "name": "Blueprint Manager",
   "codeowners": ["@WOOWTECH"],
   "config_flow": true,
   "documentation": "https://github.com/WOOWTECH/Woow_ha_blueprint",

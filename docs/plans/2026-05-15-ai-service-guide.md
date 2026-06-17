@@ -1,6 +1,6 @@
-# WOOW Blueprint Manager — AI Service Guide
+# Blueprint Manager — AI Service Guide
 
-> This guide teaches AI assistants how to use the WOOW Blueprint Manager services.
+> This guide teaches AI assistants how to use the Blueprint Manager services.
 > All services are under the `woow_blueprint_manager` domain.
 
 ---

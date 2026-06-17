@@ -1,4 +1,4 @@
-# WOOW Blueprint Manager 面板功能驗證測試計畫
+# Blueprint Manager 面板功能驗證測試計畫
 
 **日期：** 2026-05-05
 **版本：** 1.0.0
@@ -9,7 +9,7 @@
 
 ## 目標
 
-在 HA 測試環境中，針對 WOOW Blueprint Manager 面板進行全面操作驗證：
+在 HA 測試環境中，針對 Blueprint Manager 面板進行全面操作驗證：
 
 1. 面板起停（toggle）全部 18 個自動化，確認狀態實際改變
 2. 透過 API 強制觸發全部 18 個自動化，驗證端到端效果

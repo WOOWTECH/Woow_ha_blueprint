@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-E2E Test Suite for WOOW Blueprint Manager Services.
+E2E Test Suite for Blueprint Manager Services.
 
 Uses playwright-cli (via subprocess) to call HA REST API from the
 logged-in browser context. Tests stability, completeness, and edge cases
@@ -459,7 +459,7 @@ def test_g9_edge_cases():
 def main():
     print()
     print("╔══════════════════════════════════════════════════════════════╗")
-    print("║   WOOW Blueprint Manager - E2E Service Test Suite          ║")
+    print("║   Blueprint Manager - E2E Service Test Suite          ║")
     print("║   playwright-cli + HA REST API                             ║")
     print("╚══════════════════════════════════════════════════════════════╝")
 

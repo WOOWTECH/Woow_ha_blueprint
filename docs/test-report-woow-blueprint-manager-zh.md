@@ -1,4 +1,4 @@
-# WOOW Blueprint Manager — 完整測試報告
+# Blueprint Manager — 完整測試報告
 
 **測試日期：** 2026-05-05
 **套件版本：** 1.0.0
@@ -24,7 +24,7 @@
 | 編號 | 模組 | 測試項 | 誤判原因 | 實際驗證 |
 |------|------|--------|----------|----------|
 | 1 | M2 | YAML 格式驗證 | 測試使用 `yaml.safe_load()` 不支援 HA 的 `!input` 自訂標籤，導致全部 18 個藍圖都顯示解析失敗 | 改用 HA 內建的 `homeassistant.util.yaml.load_yaml()` 重新驗證：**18/18 全部通過** |
-| 2 | M7 | README HACS 說明 | 測試字串檢查 `woow_blueprint_manager`（底線格式），但 README 使用的是可讀名稱 `WOOW Blueprint Manager` | README 實際內容完整且正確，包含 HACS 安裝步驟 |
+| 2 | M7 | README HACS 說明 | 測試字串檢查 `woow_blueprint_manager`（底線格式），但 README 使用的是可讀名稱 `Blueprint Manager` | README 實際內容完整且正確，包含 HACS 安裝步驟 |
 
 ---
 
@@ -78,7 +78,7 @@ function findInShadow(root, selector) { ... }
 
 ### M1：整合套件安裝測試（5/5 通過）
 
-此模組驗證 WOOW Blueprint Manager 整合套件能否正確安裝、載入、並註冊前端面板。
+此模組驗證 Blueprint Manager 整合套件能否正確安裝、載入、並註冊前端面板。
 
 | 編號 | 測試項目 | 結果 | 驗證方式 | 詳細資訊 |
 |------|----------|------|----------|----------|
@@ -86,7 +86,7 @@ function findInShadow(root, selector) { ... }
 | 1.2 | 面板 JS 透過靜態路徑提供 | ✓ 通過 | `curl` HTTP 狀態碼 | `/woow_blueprint_manager/woow-blueprint-panel.js` 回傳 HTTP 200 |
 | 1.3 | 面板 JS 包含正確的類別定義 | ✓ 通過 | 檢查 JS 原始碼 | 包含 `class WoowBlueprintPanel` 和 `customElements.define` |
 | 1.4 | 僅存在單一 config entry | ✓ 通過 | 讀取 `core.config_entries` 儲存檔 | entry_id: `01KQVHFE2MM7PECDGTYWPZ2839` |
-| 1.5 | Config entry 已持久化 | ✓ 通過 | 讀取 `.storage/core.config_entries` | title: `WOOW Blueprint Manager` |
+| 1.5 | Config entry 已持久化 | ✓ 通過 | 讀取 `.storage/core.config_entries` | title: `Blueprint Manager` |
 
 **重要發現：** 測試過程中發現 HA 2026.x 已將 `hass.http.register_static_path()` 更名為 `hass.http.async_register_static_paths()`（使用 `StaticPathConfig` 物件）。已修正 `__init__.py:31-37`。
 
@@ -114,7 +114,7 @@ await hass.http.async_register_static_paths(
 
 ### M2：藍圖部署測試（5/5 實際通過）
 
-此模組驗證 18 個 WOOW 藍圖是否正確部署到 HA 的 `blueprints/automation/woowtech/` 目錄。
+此模組驗證 18 個 藍圖是否正確部署到 HA 的 `blueprints/automation/woowtech/` 目錄。
 
 | 編號 | 測試項目 | 結果 | 驗證方式 | 詳細資訊 |
 |------|----------|------|----------|----------|
@@ -151,14 +151,14 @@ await hass.http.async_register_static_paths(
 
 ### M3：管理面板測試（7/7 通過）— 瀏覽器操作
 
-此模組透過 Playwright 直接操作瀏覽器，驗證 WOOW 管理面板的 UI 呈現與互動功能。
+此模組透過 Playwright 直接操作瀏覽器，驗證 管理面板的 UI 呈現與互動功能。
 
 | 編號 | 測試項目 | 結果 | 驗證方式 | 詳細資訊 |
 |------|----------|------|----------|----------|
 | 3.1 | 面板 URL 可存取 | ✓ 通過 | `page.goto()` + URL 檢查 | 成功導航至 `http://localhost:15133/woow-blueprints` |
 | 3.2 | 自訂元件已渲染 | ✓ 通過 | Shadow DOM 搜尋 | `<woow-blueprint-panel>` 元素存在，且有 `shadowRoot` |
 | 3.3 | 5 個分類頁籤 | ✓ 通過 | 查詢 `[data-tab]` 元素 | **Lighting \| Scene Loop \| Notification \| Climate \| Device Control** |
-| 3.4 | 面板標題顯示 | ✓ 通過 | 查詢 `.toolbar-title` | 顯示「WOOW Blueprint Manager」 |
+| 3.4 | 面板標題顯示 | ✓ 通過 | 查詢 `.toolbar-title` | 顯示「Blueprint Manager」 |
 | 3.5 | 分頁切換功能 | ✓ 通過 | 點擊第二頁籤後檢查 `.active` | 點擊「Scene Loop」後正確切換為活動頁籤 |
 | 3.6 | 藍圖卡片顯示 | ✓ 通過 | 查詢 `.blueprint-card` | 第一個頁籤（燈光控制）顯示 3 張卡片 |
 | 3.7 | 無手動語言切換 | ✓ 通過 | 搜尋 `lang-switch` / `language-toggle` | 未找到任何語言切換 UI 元素，確認跟隨 HA 系統語言 |
@@ -166,8 +166,8 @@ await hass.http.async_register_static_paths(
 **面板截圖驗證（`docs/screenshots/woow-panel-m3.png`）：**
 
 從截圖中確認以下項目：
-- 左側邊欄出現「WOOW Blueprint Manager」入口，且為高亮選中狀態
-- 頂部標題正確顯示「WOOW Blueprint Manager」
+- 左側邊欄出現「Blueprint Manager」入口，且為高亮選中狀態
+- 頂部標題正確顯示「Blueprint Manager」
 - 5 個頁籤按鈕清晰可見，帶有對應圖示
 - Lighting 頁籤下顯示 3 張藍圖卡片：
   - **Adaptive Lighting** — ✓ Deployed
@@ -184,7 +184,7 @@ await hass.http.async_register_static_paths(
 
 | 編號 | 測試項目 | 結果 | 驗證方式 | 詳細資訊 |
 |------|----------|------|----------|----------|
-| 4.1 | 自動化區塊存在 | ✓ 通過 | 文字內容搜尋 | 面板中包含「Automation」相關文字，項目數為 0（尚未建立 WOOW 自動化） |
+| 4.1 | 自動化區塊存在 | ✓ 通過 | 文字內容搜尋 | 面板中包含「Automation」相關文字，項目數為 0（尚未建立 自動化） |
 | 4.2 | 空狀態處理得當 | ✓ 通過 | 檢查無錯誤文字 | 面板內容長度 5338 字元，無「Error」、「錯誤」、「undefined」等異常文字 |
 | 4.3 | 開關/編輯 UI 能力 | ✓ 通過 | 檢查 JS 原始碼 | 原始碼中包含 `_toggleAutomation` 和 `_navigateToEdit` 方法 |
 
@@ -227,7 +227,7 @@ await hass.http.async_register_static_paths(
 |------|----------|------|----------|----------|
 | 6.1 | 頁面重新載入後存活 | ✓ 通過 | `page.reload()` + 元素檢查 | 重新載入後 `<woow-blueprint-panel>` 仍然存在 |
 | 6.2 | 快速切換分頁穩定性 | ✓ 通過 | 5 個頁籤 × 3 輪快速點擊 | 連續 15 次快速切換後面板仍正常渲染 |
-| 6.3 | 無面板相關 JS 錯誤 | ✓ 通過 | 監聽 `pageerror` 事件 | 0 個 WOOW 相關的 JavaScript 錯誤 |
+| 6.3 | 無面板相關 JS 錯誤 | ✓ 通過 | 監聽 `pageerror` 事件 | 0 個 面板相關的 JavaScript 錯誤 |
 | 6.4 | 藍圖部署冪等性 | ✓ 通過 | 檔案時間戳比對 | 重複部署時未修改已存在且內容相同的檔案（mtime 不變） |
 | 6.5 | 未登入存取導向登入頁 | ✓ 通過 | 新瀏覽器上下文直接存取面板 URL | 自動導向 `/auth/authorize` 登入頁面 |
 
@@ -240,7 +240,7 @@ await hass.http.async_register_static_paths(
 | 編號 | 測試項目 | 結果 | 驗證方式 | 詳細資訊 |
 |------|----------|------|----------|----------|
 | 7.1 | `manifest.json` 完整 | ✓ 通過 | JSON 解析 + 欄位檢查 | v1.0.0, domain=`woow_blueprint_manager`, codeowners=`@WOOWTECH` |
-| 7.2 | `hacs.json` 有效 | ✓ 通過 | JSON 解析 | name=`WOOW Blueprint Manager`, HA>=`2025.1.0` |
+| 7.2 | `hacs.json` 有效 | ✓ 通過 | JSON 解析 | name=`Blueprint Manager`, HA>=`2025.1.0` |
 | 7.3 | 無硬編碼密鑰 | ✓ 通過 | 關鍵字掃描 | Python 原始碼中無 `password`、`secret`、`api_key`、`private_key` |
 | 7.4 | 實作 `async_unload_entry` | ✓ 通過 | 原始碼搜尋 | 支援乾淨卸載（移除面板 + 清除資料） |
 | 7.5 | Python 語法正確 | ✓ 通過 | `py_compile` | `__init__.py`、`config_flow.py`、`const.py` 三個模組皆通過編譯 |
@@ -439,6 +439,6 @@ Woow_ha_blueprint/
 
 ## 九、結論
 
-WOOW Blueprint Manager v1.0.0 在本輪完整的 7 模組 / 40 項測試案例中，**實際通過率 100%**。所有核心功能——整合套件安裝、藍圖自動部署、管理面板 UI、分類頁籤、雙語支援、邊緣條件穩定性、商用部署條件——均符合預期設計。
+Blueprint Manager v1.0.0 在本輪完整的 7 模組 / 40 項測試案例中，**實際通過率 100%**。所有核心功能——整合套件安裝、藍圖自動部署、管理面板 UI、分類頁籤、雙語支援、邊緣條件穩定性、商用部署條件——均符合預期設計。
 
 測試過程中發現並修正了 2 個問題（HA API 變更、容器路徑）均不影響設計邏輯，僅為環境適配調整。套件已達到 HACS 發佈和商用部署的基本條件，建議完成「待完成項目」中的 GitHub Release 標籤建立後即可進行首次發佈。

@@ -248,15 +248,15 @@ graph TD
 
 ### 方法一：HACS 整合套件安裝（推薦）
 
-透過 HACS 安裝 **WOOW Blueprint Manager** 自定義整合，自動部署所有藍圖並提供管理面板。
+透過 HACS 安裝 **Blueprint Manager** 自定義整合，自動部署所有藍圖並提供管理面板。
 
 1. 將此倉庫加入 HACS 自定義倉庫：
    - HACS → **整合** → **⋮** → **自定義倉庫**
    - URL：`https://github.com/WOOWTECH/Woow_ha_blueprint`
    - 類別：**Integration**
-2. 從 HACS 安裝 **WOOW Blueprint Manager**
+2. 從 HACS 安裝 **Blueprint Manager**
 3. 重啟 Home Assistant
-4. 前往 **設定** → **裝置與服務** → **新增整合** → 搜尋 **WOOW Blueprint Manager**
+4. 前往 **設定** → **裝置與服務** → **新增整合** → 搜尋 **Blueprint Manager**
 5. 完成！所有 18 個藍圖自動部署，側邊欄出現管理面板。
 
 **功能：**

@@ -1,4 +1,4 @@
-# WOOW Blueprint Manager — Services Design
+# Blueprint Manager — Services Design
 
 ## Overview
 

@@ -2,18 +2,18 @@
   "config": {
     "step": {
       "user": {
-        "title": "WOOW Blueprint Manager",
-        "description": "Install WOOW Blueprint Manager to auto-deploy all WOOW blueprints and access the management panel from the sidebar."
+        "title": "Blueprint Manager",
+        "description": "Install Blueprint Manager to auto-deploy all blueprints and access the management panel from the sidebar."
       }
     },
     "abort": {
-      "already_configured": "WOOW Blueprint Manager is already configured."
+      "already_configured": "Blueprint Manager is already configured."
     }
   },
   "services": {
     "list_blueprints": {
       "name": "List Blueprints",
-      "description": "List all available WOOW blueprints grouped by category with instance counts."
+      "description": "List all available blueprints grouped by category with instance counts."
     },
     "get_blueprint_detail": {
       "name": "Get Blueprint Detail",
@@ -27,7 +27,7 @@
     },
     "list_instances": {
       "name": "List Instances",
-      "description": "List all WOOW automation and script instances.",
+      "description": "List all automation and script instances.",
       "fields": {
         "type": {
           "name": "Type",
@@ -47,7 +47,7 @@
     },
     "create_instance": {
       "name": "Create Instance",
-      "description": "Create a new automation or script from a WOOW blueprint.",
+      "description": "Create a new automation or script from a blueprint.",
       "fields": {
         "blueprint_key": {
           "name": "Blueprint Key",

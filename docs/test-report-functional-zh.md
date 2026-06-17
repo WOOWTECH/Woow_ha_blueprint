@@ -1,4 +1,4 @@
-# WOOW Blueprint Manager 面板功能驗證測試報告
+# Blueprint Manager 面板功能驗證測試報告
 
 **日期：** 2026-05-05
 **版本：** 1.0.0
@@ -26,7 +26,7 @@
 |------|------|
 | HA 版本 | 2026.1.3 |
 | 容器執行環境 | Podman (ha-blueprint) |
-| 整合模組 | WOOW Blueprint Manager v1.0.0 |
+| 整合模組 | Blueprint Manager v1.0.0 |
 | 藍圖數量 | 18 個 (woowtech/) |
 | 自動化數量 | 18 個 (DT-001 ~ DT-018) |
 | Demo 整合 | 已啟用 (1179+ 實體) |
@@ -261,7 +261,7 @@
 
 ## 結論
 
-WOOW Blueprint Manager 面板功能驗證測試 **全部通過 (59/59, 100%)**：
+Blueprint Manager 面板功能驗證測試 **全部通過 (59/59, 100%)**：
 
 1. **Toggle 起停**：18 個自動化全部可正確停用/啟用，API 狀態即時反映
 2. **端到端觸發**：18 個自動化全部可成功觸發，`last_triggered` 時間戳正確更新

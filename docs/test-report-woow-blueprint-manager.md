@@ -1,4 +1,4 @@
-# WOOW Blueprint Manager — Test Report
+# Blueprint Manager — Test Report
 
 **Date:** 2026-05-05
 **Version:** 1.0.0
@@ -22,7 +22,7 @@
 | # | Module | Test | Status | Reason |
 |---|--------|------|--------|--------|
 | 1 | M2 | YAML validity (`safe_load`) | False Positive | HA blueprints use `!input` custom YAML tag not supported by `yaml.safe_load()`. Verified with HA's own `load_yaml()`: **18/18 valid**. |
-| 2 | M7 | README HACS instructions | False Positive | README uses human-readable name "WOOW Blueprint Manager" instead of `woow_blueprint_manager`. Content is correct. |
+| 2 | M7 | README HACS instructions | False Positive | README uses human-readable name "Blueprint Manager" instead of `woow_blueprint_manager`. Content is correct. |
 
 ---
 
@@ -36,7 +36,7 @@
 | 1.2 | Panel JS served via static path | ✓ | HTTP 200 |
 | 1.3 | Panel JS contains correct class | ✓ | `WoowBlueprintPanel` + `customElements.define` |
 | 1.4 | Single config entry exists | ✓ | entry_id: `01KQVHFE2MM7PECDGTYWPZ2839` |
-| 1.5 | Config entry persisted | ✓ | title: WOOW Blueprint Manager |
+| 1.5 | Config entry persisted | ✓ | title: Blueprint Manager |
 
 ### M2: Blueprint Deployment (4/5 PASS, 1 FP)
 
@@ -55,7 +55,7 @@
 | 3.1 | Panel URL accessible | ✓ | `/woow-blueprints` |
 | 3.2 | Custom element rendered | ✓ | `<woow-blueprint-panel>` with shadowRoot |
 | 3.3 | 5 category tabs | ✓ | Lighting \| Scene Loop \| Notification \| Climate \| Device Control |
-| 3.4 | Panel title displayed | ✓ | "WOOW Blueprint Manager" |
+| 3.4 | Panel title displayed | ✓ | "Blueprint Manager" |
 | 3.5 | Tab switching works | ✓ | Active tab updates correctly |
 | 3.6 | Blueprint cards displayed | ✓ | 3 cards on Lighting tab |
 | 3.7 | No manual language switch | ✓ | Follows HA system language |

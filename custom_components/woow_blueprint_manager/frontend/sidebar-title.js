@@ -1,5 +1,5 @@
 /**
- * WOOW Blueprint Manager — Sidebar Title i18n
+ * Blueprint Manager — Sidebar Title i18n
  *
  * HA's async_register_built_in_panel() only accepts a static sidebar_title.
  * HA frontend getPanelTitle() returns: hass.localize("panel." + title) || title
@@ -16,9 +16,9 @@
   const PANEL_KEY = "woow-blueprints";
 
   const TITLES = {
-    en: "WOOW Blueprint Manager",
-    "zh-Hant": "WOOW 藍圖管理器",
-    "zh-Hans": "WOOW 蓝图管理器",
+    en: "Blueprint Manager",
+    "zh-Hant": "藍圖管理器",
+    "zh-Hans": "蓝图管理器",
   };
 
   /**

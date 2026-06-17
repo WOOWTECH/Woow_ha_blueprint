@@ -1,4 +1,4 @@
-# Task Plan: WOOW Blueprint Manager Services Implementation
+# Task Plan: Blueprint Manager Services Implementation
 
 ## Goal
 Implement 10 HA services for the woow_blueprint_manager integration, enabling AI assistants to manage blueprints, automations, and scripts via hass.services.call().

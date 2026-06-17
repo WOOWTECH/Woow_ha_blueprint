@@ -1,9 +1,9 @@
-# WOOW Blueprint Manager — Design Document
+# Blueprint Manager — Design Document
 
 ## Overview
 
 **Type**: HACS Custom Integration
-**Name**: WOOW Blueprint Manager
+**Name**: Blueprint Manager
 **Directory**: `custom_components/woow_blueprint_manager/`
 **Min HA Version**: 2025.1.0
 **Language**: Bilingual (zh-Hant / en), follows HA system language
@@ -111,7 +111,7 @@ blueprint:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│  WOOW Blueprint Manager                                         │
+│  Blueprint Manager                                         │
 ├─────────────────────────────────────────────────────────────────┤
 │  [燈光控制] [場景循環] [通知提醒] [環境控制] [設備控制]              │
 ├─────────────────────────────────────────────────────────────────┤

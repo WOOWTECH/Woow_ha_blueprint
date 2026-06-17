@@ -1,4 +1,4 @@
-"""Service handlers for WOOW Blueprint Manager."""
+"""Service handlers for Blueprint Manager."""
 
 from __future__ import annotations
 
@@ -844,7 +844,7 @@ _HANDLERS = {
 
 
 async def async_register_services(hass: HomeAssistant) -> None:
-    """Register all WOOW Blueprint Manager services."""
+    """Register all Blueprint Manager services."""
     for svc_name in ALL_SERVICES:
         if hass.services.has_service(DOMAIN, svc_name):
             continue
@@ -855,11 +855,11 @@ async def async_register_services(hass: HomeAssistant) -> None:
             schema=_SCHEMAS[svc_name],
             supports_response=SupportsResponse.ONLY,
         )
-    _LOGGER.info("WOOW Blueprint Manager: registered %d services", len(ALL_SERVICES))
+    _LOGGER.info("Blueprint Manager: registered %d services", len(ALL_SERVICES))
 
 
 def async_unregister_services(hass: HomeAssistant) -> None:
-    """Unregister all WOOW Blueprint Manager services."""
+    """Unregister all Blueprint Manager services."""
     for svc_name in ALL_SERVICES:
         hass.services.async_remove(DOMAIN, svc_name)
-    _LOGGER.info("WOOW Blueprint Manager: unregistered services")
+    _LOGGER.info("Blueprint Manager: unregistered services")

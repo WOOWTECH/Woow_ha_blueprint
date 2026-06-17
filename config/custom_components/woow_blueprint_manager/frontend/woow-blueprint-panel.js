@@ -1,6 +1,6 @@
 /**
- * WOOW Blueprint Manager - Custom Panel
- * A management panel for WOOW Home Assistant blueprints.
+ * Blueprint Manager - Custom Panel
+ * A management panel for Home Assistant blueprints.
  * Uses vanilla Web Components for maximum compatibility with HA frontend.
  */
 
@@ -157,7 +157,7 @@ const BLUEPRINT_META = {
 
 const UI_STRINGS = {
   zh: {
-    title: "WOOW \u85cd\u5716\u7ba1\u7406\u5668",
+    title: "\u85cd\u5716\u7ba1\u7406\u5668",
     deployed: "\u5df2\u90e8\u7f72",
     automations: "\u5df2\u5efa\u7acb\u7684\u81ea\u52d5\u5316",
     no_automations: "\u5c1a\u7121\u81ea\u52d5\u5316",
@@ -166,7 +166,7 @@ const UI_STRINGS = {
     edit: "\u7de8\u8f2f",
   },
   en: {
-    title: "WOOW Blueprint Manager",
+    title: "Blueprint Manager",
     deployed: "Deployed",
     automations: "Automations",
     no_automations: "No automations yet",

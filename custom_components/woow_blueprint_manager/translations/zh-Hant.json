@@ -2,18 +2,18 @@
   "config": {
     "step": {
       "user": {
-        "title": "WOOW 藍圖管理器",
-        "description": "安裝 WOOW 藍圖管理器以自動部署所有 WOOW 藍圖，並在側邊欄存取管理面板。"
+        "title": "藍圖管理器",
+        "description": "安裝藍圖管理器以自動部署所有藍圖，並在側邊欄存取管理面板。"
       }
     },
     "abort": {
-      "already_configured": "WOOW 藍圖管理器已設定完成。"
+      "already_configured": "藍圖管理器已設定完成。"
     }
   },
   "services": {
     "list_blueprints": {
       "name": "列出藍圖",
-      "description": "列出所有可用的 WOOW 藍圖，依分類分組並顯示實例數量。"
+      "description": "列出所有可用的藍圖，依分類分組並顯示實例數量。"
     },
     "get_blueprint_detail": {
       "name": "取得藍圖詳情",
@@ -27,7 +27,7 @@
     },
     "list_instances": {
       "name": "列出實例",
-      "description": "列出所有 WOOW 自動化與腳本實例。",
+      "description": "列出所有自動化與腳本實例。",
       "fields": {
         "type": {
           "name": "類型",
@@ -47,7 +47,7 @@
     },
     "create_instance": {
       "name": "建立實例",
-      "description": "從 WOOW 藍圖建立新的自動化或腳本。",
+      "description": "從藍圖建立新的自動化或腳本。",
       "fields": {
         "blueprint_key": {
           "name": "藍圖識別碼",

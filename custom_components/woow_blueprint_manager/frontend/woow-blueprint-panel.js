@@ -1,6 +1,6 @@
 /**
- * WOOW Blueprint Manager - Custom Panel
- * A management panel for WOOW Home Assistant blueprints.
+ * Blueprint Manager - Custom Panel
+ * A management panel for Home Assistant blueprints.
  * Uses vanilla Web Components + ha-card for native HA theme matching.
  * @version 1.0.0
  * Tested against HA 2026.4.x editor internals for blueprint pre-selection.
@@ -183,7 +183,7 @@ const BLUEPRINT_META = {
 
 const UI_STRINGS = {
   zh: {
-    title: "WOOW \u85cd\u5716\u7ba1\u7406\u5668",
+    title: "\u85cd\u5716\u7ba1\u7406\u5668",
     deployed: "\u5df2\u90e8\u7f72",
     automations: "\u5df2\u5efa\u7acb\u7684\u81ea\u52d5\u5316",
     scripts: "\u5df2\u5efa\u7acb\u7684\u8173\u672c",
@@ -200,7 +200,7 @@ const UI_STRINGS = {
     loading: "\u8f09\u5165\u4e2d\u2026",
   },
   en: {
-    title: "WOOW Blueprint Manager",
+    title: "Blueprint Manager",
     deployed: "Deployed",
     automations: "Automations",
     scripts: "Scripts",
@@ -601,7 +601,7 @@ class WoowBlueprintPanel extends HTMLElement {
       console.warn("[woow-blueprint-panel] Toggle failed for " + entityId + ":", err);
       if (this._hass && this._hass.callService) {
         this._hass.callService("persistent_notification", "create", {
-          title: "WOOW Blueprint",
+          title: "Blueprint Manager",
           message: "Toggle failed for " + entityId + ". Please try again.",
           notification_id: "woow_toggle_fail",
         });
@@ -661,7 +661,7 @@ class WoowBlueprintPanel extends HTMLElement {
         );
         if (hass && hass.callService) {
           hass.callService("persistent_notification", "create", {
-            title: "WOOW Blueprint",
+            title: "Blueprint Manager",
             message:
               "Could not auto-select blueprint. Please select it manually.",
             notification_id: "woow_blueprint_nav_fail",
@@ -688,7 +688,7 @@ class WoowBlueprintPanel extends HTMLElement {
             );
             if (hass && hass.callService) {
               hass.callService("persistent_notification", "create", {
-                title: "WOOW Blueprint",
+                title: "Blueprint Manager",
                 message:
                   "Blueprint may not have been selected correctly. " +
                   "Please verify or select it manually.",
