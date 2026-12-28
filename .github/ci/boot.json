@@ -1,0 +1,7 @@
+{
+  "domain": "woow_blueprint_manager",
+  "mode": "flow",
+  "answers": {
+    "user": {}
+  }
+}
