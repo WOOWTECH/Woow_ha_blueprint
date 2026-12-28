@@ -1,5 +1,4 @@
 list_blueprints:
-  fields:
 
 get_blueprint_detail:
   fields:
@@ -82,4 +81,3 @@ recommend_blueprint:
         text:
 
 get_system_status:
-  fields:
