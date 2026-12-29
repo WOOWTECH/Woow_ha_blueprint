@@ -8,8 +8,12 @@ WOOWTECH HA Blueprint — Deep Functional Test Suite
   D3: Cross-blueprint consistency (global_conditions, weekday, time, notify)
 
 Tests run in 8 batches covering all 20 blueprints.
+
+  python3 run_deep_test.py            # everything; needs the live HA below
+  python3 run_deep_test.py --offline  # file checks only, on the blueprints the
+                                      # integration ships; what CI runs
 """
-import requests, json, time, sys, os, yaml, re, textwrap
+import json, time, sys, os, yaml, re, textwrap
 from datetime import datetime
 
 HA_URL = "http://localhost:15123"
@@ -18,6 +22,13 @@ HA_PASS = "admin"
 BP_AUTO = "config/blueprints/automation/woowtech"
 BP_SCRIPT = "config/blueprints/script/woowtech"
 LOG_FILE = "/tmp/deep_test_results.log"
+
+# --offline: skip every live test and read the shipped blueprints instead of
+# the dev config's copy. `requests` is only imported by init_auth(), so a live
+# call that is not guarded by OFFLINE crashes the run instead of passing.
+OFFLINE = False
+SHIPPED_AUTO = "custom_components/woow_blueprint_manager/blueprints/automation"
+SHIPPED_SCRIPT = "custom_components/woow_blueprint_manager/blueprints/script"
 
 # ─── Counters ───────────────────────────────────────────────
 total_pass = 0
@@ -65,7 +76,8 @@ TOKEN = None
 HEADERS = {}
 
 def init_auth():
-    global TOKEN, HEADERS
+    global TOKEN, HEADERS, requests
+    import requests
     TOKEN = get_token()
     HEADERS = {"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"}
     log(f"Auth OK, token={TOKEN[:20]}...")
@@ -493,20 +505,21 @@ def batch_2_sensor():
     record(batch, "binary_sensor_trigger_light", "D2", "description mentions 3 domains",
            "PASS" if "light" in desc and "switch" in desc and "input_boolean" in desc else "FAIL")
 
-    # Live test: trigger motion sensor on, check target states
-    set_state("binary_sensor.stress_motion_001", "off")
-    time.sleep(0.5)
-    set_state("binary_sensor.stress_motion_001", "on")
-    time.sleep(3)
-    # Check if lights turned on
-    s = get_state("light.stress_light_003")
-    if s:
-        record(batch, "binary_sensor_trigger_light", "D1", "light turns on after motion detected",
-               "PASS" if s.get("state") == "on" else "WARN",
-               f"state={s.get('state')} (may need longer wait)")
-    else:
-        record(batch, "binary_sensor_trigger_light", "D1", "light turns on after motion detected",
-               "WARN", "could not read state")
+    if not OFFLINE:
+        # Live test: trigger motion sensor on, check target states
+        set_state("binary_sensor.stress_motion_001", "off")
+        time.sleep(0.5)
+        set_state("binary_sensor.stress_motion_001", "on")
+        time.sleep(3)
+        # Check if lights turned on
+        s = get_state("light.stress_light_003")
+        if s:
+            record(batch, "binary_sensor_trigger_light", "D1", "light turns on after motion detected",
+                   "PASS" if s.get("state") == "on" else "WARN",
+                   f"state={s.get('state')} (may need longer wait)")
+        else:
+            record(batch, "binary_sensor_trigger_light", "D1", "light turns on after motion detected",
+                   "WARN", "could not read state")
 
     # 2. BINARY_SENSOR_TRIGGER_THINGS
     log("\n--- binary_sensor_trigger_things: Functional Test ---")
@@ -572,10 +585,11 @@ def batch_3_switch_entity():
            "PASS" if "toggle" in desc.lower() or "切換" in desc else "WARN",
            "Description should clarify toggle vs turn_on")
 
-    # Live test: toggle switch, check target light state
-    set_state("switch.stress_switch_002", "off")
-    set_state("light.stress_light_004", "off")
-    time.sleep(1)
+    if not OFFLINE:
+        # Live test: toggle switch, check target light state
+        set_state("switch.stress_switch_002", "off")
+        set_state("light.stress_light_004", "off")
+        time.sleep(1)
 
     # 2. SWITCH_TRIGGER_THINGS
     log("\n--- switch_trigger_things: Functional Test ---")
@@ -620,17 +634,18 @@ def batch_3_switch_entity():
     record(batch, "entity_state_trigger_notify", "D1", "auto-generates friendly_name/area/state variables",
            "PASS" if "friendly_name" in raw3 or "_friendly" in raw3 else "FAIL")
 
-    # Live test: trigger state change, check notifications
-    set_state("binary_sensor.stress_motion_003", "off")
-    time.sleep(1)
-    set_state("binary_sensor.stress_motion_003", "on")
-    time.sleep(3)
-    # Check persistent notifications
-    r = api_get("/api/states")
-    notifs = [s for s in r.json() if s["entity_id"].startswith("persistent_notification.")]
-    record(batch, "entity_state_trigger_notify", "D1", "persistent notification created after state change",
-           "PASS" if len(notifs) > 0 else "WARN",
-           f"Found {len(notifs)} persistent notifications")
+    if not OFFLINE:
+        # Live test: trigger state change, check notifications
+        set_state("binary_sensor.stress_motion_003", "off")
+        time.sleep(1)
+        set_state("binary_sensor.stress_motion_003", "on")
+        time.sleep(3)
+        # Check persistent notifications
+        r = api_get("/api/states")
+        notifs = [s for s in r.json() if s["entity_id"].startswith("persistent_notification.")]
+        record(batch, "entity_state_trigger_notify", "D1", "persistent notification created after state change",
+               "PASS" if len(notifs) > 0 else "WARN",
+               f"Found {len(notifs)} persistent notifications")
 
 
 def batch_4_time_pattern():
@@ -806,9 +821,10 @@ def batch_5_advanced():
         "low_stop_entities": ["scene.stress_scene_011_kitchen"],
     })
 
-    # Live test: Set temp high
-    set_state("sensor.stress_temp_001", "36", {"unit_of_measurement": "°C", "device_class": "temperature"})
-    time.sleep(4)
+    if not OFFLINE:
+        # Live test: Set temp high
+        set_state("sensor.stress_temp_001", "36", {"unit_of_measurement": "°C", "device_class": "temperature"})
+        time.sleep(4)
 
     # 2. LIGHT_SYNC_COVER_AND_FAN
     log("\n--- light_sync_cover_and_fan: Functional Test ---")
@@ -1155,15 +1171,26 @@ def batch_8_scripts():
         }
     })
 
-    deploy_scripts(scripts)
+    if not OFFLINE:
+        deploy_scripts(scripts)
 
-    # Live test: Execute scripts
-    time.sleep(2)
-    for sid in ["dt_light_loop", "dt_scene_loop"]:
-        r = call_service("script", "turn_on", target=f"script.{sid}")
-        status = "PASS" if r.status_code == 200 else "FAIL"
-        record(batch, sid, "D1", f"script execution via API",
-               status, f"HTTP {r.status_code}")
+        # Live test: Execute scripts
+        time.sleep(2)
+        for sid in ["dt_light_loop", "dt_scene_loop"]:
+            r = call_service("script", "turn_on", target=f"script.{sid}")
+            status = "PASS" if r.status_code == 200 else "FAIL"
+            record(batch, sid, "D1", f"script execution via API",
+                   status, f"HTTP {r.status_code}")
+
+
+def shipped_blueprints_covered():
+    """Offline: every shipped blueprint file is one the batches checked."""
+    shipped = {f for d in (BP_AUTO, BP_SCRIPT) for f in os.listdir(d)
+               if f.endswith(".yaml")}
+    unchecked = sorted(shipped - set(consistency.mode_patterns))
+    record("D3", "ALL", "D3", "every shipped blueprint is covered by a batch",
+           "PASS" if not unchecked else "FAIL",
+           f"Not covered: {unchecked}" if unchecked else f"{len(shipped)} files")
 
 
 def cross_blueprint_consistency():
@@ -1290,6 +1317,13 @@ def cross_blueprint_consistency():
 #  MAIN
 # ═══════════════════════════════════════════════════════════════
 def main():
+    global OFFLINE, BP_AUTO, BP_SCRIPT
+    if sys.argv[1:] not in ([], ["--offline"]):
+        sys.exit("usage: run_deep_test.py [--offline]")
+    if "--offline" in sys.argv:
+        OFFLINE = True
+        BP_AUTO, BP_SCRIPT = SHIPPED_AUTO, SHIPPED_SCRIPT
+
     log("=" * 70)
     log("WOOWTECH HA Blueprint — Deep Functional Test Suite")
     log("3 Dimensions: D1=Functionality, D2=Description Accuracy, D3=Consistency")
@@ -1299,7 +1333,10 @@ def main():
     with open(LOG_FILE, "w") as f:
         f.write("")
 
-    init_auth()
+    if OFFLINE:
+        log("Offline: live tests skipped")
+    else:
+        init_auth()
 
     # Reset automations
     automations_list.clear()
@@ -1315,26 +1352,29 @@ def main():
     batch_7_special()
     batch_8_scripts()
 
-    # Deploy all automations accumulated across batches
-    deploy_automations()
-    time.sleep(3)
+    if not OFFLINE:
+        # Deploy all automations accumulated across batches
+        deploy_automations()
+        time.sleep(3)
 
-    # Live tests: verify automations loaded
-    log("\n" + "=" * 70)
-    log("POST-DEPLOY: Verifying all automations loaded")
-    log("=" * 70)
-    r = api_get("/api/states")
-    all_states = r.json()
-    auto_states = [s for s in all_states if s["entity_id"].startswith("automation.dt_")]
-    log(f"Found {len(auto_states)} DT automations in HA")
-    for a in auto_states:
-        eid = a["entity_id"]
-        state = a["state"]
-        record("DEPLOY", eid, "D1", "automation loaded and enabled",
-               "PASS" if state == "on" else "FAIL", f"state={state}")
+        # Live tests: verify automations loaded
+        log("\n" + "=" * 70)
+        log("POST-DEPLOY: Verifying all automations loaded")
+        log("=" * 70)
+        r = api_get("/api/states")
+        all_states = r.json()
+        auto_states = [s for s in all_states if s["entity_id"].startswith("automation.dt_")]
+        log(f"Found {len(auto_states)} DT automations in HA")
+        for a in auto_states:
+            eid = a["entity_id"]
+            state = a["state"]
+            record("DEPLOY", eid, "D1", "automation loaded and enabled",
+                   "PASS" if state == "on" else "FAIL", f"state={state}")
 
     # Run cross-blueprint consistency checks
     cross_blueprint_consistency()
+    if OFFLINE:
+        shipped_blueprints_covered()
 
     # ═══ Final Report ═══
     log("\n" + "=" * 70)

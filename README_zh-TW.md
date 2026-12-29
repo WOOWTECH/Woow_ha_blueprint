@@ -421,6 +421,9 @@ services:
 # 完整深度測試套件
 python3 run_deep_test.py
 
+# 只跑離線部分（不需要 Home Assistant，CI 跑的就是這個）
+python3 run_deep_test.py --offline
+
 # 基礎測試套件
 python3 run_all_tests.py
 
