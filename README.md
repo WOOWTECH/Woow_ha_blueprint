@@ -520,6 +520,9 @@ Validates the collection as a whole:
 # Full deep test suite
 python3 run_deep_test.py
 
+# Offline part only (no Home Assistant needed; what CI runs)
+python3 run_deep_test.py --offline
+
 # Basic test suite
 python3 run_all_tests.py
 

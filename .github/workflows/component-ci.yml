@@ -3,8 +3,10 @@
 # repository, a syntax/import check and an offline boot against the Home
 # Assistant version the boxes ship (2026.7.2), and the repo's own tests.
 #
-# The repo's own test scripts (test_blueprints.py, tests/run_e2e.py,
-# run_*_test.py) drive a live Home Assistant, so none of them runs here.
+# Of the repo's own test scripts, run_deep_test.py runs here with --offline:
+# its file checks, on the blueprints the integration ships. Its live tests and
+# the other scripts (test_blueprints.py, run_all_tests.py, tests/run_e2e.py)
+# drive a live Home Assistant, so they do not run here.
 #
 # The boot (`.github/ci/ha_component_check.py boot`) runs Home Assistant's own
 # bootstrap twice in a network namespace with a LAN interface and no route
@@ -93,6 +95,25 @@ jobs:
             -e GITHUB_EVENT_PATH=/github/workflow/event.json \
             -v "$GITHUB_EVENT_PATH:/github/workflow/event.json:ro" \
             "$HACS_IMAGE"
+
+  tests:
+    name: Blueprint tests (offline)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+
+      # `requests` is left out on purpose: only the live tests use it.
+      - name: Install PyYAML
+        run: python -m pip install --disable-pip-version-check "PyYAML==6.0.3"
+
+      - name: run_deep_test.py --offline
+        run: python run_deep_test.py --offline
 
   home-assistant:
     name: Home Assistant 2026.7.2 — imports and offline boot
